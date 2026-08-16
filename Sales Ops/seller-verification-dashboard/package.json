@@ -1,0 +1,10 @@
+{
+  "name": "seller-verification-dashboard",
+  "private": true,
+  "description": "Weekly Chargebee verification cache pull + report (Node — no Python required)",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.1"
+  }
+}

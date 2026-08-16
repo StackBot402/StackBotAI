@@ -1,0 +1,589 @@
+Nathan Stack: Voice, so I must have a microphone issue going
+Lisa Rosenbaum: Okay.
+Nathan Stack: here.
+Nathan Stack: Um...
+Nathan Stack: Anyway, I've recorded it on Teams. So to recap,
+Lisa Rosenbaum: Okay.
+Nathan Stack: we're talking about how we can improve comms between success, support,
+Nathan Stack: engineering, product, all of the above. The first thing we talked about was
+Lisa Rosenbaum: Yes.
+Nathan Stack: release comms. We need a standard formalized way of
+Nathan Stack: getting release notes in advance.
+Nathan Stack: Not.
+Nathan Stack: morning of or after a release is out. Right now,
+Nathan Stack: a lot of that happens in an engineering only Teams channel that we don't monitor
+Nathan Stack: and it doesn't specify what is customer facing, what is internal,
+Nathan Stack: what impacts internal users, and what is not impacting any of that.
+Nathan Stack: So we know how to address it with.
+Nathan Stack: internal training and customer documentation. Is that fair?
+Lisa Rosenbaum: Fair. Good enough. Yep.
+Nathan Stack: Okay. What else? I feel like there is a...
+Lisa Rosenbaum: Yeah.
+Nathan Stack: There's a some comms.
+Nathan Stack: improvements needed surrounding ticket submissions.
+Lisa Rosenbaum: Yeah, I mean, Miranda has been doing really good about,
+Lisa Rosenbaum: you know, like...
+Lisa Rosenbaum: getting back to us on ticket submissions.
+Lisa Rosenbaum: But, you know, like one thing we were talking about
+Lisa Rosenbaum: yesterday is...
+Lisa Rosenbaum: Yeah, oh yeah, it was yesterday. Like feedback. You know,
+Lisa Rosenbaum: when you submit a feedback form, where does that go? Who's monitoring that?
+Nathan Stack: Yes.
+Nathan Stack: Yes, sorry. That is a request that I have as well.
+Nathan Stack: That's separate from the ticket submission.
+Nathan Stack: But if we just want to submit feature requests, feedback,
+Nathan Stack: there is currently a Microsoft Forms form. But from what I can see,
+Lisa Rosenbaum: Mhm.
+Nathan Stack: Or we were told those are supposed to get submitted,
+Nathan Stack: they get entered into a product discovery Jira board,
+Nathan Stack: but I haven't seen that board has been updated since February 2nd,
+Lisa Rosenbaum: Ha ha ha!
+Nathan Stack: and maybe I'm missing something. But are they doing something else with it?
+Nathan Stack: Are they going anywhere? I think, and I'm sorry I'm talking so much here,
+Nathan Stack: but one thing that would be really helpful.
+Lisa Rosenbaum: No, no.
+Nathan Stack: is just some sort of acknowledgement that, hey, we've received the feedback.
+Nathan Stack: That is feedback we've received. It's good feedback.
+Nathan Stack: It's either on the roadmap, it's not on the roadmap, we'll track it,
+Nathan Stack: thank you, just anything acknowledging it, or the team's going to stop submitting it
+Nathan Stack: because it feels like it goes nowhere.
+Lisa Rosenbaum: Oh yeah.
+Lisa Rosenbaum: That's what we did.
+Lisa Rosenbaum: At ATG, I mean, they had this, I can't even remember what it's called
+Lisa Rosenbaum: anymore, but it was a separate form completely.
+Lisa Rosenbaum: And then people could vote on what they thought was important,
+Lisa Rosenbaum: but yet you could never find anything. And those requests never went.
+Lisa Rosenbaum: anywhere at all. And so we just stopped, stopped doing it.
+Nathan Stack: No.
+Nathan Stack: I think that's the risk is it does take somebody like actively like.
+Nathan Stack: Just acknowledging and monitoring or people aren't going to do it.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: Um...
+Nathan Stack: And so maybe that's something in Slack. Maybe there's a channel for feedback that
+Nathan Stack: people can address in knowledge and track or a form. I don't know,
+Nathan Stack: but that is a request that I have also.
+Lisa Rosenbaum: Okay.
+Nathan Stack: Um...
+Lisa Rosenbaum: Because I told the, it was during our meeting with Isaiah
+Lisa Rosenbaum: yesterday with the pod leaders. And I told them that if there was
+Lisa Rosenbaum: anything important, like with the Beta, to email me or send it to me,
+Lisa Rosenbaum: Because Morgan and I have got, you know, the sheet that we're working off of,
+Lisa Rosenbaum: and we can do that. Well, she was, she's supposed to be adding in feature
+Lisa Rosenbaum: requests on there, but I, she hasn't been adding in any,
+Lisa Rosenbaum: unless there's just never any coming in feature requests, which I...
+Lisa Rosenbaum: I know it doesn't happen because the team has said that they've submitted them.
+Nathan Stack: Yeah.
+Nathan Stack: I know they're coming in and I haven't seen them added on the board that I have
+Nathan Stack: been told to go to. So I think that one we should bring up.
+Lisa Rosenbaum: Mhm.
+Nathan Stack: I know there is a frustration on their end.
+Nathan Stack: Like we bring up something that is already a known issue.
+Nathan Stack: But.
+Nathan Stack: There's just so many known issues. How can we...
+Lisa Rosenbaum: Yeah.
+Nathan Stack: Where do we go to see, like, A, okay, can we look it up, see,
+Nathan Stack: is this a known issue? Is there a resolution in for it?
+Nathan Stack: Is there a timeline or a workaround?
+Nathan Stack: So we know what to tell the customer.
+Nathan Stack: And then.
+Nathan Stack: Oh, where was he going with that? If, if it's a...
+Nathan Stack: I don't know, I guess a place to go and just know if it
+Nathan Stack: is already documented, then do we document it again?
+Nathan Stack: So we track that new customer issue and it shows quantity and that this maybe
+Nathan Stack: should take priority or should we not send it through? I mean,
+Nathan Stack: I think those are some of the...
+Nathan Stack: Questions that I have.
+Lisa Rosenbaum: That's one, yeah, that's one question Isaiah asked Miranda
+Lisa Rosenbaum: this morning. You know, like if it's already been submitted,
+Lisa Rosenbaum: you know, do you, do we want to keep submitting it?
+Lisa Rosenbaum: And she said yes, because then we can see how big of a
+Lisa Rosenbaum: issue it is.
+Nathan Stack: Yeah.
+Nathan Stack: So that's the chicken and the egg, because that's what they've always told
+Nathan Stack: us. So we keep sending them in, but then they just say, known issue,
+Nathan Stack: closed.
+Lisa Rosenbaum: Exactly. That's the thing.
+Nathan Stack: And so I was like, well, why did I spend 10 minutes putting this
+Nathan Stack: through?
+Lisa Rosenbaum: Yeah, huh, completely.
+Nathan Stack: It's like, go look it up. It's a known issue. And it's like, I know,
+Nathan Stack: but we want to talk. So is there something we can do to be
+Nathan Stack: clear, more clear on what to do there, I guess?
+Lisa Rosenbaum: Yeah, I agree.
+Nathan Stack: Oh.
+Nathan Stack: The last thing that I had on my list was just...
+Nathan Stack: The support escalation tickets cover a wide range.
+Nathan Stack: And...
+Nathan Stack: I would love to see an SLA tied to a first response back to us so that like we
+Nathan Stack: know we're going to hear back within X amount of time to update the customer.
+Nathan Stack: And I'd love if that response that came back to us like gave us.
+Nathan Stack: Like.
+Nathan Stack: a series of responses, whatever they are, like, hey, this is a known issue.
+Nathan Stack: It's on the roadmap, estimated rollout here.
+Nathan Stack: Here's the workaround. Or no, we've never seen this.
+Nathan Stack: We're going to investigate it. We'll get back to you within 48 hours.
+Nathan Stack: Or we know about this. It's not something we're going to fix.
+Nathan Stack: Tell the customer they're just going to have to deal with it.
+Nathan Stack: Whatever the answer might be, like just give us.
+Nathan Stack: Something.
+Lisa Rosenbaum: Yeah, I mean, if they need a little bit of time to do
+Lisa Rosenbaum: research on it, you know, I mean, I understand that to figure it out, but...
+Nathan Stack: Maybe it's a day, I, you know, I don't know.
+Lisa Rosenbaum: A day can seem like forever for a client though. I mean,
+Nathan Stack: Yeah.
+Lisa Rosenbaum: Miranda has been really good at getting back pretty quickly,
+Lisa Rosenbaum: at least with some type of an explanation.
+Nathan Stack: I think we could talk that through with them though,
+Nathan Stack: see what makes sense for them.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: what makes sense for us and that's one we can really work together on.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: Um...
+Nathan Stack: But I, and I think they've been doing better
+Nathan Stack: since I brought the one up last week, but like, if it's like,
+Nathan Stack: we're just submitting the bugs, if it's in their view, not a bug,
+Nathan Stack: an enhancement, okay, whatever, like, add it to the ticket, let us know.
+Lisa Rosenbaum: How do we know? Yeah.
+Nathan Stack: What do we tell the customer? Just a response that says, hey,
+Nathan Stack: it's working as designed. This is what you need to do.
+Nathan Stack: Like, we can't go to the customer with that one.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: So...
+Nathan Stack: I also think personally those are deflections to not have a bug ticket
+Lisa Rosenbaum: Mm.
+Nathan Stack: sitting out there, but.
+Lisa Rosenbaum: Yes, I completely agree.
+Nathan Stack: But we'll fight that battle another day.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: Otherwise, like I think just the weekly check-ins
+Nathan Stack: have been helping and it feels like their team is looping us in on some UAT stuff
+Nathan Stack: with search and I think they've been doing more and trying and we've been
+Nathan Stack: getting better replies back, but I wanted to get your take.
+Lisa Rosenbaum: Yep.
+Lisa Rosenbaum: Yeah, no, I think that they have been doing better
+Lisa Rosenbaum: replies, you know, and they've been doing some testing and
+Lisa Rosenbaum: like I had a spreadsheet I was having problems with, Isaiah had problems with,
+Lisa Rosenbaum: the client was having problems with.
+Lisa Rosenbaum: And then Miranda was miraculously able to fix it to get it taken care of.
+Lisa Rosenbaum: I don't know how the heck she did that, but...
+Nathan Stack: That was a CSV that needed to be an XLS and then we got the working as intended,
+Lisa Rosenbaum: XLS, yeah.
+Nathan Stack: but I'm like, it says CSV and it's not taking a CSV.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: I don't think that's intended.
+Lisa Rosenbaum: Yes, yes, that's the one, exactly. That was frustrating, so...
+Nathan Stack: Ha ha.
+Lisa Rosenbaum: Um...
+Nathan Stack: Well...
+Lisa Rosenbaum: Yeah, so I had one this morning. Last night and this morning I was working
+Lisa Rosenbaum: on and I'm like, okay, this isn't gonna, I'm not gonna send this over.
+Lisa Rosenbaum: I'm gonna try anything and everything to try to get this to work. So,
+Lisa Rosenbaum: but it was an easy one because they didn't have titles on a few of their lots.
+Lisa Rosenbaum: So...
+Nathan Stack: But that might be another topic. Like this is something I've dealt with in
+Nathan Stack: the past. It's like, how much time should we truly spend
+Nathan Stack: troubleshooting before we do bring in the engineering team?
+Nathan Stack: Maybe they can easily pull a log or go look at something like.
+Nathan Stack: We shouldn't be on the, we shouldn't spend an hour or more,
+Nathan Stack: I wouldn't think, troubleshooting something like before we
+Nathan Stack: tap in, you know, to see if there's a quicker,
+Nathan Stack: easier way that somebody can tell what's happening, right?
+Lisa Rosenbaum: Okay.
+Nathan Stack: I don't know, what do you think there?
+Lisa Rosenbaum: Um, I mean, I...
+Lisa Rosenbaum: I've got mixed feelings on that just because of where I've come from. You know,
+Lisa Rosenbaum: we were like the tier 2 specialists and as that,
+Lisa Rosenbaum: we were supposed to spend the time to try to break it and to try to troubleshoot it.
+Lisa Rosenbaum: And then if we couldn't, then we would escalate it up.
+Lisa Rosenbaum: you know, and as a support escalation, I think, you know,
+Nathan Stack: That's fair. That's true.
+Lisa Rosenbaum: we should try to figure it out before we escalate it.
+Nathan Stack: Okay.
+Nathan Stack: Then maybe we don't worry about that one right now. Like,
+Nathan Stack: you'll know every situation's different when you've exhausted, you know,
+Lisa Rosenbaum: Exactly, there's...
+Nathan Stack: whatever you send it through, yeah.
+Lisa Rosenbaum: Yep, yep, exactly. So...
+Nathan Stack: Okay.
+Nathan Stack: Okay, good. Well, that gives us some talking points,
+Nathan Stack: I think, in line with each other on what to bring
+Lisa Rosenbaum: Beta.
+Nathan Stack: up in that call.
+Lisa Rosenbaum: Yeah, documentation is going to be a huge one.
+Lisa Rosenbaum: And, you know, like having that documentation for us and
+Lisa Rosenbaum: for the clients, you know, because that way, you know,
+Nathan Stack: Yeah.
+Lisa Rosenbaum: if we launch something and it changes, you know,
+Lisa Rosenbaum: we've got to be able to get the clients
+Lisa Rosenbaum: the documentation on how it works. I mean, I know we have a little bit out there
+Lisa Rosenbaum: forward facing, but it's not enough to really help
+Nathan Stack: So.
+Lisa Rosenbaum: somebody through the Beta aspect of it.
+Nathan Stack: Yeah, good point. Glad you brought that one up.
+Nathan Stack: We've also got...
+Nathan Stack: Documentation in the engineering space, the product space, the support space,
+Nathan Stack: and and...
+Nathan Stack: They're not all, like, we don't have one place to go to know,
+Nathan Stack: like, here's a release or here's a where the
+Nathan Stack: material goes we should be referencing.
+Nathan Stack: Um...
+Nathan Stack: They're kind of scattered around.
+Lisa Rosenbaum: Mhm.
+Nathan Stack: Ah.
+Nathan Stack: And I think they should own that initial documentation.
+Nathan Stack: We need to take that and then figure out how we do training so that we're all
+Nathan Stack: prepared, right?
+Lisa Rosenbaum: Yeah.
+Nathan Stack: And maybe that's with their help, because we might not know,
+Nathan Stack: but like that's a team team effort. But then we've got to figure out how to
+Nathan Stack: get this customer facing documentation going and everyone,
+Nathan Stack: no one wants to do it like.
+Nathan Stack: We, I mean, our technical writer doesn't want to,
+Nathan Stack: doesn't seem to be doing it. We're not, product's not doing it,
+Nathan Stack: engineering's not doing it. We should probably just figure out how
+Nathan Stack: we're going to do it. I don't know.
+Lisa Rosenbaum: Okay. All right. I didn't know if we had specific people
+Lisa Rosenbaum: that, you know, did the forward facing or if it's just
+Lisa Rosenbaum: something that we put together, you know, because we had to go through like either
+Nathan Stack: Pat.
+Lisa Rosenbaum: marketing or a special, we had a person that was designated to.
+Lisa Rosenbaum: Create forward-facing documentation.
+Nathan Stack: I think that's important. I what I what we have out there now was
+Nathan Stack: mostly me taking like Kris Kennedy's help guides and knowledge and like and running
+Nathan Stack: it through ChatGPT and putting it together for Intercom.
+Nathan Stack: Like that's what we've got basically, right?
+Lisa Rosenbaum: Okay.
+Nathan Stack: And that does a pretty good job nowadays. Like it can take an internal training
+Nathan Stack: guide and make it customer facing pretty, pretty easy.
+Lisa Rosenbaum: Okay.
+Nathan Stack: But we still need somebody like to own that, that says, hey, release,
+Nathan Stack: did we get this done? Did we get it posted? Did we get it here?
+Nathan Stack: Did we get it there? What's missing? What needs updated?
+Nathan Stack: Like someone just has to own that. So I don't know how to do that, but.
+Lisa Rosenbaum: And to me that would be a product manager.
+Nathan Stack: I think that's a conversation worth having because I think they want to,
+Nathan Stack: I think this product, I think it's the side of product that
+Nathan Stack: product doesn't want to do is that.
+Lisa Rosenbaum: Yeah, exactly.
+Lisa Rosenbaum: Exactly. But if, I mean, if they're the product manager and they
+Lisa Rosenbaum: own that product, they need to have the internal and they
+Lisa Rosenbaum: need to have the external communication.
+Nathan Stack: They know everything about it. They built it, they know how it works,
+Nathan Stack: they know what it is.
+Nathan Stack: I guess the argument is this is helping them support it.
+Nathan Stack: It's, I don't know.
+Nathan Stack: But right now, no one's doing it.
+Lisa Rosenbaum: Yeah, and that's where we've got the holes.
+Lisa Rosenbaum: And I know this is Beta, like what we're talking about here,
+Lisa Rosenbaum: and it's not like we want to post it everywhere,
+Lisa Rosenbaum: but we've got quite a bit of clients that are doing it now,
+Lisa Rosenbaum: and they just don't have any documentation on how to do it.
+Lisa Rosenbaum: And so that's why.
+Lisa Rosenbaum: We've got clients that try it one time and they're like, oh, this sucks,
+Lisa Rosenbaum: you know, and then they go back to one, you know.
+Nathan Stack: Yeah.
+Nathan Stack: I think that's a conversation we need to have at some point here because...
+Nathan Stack: I don't know. I mean, I don't, if you're me, it's like, what do we do?
+Nathan Stack: Do we push back on them? Do we go hire someone just to do this?
+Nathan Stack: That seems like.
+Nathan Stack: Not like, I don't know, it's a full-time thing, right?
+Lisa Rosenbaum: Yeah.
+Nathan Stack: I don't know.
+Nathan Stack: I don't know, more to think about on that one.
+Lisa Rosenbaum: Yeah, that almost be.
+Lisa Rosenbaum: I don't know, it could, we had somebody that we had on our
+Lisa Rosenbaum: Support 2 team that basically kind of got pulled off Support 2 to deal with like
+Lisa Rosenbaum: all the technical writing, the forward facing behind the scenes.
+Nathan Stack: Yeah.
+Lisa Rosenbaum: and then she would jump in and help because she knew everything because of
+Lisa Rosenbaum: all the documentation, then she could jump in and help with
+Nathan Stack: Mm.
+Lisa Rosenbaum: things at times. So.
+Nathan Stack: I mean, I thought maybe we just need to find
+Nathan Stack: someone on the support team that's really. ..
+Nathan Stack: Well-versed and good, you know, good writing skills that can do this 1/4
+Lisa Rosenbaum: I have.
+Nathan Stack: or half of their time, right?
+Lisa Rosenbaum: Yep.
+Nathan Stack: And anytime something ships, it needs to go to that person with enough
+Nathan Stack: time before it ships to get that written and documented and built and done, right?
+Lisa Rosenbaum: Yeah, yeah.
+Lisa Rosenbaum: Exactly.
+Lisa Rosenbaum: I mean, if product's not going to own it, where first off,
+Lisa Rosenbaum: I think product should own it. If they're not going to, then we need to,
+Lisa Rosenbaum: yeah, look at getting a support person
+Lisa Rosenbaum: designated to start writing some of this stuff.
+Nathan Stack: Product downed at ATG, right?
+Lisa Rosenbaum: Well...
+Lisa Rosenbaum: product, did all the back end and they did all the
+Lisa Rosenbaum: release notes. And then Lacey was like on our team and
+Lisa Rosenbaum: she would then create the documents for forward facing.
+Lisa Rosenbaum: I thought about calling her and seeing how happy she was there.
+Nathan Stack: Yeah.
+Lisa Rosenbaum: Ha ha ha!
+Nathan Stack: Is she a Tier 2 Support?
+Lisa Rosenbaum: Yeah, she was. She knew a wave bid inside now, you know.
+Nathan Stack: Did she do more support or did she do more like of the documentation stuff?
+Lisa Rosenbaum: More of the documentation.
+Nathan Stack: That's going to be a hard one for me to get through is another writer on Stack.
+Nathan Stack: But I would sure love to just have proper documentation. So.
+Lisa Rosenbaum: Yeah.
+Lisa Rosenbaum: Yeah. And it's something that you could, I mean,
+Lisa Rosenbaum: she could even maybe own the churn report, you know,
+Lisa Rosenbaum: because we're getting busy enough that we were having a hard time keeping up with
+Nathan Stack: Yeah.
+Lisa Rosenbaum: some of that type of stuff, you know, own, you know, just a few of those other.
+Lisa Rosenbaum: Things that are out there that we that our team.
+Lisa Rosenbaum: is trying to get done.
+Nathan Stack: What was her? What was her name?
+Lisa Rosenbaum: Uhh...
+Lisa Rosenbaum: Lacey.
+Lisa Rosenbaum: LACE.
+Lisa Rosenbaum: What was her last name?
+Lisa Rosenbaum: Yeah.
+Lisa Rosenbaum: I don't know, I've been in here.
+Nathan Stack: Mm.
+Lisa Rosenbaum: Oh, I bet I'm friends with her on LinkedIn.
+Lisa Rosenbaum: Let me look, sir.
+Lisa Rosenbaum: Speaking of LinkedIn.
+Lisa Rosenbaum: Were we going to try to get ahold of that?
+Lisa Rosenbaum: That guy that...
+Lisa Rosenbaum: with the comic books or the cards.
+Nathan Stack: Oh, the Stack, whatever.
+Lisa Rosenbaum: Um...
+Lisa Rosenbaum: Yeah, you would. Yes, yeah.
+Nathan Stack: You know, I reached out to him, I never heard back.
+Lisa Rosenbaum: Okay, yeah, you had said that you were gonna try
+Lisa Rosenbaum: again.
+Nathan Stack: It's probably like, it'd be fun to talk to him.
+Nathan Stack: Like getting anything going there is going to not be possible just without
+Nathan Stack: having an engineering team right now. Right? Was it Lacey Dingman?
+Lisa Rosenbaum: Yeah, true.
+Lisa Rosenbaum: No.
+Lisa Rosenbaum: I.
+Nathan Stack: Well, not a big deal. I, I would be curious to think about that,
+Lisa Rosenbaum: And...
+Lisa Rosenbaum: God, what the hell was our last name?
+Nathan Stack: but...
+Lisa Rosenbaum: I know.
+Nathan Stack: It really is like.
+Lisa Rosenbaum: In just a second.
+Nathan Stack: It's a stressful thing for me because I'm like,
+Nathan Stack: I try to scramble to put it together because we don't have anyone doing it and
+Nathan Stack: it gets done halfway, right?
+Lisa Rosenbaum: Yeah.
+Nathan Stack: Is there anyone that you've worked with on the support side that I know you don't
+Nathan Stack: work with them that much, but that you think would be really good
+Nathan Stack: at that?
+Lisa Rosenbaum: Um...
+Lisa Rosenbaum: I guess I don't have enough experience with them.
+Nathan Stack: Yeah.
+Lisa Rosenbaum: on what they're doing.
+Nathan Stack: Yeah, I figured you're not spending that much
+Nathan Stack: time with them.
+Nathan Stack: You, if you think of her name, send it to me.
+Lisa Rosenbaum: Okay, I just reached out to a coworker and then.
+Nathan Stack: I would.
+Nathan Stack: I wouldn't tell her that it's a serious thing,
+Nathan Stack: because I probably won't be able to get that.
+Lisa Rosenbaum: I probably won't even, yeah, I won't talk to her, but I'll let you,
+Nathan Stack: Yeah.
+Lisa Rosenbaum: you know, at least Facebook request or LinkedIn
+Nathan Stack: Well, but then...
+Lisa Rosenbaum: request for, yeah.
+Nathan Stack: I can bring that up too and say, hey.
+Lisa Rosenbaum: Rasmussen.
+Nathan Stack: By the way, I know that we have this connection who
+Lisa Rosenbaum: Rasmussen.
+Nathan Stack: was a technical writer at ATG, and I think we need that,
+Nathan Stack: and it might open some eyes.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: Rasmussen or Rusman? Rasmussen.
+Lisa Rosenbaum: RASMUSSENLACE is our first name.
+Nathan Stack: Mm.
+Nathan Stack: I don't know.
+Nathan Stack: Well, she, you thought she did a good job.
+Lisa Rosenbaum: Yeah, she does a great job of technical writing.
+Lisa Rosenbaum: I mean, that's what she absolutely loves.
+Nathan Stack: Yeah, I tell you, because like over the weekend we were
+Nathan Stack: getting the support people posting in our Auction Flex forum, you know, questions.
+Nathan Stack: And I just go search for some of them in the help docs. Some of them were there,
+Nathan Stack: some of them weren't, but like I just want to start sharing
+Nathan Stack: them to people so they know where to go, they know they can get there.
+Nathan Stack: And then if we don't have one, we flag it and we go at it.
+Nathan Stack: Like it should just be a flywheel. Like.
+Nathan Stack: You provide that every time somebody asks a question. If we don't have it,
+Nathan Stack: it gets submitted, it gets created, it gets added, and then we just like,
+Nathan Stack: over time, we get it all.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: No, alright, I'm complaining now.
+Lisa Rosenbaum: Yeah.
+Lisa Rosenbaum: We.
+Lisa Rosenbaum: We went ahead and.
+Lisa Rosenbaum: took that document and made it front forward facing for the mobile so we could
+Lisa Rosenbaum: get it out to a couple clients. So.
+Nathan Stack: Yeah.
+Nathan Stack: You want me to get it on the website then?
+Lisa Rosenbaum: That would be great.
+Nathan Stack: Um...
+Nathan Stack: Still got a few minutes.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: I'm going to share my screen.
+Nathan Stack: So, looking at the 360 Help Center.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: Kira brought up something too that I think would be good.
+Nathan Stack: Can you see my screen now?
+Lisa Rosenbaum: Yeah.
+Nathan Stack: We should probably move reports back into post auction.
+Nathan Stack: It was new and so we made it its own thing,
+Nathan Stack: but we should probably put reports in post auction and then do like a webcast
+Nathan Stack: here, its own bucket.
+Lisa Rosenbaum: Oh, I like that. I don't like the other help.
+Nathan Stack: Um...
+Lisa Rosenbaum: I don't like that. I think we need to reword that something
+Lisa Rosenbaum: because nobody understands what other help is.
+Nathan Stack: I know there's just so many like random like general account global payment like
+Lisa Rosenbaum: Um...
+Nathan Stack: it's kind of that catch-all.
+Lisa Rosenbaum: I mean, this is all supposed to be the new
+Lisa Rosenbaum: inventory service is what it was supposed to be. That's what they created it for.
+Nathan Stack: Other.
+Lisa Rosenbaum: But it, yeah, the other.
+Nathan Stack: The only thing is we can only have 6 tiles like this.
+Nathan Stack: There's different like layouts, but if you like the tile view,
+Lisa Rosenbaum: Okay.
+Nathan Stack: you can only have 6.
+Lisa Rosenbaum: Gotcha.
+Nathan Stack: So maybe that needs to be just relabeled like account and inventory Beta for now,
+Nathan Stack: you know something.
+Lisa Rosenbaum: Yeah, but then where does that? I think at the bottom it talks about
+Nathan Stack: Hello.
+Lisa Rosenbaum: global payments.
+Nathan Stack: Yeah, where would that go?
+Lisa Rosenbaum: So that could go in pre-auction though, because that's something that they need
+Lisa Rosenbaum: to get going right away.
+Nathan Stack: Stop, it could go on post auctions because
+Nathan Stack: that's when you need your payments too, like.
+Lisa Rosenbaum: Yeah, that's true. That's true.
+Nathan Stack: I don't know, but if you need it ahead of time.
+Lisa Rosenbaum: Unless we just put, you know, the inventory service in the pre-auction.
+Lisa Rosenbaum: Section.
+Nathan Stack: Yeah.
+Nathan Stack: Well, it's tough because like, okay, inventory service.
+Nathan Stack: should be in the cataloging of pre-auction, right?
+Lisa Rosenbaum: Yes, yes.
+Nathan Stack: Like once we're out of Beta, all of these should get plugged into the
+Nathan Stack: pre-auction. Like, it's just weird because we're supporting
+Nathan Stack: 2 systems right now.
+Lisa Rosenbaum: Yep.
+Lisa Rosenbaum: And we will be for a while because people aren't.
+Nathan Stack: A while.
+Lisa Rosenbaum: aren't going to just jump over to tier 2 even though we release it to everyone.
+Nathan Stack: I know. That's what I'm, that's my biggest fear.
+Nathan Stack: And that's what I said last week is like, guys, we're going to go GA on this thing.
+Nathan Stack: And what are we going to do in 12 months when only half our people are on it?
+Nathan Stack: And half Rob, we want, are we going to keep maintaining that
+Nathan Stack: forever?
+Lisa Rosenbaum: Mhm.
+Nathan Stack: And that's what we're going to get stuck in.
+Lisa Rosenbaum: Pat.
+Nathan Stack: Um...
+Nathan Stack: Well right now we have inventory service here.
+Nathan Stack: We could at least link to this page or send this page.
+Nathan Stack: So it's better than nothing.
+Lisa Rosenbaum: Oh yeah, yep.
+Nathan Stack: But we should have.
+Lisa Rosenbaum: Yeah.
+Nathan Stack: Mobile somewhere.
+Nathan Stack: Maybe it's its own section, like the lot workspace and the item
+Nathan Stack: workspace, and then there's the mobile app.
+Lisa Rosenbaum: Yeah.
+Lisa Rosenbaum: Beta mobile app, maybe even, because we, I don't want him to think everybody has
+Lisa Rosenbaum: access to that.
+Lisa Rosenbaum: I don't know.
+Nathan Stack: I think we could just say inventory service, Beta users only,
+Lisa Rosenbaum: I.
+Nathan Stack: and then we have it under that, right?
+Lisa Rosenbaum: Oh, okay, yeah, yeah, yeah, that works.
+Nathan Stack: Okay, send me what you have. I'll try to get a page added here and we
+Nathan Stack: can you can like.
+Nathan Stack: We can go back and forth on it. I think I only have the rights to do it
+Nathan Stack: right now, but...
+Lisa Rosenbaum: Okay, I just exported out what was in what I
+Lisa Rosenbaum: had there. And we used that because it really,
+Lisa Rosenbaum: there wasn't anything more behind the scenes stuff. It was all forward facing.
+Lisa Rosenbaum: So I just exported that out and made a PDF out of it.
+Nathan Stack: Mm.
+Lisa Rosenbaum: and then we send it to the client.
+Nathan Stack: What's beautiful, Lisa, is Claude is connected to Intercom and I
+Nathan Stack: can just say I can run it through Claude and then tell it to go post it here and
+Nathan Stack: it will.
+Lisa Rosenbaum: Oh my God, really? We need to get one of these lunch and
+Nathan Stack: I just have to do it.
+Lisa Rosenbaum: learns for Claude, man.
+Nathan Stack: I know. That's only for me with the rights,
+Nathan Stack: but like, it's so easy.
+Lisa Rosenbaum: Ha ha ha ha!
+Lisa Rosenbaum: Ohh.
+Lisa Rosenbaum: Mhm.
+Nathan Stack: So...
+Lisa Rosenbaum: Wow.
+Nathan Stack: All right, well shoot me that over. I'll get it added.
+Nathan Stack: Let's get a few things rolling at least for now to help.
+Lisa Rosenbaum: Okay.
+Nathan Stack: Feel good about going into that call tomorrow,
+Nathan Stack: then I think we have a really good list of requests.
+Lisa Rosenbaum: Yeah, and um, we had we have a recording of me doing...
+Lisa Rosenbaum: like the mobile app. So we started sharing that yesterday to a
+Lisa Rosenbaum: couple people.
+Nathan Stack: Okay, we need to turn that into a video or
+Lisa Rosenbaum: So...
+Nathan Stack: training video somehow, right?
+Lisa Rosenbaum: Yeah.
+Nathan Stack: OK.
+Lisa Rosenbaum: You know, and I don't know if I told you this or
+Lisa Rosenbaum: not, but like the webcast auctions.
+Nathan Stack: Yeah.
+Lisa Rosenbaum: I mean, I really think that if we have the how-to
+Lisa Rosenbaum: guide.
+Lisa Rosenbaum: and we do a video on how to run the mobile app, you know,
+Lisa Rosenbaum: keep it quick and short, I think that might be enough.
+Lisa Rosenbaum: For people to learn, I mean, the, I mean, your app's not that difficult.
+Lisa Rosenbaum: And so, I mean, just putting a little web video instead
+Lisa Rosenbaum: of having live training. I mean, we might give them the option to do live
+Lisa Rosenbaum: training as well, but maybe send out the video first.
+Lisa Rosenbaum: And then if they have questions, you know, then reach out for live training on it.
+Lisa Rosenbaum: Do we have somebody that could just do a run-through training on it on how to,
+Nathan Stack: Yeah.
+Lisa Rosenbaum: you know, work it?
+Lisa Rosenbaum: Because that would be one last thing we have to pull in, you know, support for.
+Nathan Stack: It was like webcast, mobile, not just good training,
+Nathan Stack: but it's like training, documentation, and a video.
+Lisa Rosenbaum: Yep.
+Nathan Stack: That would be a good thing for us to maybe.
+Nathan Stack: Yeah, on our quarter three priority list.
+Nathan Stack: get marketing to team up with us and sign off that we're going to get that done in
+Nathan Stack: quarter three and knock it out, right?
+Lisa Rosenbaum: Okay, that would be great.
+Nathan Stack: Okay.
+Nathan Stack: Well...
+Nathan Stack: Let's run with what we've got then for now.
+Lisa Rosenbaum: Okay.
+Nathan Stack: Cool.
+Lisa Rosenbaum: Sounds like a plan.
+Nathan Stack: We'll spend some more time tomorrow.
+Lisa Rosenbaum: Oh yes, we will. So because we've got, yeah, that success support.
+Nathan Stack: All right.
+Lisa Rosenbaum: We've got the OPS next step. We got our one-on-one.
+Lisa Rosenbaum: We got the UAT this afternoon. So you'll be seeing a lot of me this week.
+Nathan Stack: What's this afternoon? I don't have that one.
+Lisa Rosenbaum: The search UIT follow-up.
+Nathan Stack: Oh, I didn't get that one.
+Lisa Rosenbaum: Ohh.
+Nathan Stack: I'll be OK.
+Lisa Rosenbaum: Okay.
+Nathan Stack: I'll let you guys run with that one.
+Lisa Rosenbaum: Okay.
+Nathan Stack: All right.
+Lisa Rosenbaum: Sounds good. All right. Thanks, Dave. Yep. Bye.
+Nathan Stack: Thanks, Lisa. Talk to you tomorrow.

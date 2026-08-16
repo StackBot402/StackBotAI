@@ -1,0 +1,84 @@
+00:00:01 Nate
+Adam, how are you? Pretty good. I take it you got the message yesterday. I think that's a lot of work. So, I need to make sure that the user is satisfied with the response. Yeah, I wanted to reach out because you use our product to ship and I think you use it quite a bit. I got a notice and an update from them on something. I wanted to talk to you before they send the note. You know, I think this is going to be important. So, we should talk about it. You use that still through auction plex, right? Yep. The FedEx piece of that is FedEx is discontinuing the API that is built into it. And that is going to stop working on June first. It caught me off guard and I was like, well, shit. But that's not much time, and I know you use a lot. So I wanted to give you a heads up and just see how much you use it. How big of a problem that's going to be if you have other options. Just talk it through.
+00:00:57 Speaker 2
+We use that exclusively for shipping. The point to ship. Because it's integrated so deeply into Auction Flex. So we use all three carriers though. So if it's going to be a couple week kind of deal, we can use UPS and postal temporarily. If it's just not ever going to work again, we might have to go back to the drawing board. FedEx has been wanting me to update something on my end for a new API coming out or maybe it's the one that's ending. They want me to get moved over to the new one. Will doing that fix our issue or does Point Ship not have any integration for that new one?
+00:01:54 Nate
+Point to ship is not going to have one for the new one. I think point to ship as a whole does not sound like they have a great long term outlook between you and I. I think we need to find a better long term option to integrate in. So I don't know that this is only going to be a couple week thing. Now it sounds like USPS and UPS are still working fine. And those are okay, but I don't want to give you confidence that they're going to have that fixed in a few weeks or what is there? We're talking about it internally. We got to figure this out. Like that's probably not the best long term solution for us either. There are a lot of these other ones out there, and we should probably find one that's a little bit better.
+00:02:39 Speaker 2
+I was under the impression it was owned by the same parent company.
+00:02:44 Nate
+So it used to be. It's not anymore. Since we branched out and we're different, there's the company that still owns it, and they don't have a huge interest in it. I don't think it's what they want to continue to do long term. I don't know the outlook entirely. I just don't have a lot of personal confidence that that's going to be the best thing.
+00:03:12 Speaker 2
+We were definitely open. We've used others in the past. We've used Pirate Ship and Ship Station before we used Point Shift. They worked. I probably my shipping department guys are kind of liked it. I know they it took them a while to start liking point to ship, but now it's if we had a choice, I don't think they'd want to switch out just because of how nicely it integrates.
+00:03:51 Nate
+How different are the FedEx rates with UPS and USPS? Is it a big difference? I just do that so much more than I think. I don't know.
+00:03:59 Speaker 2
+It depends on your volume and your, we have local reps for both of them that are pretty consistently battling it out. We go back and forth, and then they'll do a price increase, and then the other one will be cheaper. We literally just use whichever one is immediately cheaper on each shipment for the customer. Sorry I am paying for my student to drive to here. No you are good. That's it's not a thank you. It's not a huge deal for us to just use UPS or postal.
+00:04:38 Speaker 2
+In a situation like that, thank you. You too. I would need to go and look at the pile in the warehouse and just see what there is more of currently because it kind of switches from month to month. But it could potentially not be a very big deal for us at all. If UPS has already pretty well beaten out FedEx on most stuff, it might be kind of an issue.
+00:05:14 Nate
+I wonder if that's not happening. I looked across the board, and the number of people using FedEx this year was cut in about half from the number of people using it last year. So I don't know if they were shutting people off or doing something with their account or if rates had gone up, but that may be the case. It could be different for you.
+00:05:37 Speaker 2
+I am not sure what they have going. I know UPS got a lot more aggressive, and in the last few months, we've lost our local FedEx rep. I don't know if they replaced him yet, but we haven't really had anybody talk to us about pricing. So yeah, I know it's not much information to help in that, but we'll be able to figure out something to continue. Whether it's with just those other providers or we'd be open to integrating another one. Like I said, we've probably already got accounts with any one of the other major ones.
+00:06:20 Nate
+i'd be I'd be really curious if you had feedback on those other providers too. If there is one that you really like which one why? You know what makes it special likeum, if we integrated, they all kind of do the same thing. But 
+00:06:37 Speaker 2
+Exactly. I would think if it's integrated, it's not real. Any of them are going to be better than point shift for their web-based solutions. The part that you want to change settings is cumbersome, but we figured it out and it works. So I would assume pretty much any of the major ones would be fine. And all of our pricing for the shipments is based on our account that we have linked. Pricing doesn't really come into play. I didn't think that would matter much to us.
+00:07:16 Nate
+I remember Point Ship tried to get and pass along special pricing because they were getting a bulk discount. And then FedEx and UPS and all the big names came in and put a stop to that pretty fast. You have to use your own account now to tie to all of them.
+00:07:36 Speaker 2
+I know Pirate Ship. I believe it still has some kind of discounts, like general discounts off of retail for FedEx and UPS, or at least they used to. That's maybe an option. But I guess it would depend if most of the customers that are using the integrated version are shipping enough to have discounts with the carriers. That would probably be the biggest deciding factor.
+00:08:11 Nate
+I hope this doesn't put your shipping team through a big strain. It sounds like it'll be manageable, but I do feel bad. It's short notice, so you're going to get an email from Point to Ship in the next day or two. I didn't want this to catch you off guard. I hate that we're doing this now, but yeah.
+00:08:32 Speaker 2
+I appreciate the heads up and I'll try and keep an eye out for any updates if you guys come up with any changes on it.
+00:08:43 Nate
+And if you find anything out there that you think is awesome, let me know. I think we've got a product team that'll probably start digging into this more than we have just with some of the news and see if there are other options and find out where that fits on our roadmap and all that good stuff, but none of it's up there very high yet. But it might be sooner than later. How's everything else going in your world? We haven't talked in a while. I think you talked to John Austin on the marketing side a little bit, but things going well?
+00:09:16 Speaker 2
+Pretty well. We moved to a new facility in January, and we've got double the space now, so we've got a lot more space. Optimize our process so now we're able to do weekly sales pretty steadily.
+00:09:31 Nate
+That's great. You want a big featured spot? Was it last week?
+00:09:39 Speaker 2
+We have one pretty much every week now. We kind of stopped for a while; they were getting a little bit expensive, but they've been fairly reasonable again.
+00:09:49 Nate
+They've come back down to earth a little more. You are right. There have been a few weeks where you can get them for. I was starting to question where they were going for a little while. I shouldn't say that.
+00:10:00 Speaker 2
+But we've got a pretty good idea of what our return is on one. So we'll go to about breakeven on them just because it gets new customers that we wouldn't have had before. But some people out.
+00:10:19 Nate
+Of that too and come back.
+00:10:21 Speaker 2
+Exactly. Hopefully someone will come back in the future.
+00:10:25 Speaker 2
+We've got it pretty well dialed in, though how much business it does for us average.
+00:10:35 Nate
+That's great.
+00:10:36 Speaker 2
+I mean, on that note, I do have a question for you. Coin Rolls LLC? Yeah. I've been hearing from some of our customers that they've changed their name four times in the last year, and they're just selling a lot of shady stuff. That's maybe not helping the overall image of Piper.
+00:11:04 Nate
+I am looking at that one right now as well. I don't think it is technically the same people, but I think there is some relationship there. This one in particular had been selling on eBay, I think, and they had really good reviews. But I've gotten a few.
+00:11:26 Nate
+Similar calls that have me worried. I am not even sure we have them up there live right now.
+00:11:36 Nate
+This stuff's getting harder and harder to police without adding a bunch of new behaviors, and we're going to need to. I think there is a lot of potential here.
+00:11:54 Speaker 2
+I was just curious about it. I don't actually remember what the whole thing was, the one I had heard was related to them.
+00:12:08 Nate
+I don't know the coin world well enough. I am starting to learn it better. It is an interesting networking group of people out there. All of these out of New Jersey just seem to be something is going on with them. I don't get it.
+00:12:27 Speaker 2
+One of the customers was telling me about a high bid feedback group on Facebook. That was where a bunch of these customers had figured out that it was probably the same thing or saying the same person, as it was explained to me. But like you said, maybe it's just a related group of people.
+00:12:54 Nate
+But that's good to know. If you see that stuff, I do like, i really do care about making sure we don't get a bad reputation for that type of thing out there. Andum, So if you.
+00:13:06 Speaker 2
+We do our best to avoid being an auction that's going to bring that kind of attention.
+00:13:13 Nate
+You guys do really well. I will give you that. You are easy for us, Adam. You get we don't get any complaints. I think if we have you, you'd squirm away fast. So you guys do fantastic work and you always call me back. I appreciate that. Well, if you ever need anything, feel free to reach out. I'm happy to jump on and look at anything or work with you if you have any ideas. Otherwise, I'm glad to hear things are good.
+00:13:49 Nate
+Are going well overall.
+00:13:51 Speaker 2
+Definitely, I'll get in touch if I think of anything.
+00:13:57 Nate
+Sounds good. It's good catching up with you. If I hear or learn more on the shipping side, I will be the first one to share that. Just heads up, it's gonna happen faster than you think on the FedEx side.
+00:14:12 Speaker 2
+So, good deal. Thank you.
+00:14:15 Nate
+Thanks, Adam. Good talking to you. Have a good afternoon.

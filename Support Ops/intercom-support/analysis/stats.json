@@ -1,0 +1,12 @@
+{
+  "total": 38313,
+  "voicemail": 1468,
+  "tooShort": 1747,
+  "parseError": 0,
+  "nonEnglish": 259,
+  "noQuestion": 11,
+  "auctioneer": 15195,
+  "bidder": 7080,
+  "unknown": 12553,
+  "elapsedSec": 8.8
+}

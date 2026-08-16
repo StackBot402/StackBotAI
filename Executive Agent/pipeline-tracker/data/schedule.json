@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "weekday": "Sunday",
+  "time": "07:00",
+  "timezone": "America/Chicago",
+  "catch_up": true,
+  "email_from": "stackbot.alerts@gmail.com",
+  "email_to": "nate@hibid.com",
+  "slack_dm_user_id": "U0BBUGMDZ1D",
+  "send_mode": "attach",
+  "onedrive_local_root": "C:\\Users\\NathanStack\\OneDrive - 402 Ventures",
+  "onedrive_web_root": "https://402ventures-my.sharepoint.com/personal/nathan-stack_hibid_com/Documents"
+}

@@ -1,0 +1,48 @@
+---
+description: Warehouse dim values that don't match business reporting logic
+alwaysApply: true
+---
+
+# Account Overrides
+
+The warehouse `dim.charge_account` table has values that **don't match** how the business categorizes these accounts for revenue reporting. Always apply these overrides.
+
+## Account 61 — AudioVideo Setup Fee
+- **Warehouse says**: `category = 'Software'`
+- **Business logic**: belongs in **HiBid (Marketplace)** AND in **HB Setup Fees** sub-column
+- Reason: $25 AudioVideo setup fee is a marketplace fee, not a software product
+
+## Accounts 24, 32, 134, 135, 136, 137 — Auction Flex products
+- **Warehouse says**: `parent_account_id = 1` (would classify as AF360)
+- **Business logic**: belong in **Auction Flex** (the legacy/desktop product)
+- This is why every Auction Flex / AF360 query has these IDs explicitly listed in `IN (...)` / `NOT IN (...)` clauses
+
+## Account 137 — AFX Cloud Outright Purchase (description-based split)
+- **Warehouse says**: all line items on `ca.id = 137` are "AFX Cloud - Outright Purchase"
+- **Business logic**: Cloud-seat OPs go to **AFCloud (col D)**; tangible hardware accessories invoiced on this same account go to **Hardware (col X)**
+- Hardware-keyword regex (case-insensitive): `MAGNETIC STRIPE READER | MA20 CABLE | MAGNETIC ANTENNA MOUNT | RF MODEM | HMA6`
+- Examples seen: "AUCTION FLEX MAGNETIC STRIPE READER IDMB-334133B", "MA20 CABLE", "MAGNETIC ANTENNA MOUNT HMA6", "RF Modem"
+- Reason: These are physical hardware items historically invoiced under the AFCloud OP account but are not subscription/seat revenue.
+
+## Account 79 — Private Label Push Notification
+- **Warehouse says**: `category = 'Advertising'`, parent = null
+- **Business logic**: belongs in **HB Browser (col O)** sub-column — it's a browser/push notification advertising product
+- Reason: Same product family as accounts 67/68 (State/National Browser Notifications); rolls up into the weekly Advertising bucket alongside those.
+
+## Account 331 — Onboarding Fee (a.k.a. "Onboarding Success Package")
+- **Warehouse says**: `label = 'Onboarding Fee'`, `category = 'Payments'`, `parent_account_id = 18`, `v1_mapping = 'Onboarding Success Package'`
+- **Business logic**: Advertising — gets its own daily column (col Z in 2026, "Onboarding Success Pkg (CB)", to the right of AF360) and rolls up into the **Fixed Advertising** weekly bucket (not AF360)
+- **Pricing**: $500 flat per onboarding
+- **Launch**: 6/1/2026 (first three invoices: 6/1, 6/3, 6/5)
+- **Why not "Payments"**: this is a one-time professional-services / setup fee, not a payments-processing fee.
+- **Reclassification 6/21/2026**: moved from AF360 weekly bucket to Advertising per user direction ("onboarding support package in advertising").
+
+## Account 298 — HiBid Customer Spotlight (a.k.a. Seller Spotlight)
+- **Warehouse says**: `category = 'Marketplace'`, parent = null
+- **Business logic**: belongs in **Advertising** for the weekly rollup AND in **Customer Spotlight (col V)** sub-column on the daily detail
+- Reason: Spotlight is sold as ad-placement inventory (sellers pay a flat $5,000 to be featured) — same business meaning as the other Advertising accounts. The dim's `Marketplace` tag is a warehouse miscategorization.
+- Top-level rule consequence: HiBid Marketplace must **exclude** 298; Fixed Advertising must **include** 298. See `revenue-categories.mdc`.
+
+## Maintenance Notes
+- When you discover a new dim mismatch, document it here AND update the affected mapping in `revenue-categories.mdc` or `revenue-detail-mappings.mdc`.
+- Never "fix" the dim table — these overrides are intentional reporting choices that may differ from how Finance/Engineering categorizes internally.

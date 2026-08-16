@@ -1,0 +1,40 @@
+{
+  "specialist": {
+    "name": "DJ Anderson",
+    "email": "dj-anderson@hibid.com",
+    "title": "Payments Specialist"
+  },
+  "metric": {
+    "description": "Month-over-month growth in Global Payments processing volume, excluding HiBid MID",
+    "sourceFile": "output/volume/volume-monthly-totals-ex-hibid-mid.csv",
+    "amountField": "totalVolumeWithoutHiBidMid"
+  },
+  "tiers": [
+    { "minGrowth": 1000000, "maxGrowthExclusive": 2000000, "bonus": 100, "label": "$1-1.9M" },
+    { "minGrowth": 2000000, "maxGrowthExclusive": 3000000, "bonus": 250, "label": "$2-2.9M" },
+    { "minGrowth": 3000000, "maxGrowthExclusive": 4000000, "bonus": 500, "label": "$3-3.9M" },
+    { "minGrowth": 4000000, "maxGrowthExclusive": 5000000, "bonus": 750, "label": "$4-4.9M" },
+    { "minGrowth": 5000000, "maxGrowthExclusive": null, "bonus": 1000, "label": "$5M+" }
+  ],
+  "email": {
+    "fromName": "Nate"
+  },
+  "specialistSlack": {
+    "slackUserId": "U0BDZ0QAWQY"
+  },
+  "payrollSlack": {
+    "greetAs": "Kenzie",
+    "recipients": [
+      {
+        "name": "Kenzie Garrison",
+        "slackUserId": "U0BCYBNK6M9",
+        "title": "HR Manager"
+      },
+      {
+        "name": "Chris Stiegal",
+        "slackUserId": "U0BD49G15DE",
+        "title": "CFO"
+      }
+    ]
+  }
+}

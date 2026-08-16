@@ -1,0 +1,12 @@
+.env
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+output/*.html
+output/*.csv
+output/cache/*.json
+!output/cache/.gitkeep

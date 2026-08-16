@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bidder Solutions Tree — HiBid Support</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#F6F8FA;color:#1A202C;min-height:100vh}
+.header{background:#0F172A;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.hl{display:flex;align-items:center;gap:10px}
+.hi{width:28px;height:28px;border-radius:7px;background:#6366F1;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ht{font-size:15px;font-weight:600;color:#fff}
+.hs{font-size:11px;color:#475569;margin-top:2px}
+.hc{font-size:11px;color:#64748B;background:#1E293B;padding:4px 10px;border-radius:20px;white-space:nowrap}
+.sla-bar{background:#1E293B;padding:8px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.sla-title{font-size:10px;font-weight:700;color:#475569;text-transform:uppercase;letter-spacing:.06em}
+.sla-item{display:flex;align-items:center;gap:5px;font-size:11px;color:#94A3B8}
+.sla-val{font-weight:600;color:#CBD5E1}
+.sla-div{color:#334155}
+.wrap{max-width:700px;margin:0 auto;padding:20px 20px 48px}
+.ki{background:#FFFBEB;border:1px solid #FDE68A;border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.ki-row{display:flex;align-items:flex-start;gap:10px;margin-bottom:6px}
+.ki-row:last-child{margin-bottom:0}
+.ki-icon{font-size:14px;flex-shrink:0;margin-top:1px}
+.ki-text{font-size:12px;color:#78350F;line-height:1.5}
+.ki-text a{color:#92400E;font-weight:500}
+.ki-sub{font-size:11px;color:#92400E;line-height:1.5;padding-left:24px;margin-top:4px;padding-top:4px;border-top:1px solid #FDE68A}
+.bc{display:flex;gap:3px;align-items:center;flex-wrap:wrap;min-height:20px;margin-bottom:10px;font-size:11px;color:#94A3B8}
+.bc-i{color:#64748B}
+.q{font-size:14px;font-weight:500;color:#1A202C;margin:0 0 10px;line-height:1.4}
+.opts{display:flex;flex-direction:column;gap:5px}
+.opt{padding:9px 14px;border-radius:8px;cursor:pointer;background:#F8FAFC;border:1px solid #E2E8F0;color:#1A202C;font-size:13px;text-align:left;line-height:1.35;transition:background .1s,border-color .1s;font-family:inherit}
+.opt:hover{background:#F1F5F9;border-color:#CBD5E1}
+.opt.ev{border-left:3px solid #EAB308;padding-left:11px}
+.dc{border-radius:12px;overflow:hidden;border:1px solid #E2E8F0;margin-top:4px}
+.dh{padding:12px 14px}
+.dc.hub .dh{background:#EFF6FF;border-bottom:1px solid #BFDBFE}
+.dc.auctioneer .dh{background:#FFFBEB;border-bottom:1px solid #FDE68A}
+.dc.escalate .dh{background:#FFF1F2;border-bottom:1px solid #FECDD3}
+.dc.kb .dh{background:#EFF6FF;border-bottom:1px solid #BFDBFE}
+.dc.resolved .dh{background:#F0FDF4;border-bottom:1px solid #BBF7D0}
+.dc.event .dh{background:#FEF9C3;border-bottom:1px solid #FDE68A}
+.dt{font-size:13px;font-weight:600;margin:0 0 4px}
+.dc.hub .dt,.dc.kb .dt{color:#1D4ED8}
+.dc.auctioneer .dt,.dc.event .dt{color:#92400E}
+.dc.escalate .dt{color:#9F1239}
+.dc.resolved .dt{color:#166534}
+.dn{font-size:12px;color:#475569;line-height:1.5;margin:0 0 6px}
+.dl{font-size:11px}.dl a{color:#64748B;text-decoration:none}.dl a:hover{text-decoration:underline}
+.esc-box{background:#FFF1F2;border-top:1px solid #FECDD3;padding:10px 14px}
+.esc-title{font-size:10px;font-weight:700;color:#9F1239;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.esc-row{display:flex;gap:6px;margin-bottom:5px;font-size:12px;align-items:flex-start}
+.esc-row:last-child{margin-bottom:0}
+.esc-label{font-weight:600;color:#7F1D1D;min-width:62px;flex-shrink:0}
+.esc-val{color:#374151;line-height:1.4}
+.esc-ki{font-size:11px;color:#92400E;background:#FFFBEB;border:1px solid #FDE68A;border-radius:6px;padding:7px 10px;margin-top:8px;line-height:1.5}
+.esc-ki strong{color:#78350F}
+.rs{padding:12px 14px;background:#FFFFFF;border-bottom:1px solid #F1F5F9}
+.rh{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:10px;gap:8px;flex-wrap:wrap}
+.rl{font-size:10px;font-weight:600;color:#94A3B8;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.shortcut-row{display:flex;align-items:center;gap:6px;margin-bottom:2px}
+.shortcut-label{font-size:11px;color:#64748B}
+.shortcut-code{font-size:13px;font-weight:600;color:#1D4ED8;background:#EFF6FF;padding:3px 10px;border-radius:5px;font-family:'SF Mono',Monaco,monospace;border:1px solid #BFDBFE;letter-spacing:.01em}
+.rcopy{font-size:11px;font-weight:500;padding:6px 12px;border-radius:6px;border:1px solid #E2E8F0;background:#F8FAFC;color:#64748B;cursor:pointer;font-family:inherit;white-space:nowrap;transition:all .1s;align-self:flex-start}
+.rcopy:hover{border-color:#CBD5E1;background:#F1F5F9}
+.rcopy.ok{background:#F0FDF4;border-color:#86EFAC;color:#166534}
+.rt{font-size:12px;color:#374151;line-height:1.65;white-space:pre-wrap;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;padding:10px 12px}
+.sw{padding:10px 14px;background:#FAFAFA;border-bottom:1px solid #F1F5F9}
+.stbtn{width:100%;padding:8px 12px;border-radius:7px;border:1px solid #E2E8F0;background:#fff;font-size:12px;font-weight:500;color:#374151;cursor:pointer;font-family:inherit;text-align:left;display:flex;align-items:center;justify-content:space-between;transition:background .1s}
+.stbtn:hover{background:#F8FAFC}
+.sc{padding:12px 14px 14px;background:#fff}
+.step-item{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid #F8FAFC}
+.step-item:last-child{border-bottom:none}
+.step-num{width:20px;height:20px;border-radius:50%;background:#EFF6FF;color:#1D4ED8;font-size:10px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.step-num.warn{background:#FFFBEB;color:#92400E}
+.step-num.dot{background:#F1F5F9;color:#64748B;font-size:14px;font-weight:400}
+.step-text{font-size:12px;color:#374151;line-height:1.55;flex:1}
+.step-text b{font-weight:600;color:#1A202C}
+.step-text em{color:#64748B;font-style:italic}
+.step-section{font-size:10px;font-weight:700;color:#94A3B8;text-transform:uppercase;letter-spacing:.07em;padding:8px 0 4px;margin-top:4px}
+.stip{background:#FFFBEB;border:1px solid #FDE68A;border-radius:6px;padding:8px 10px;font-size:11px;color:#92400E;margin-top:8px;line-height:1.5}
+.bottom-bar{display:flex;align-items:stretch;border-top:1px solid #E8ECF0}
+.tag-bar{padding:8px 14px;background:#F0FDF4;display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex:1}
+.tag-label{font-size:10px;font-weight:700;color:#166534;text-transform:uppercase;letter-spacing:.06em}
+.tag-pill{font-size:11px;font-weight:500;color:#14532D;background:#DCFCE7;padding:3px 9px;border-radius:20px;border:1px solid #86EFAC}
+.tag-note{font-size:10px;color:#4B5563;font-style:italic}
+.sla-dest{padding:8px 14px;background:#F8FAFC;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-left:1px solid #E8ECF0}
+.sla-dest-title{font-size:10px;font-weight:700;color:#64748B;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.sla-chip{font-size:10px;font-weight:500;padding:2px 7px;border-radius:10px;white-space:nowrap}
+.sla-chip.phone{background:#EFF6FF;color:#1D4ED8;border:1px solid #BFDBFE}
+.sla-chip.msg{background:#F5F3FF;color:#5B21B6;border:1px solid #DDD6FE}
+.sla-chip.email{background:#F0FDF4;color:#166534;border:1px solid #BBF7D0}
+.sla-chip.esc{background:#FFF1F2;color:#9F1239;border:1px solid #FECDD3}
+.nav{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.nb{font-size:12px;color:#64748B;cursor:pointer;background:none;border:1px solid #E2E8F0;padding:5px 12px;border-radius:6px;font-family:inherit;transition:all .1s}
+.nb:hover{border-color:#CBD5E1;background:#F8FAFC}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="hl">
+    <div class="hi"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 3h10M2 7h6M2 11h8" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+    <div><div class="ht">Bidder Solutions Tree</div><div class="hs">Route · reply · steps · tag · SLA — v5</div></div>
+  </div>
+  <div class="hc">Bidders</div>
+</div>
+<div class="sla-bar">
+  <span class="sla-title">Bidder SLAs</span>
+  <span class="sla-item">&#128222; Phone <span class="sla-val">answer &lt;45s · close 10 min</span></span>
+  <span class="sla-div">·</span>
+  <span class="sla-item">&#128172; Messenger <span class="sla-val">first reply &lt;5 min · close 1 hr</span></span>
+  <span class="sla-div">·</span>
+  <span class="sla-item">&#9993; Email <span class="sla-val">first reply &lt;1 hr · close 4 hrs</span></span>
+  <span class="sla-div">·</span>
+  <span class="sla-item">&#128680; Escalation <span class="sla-val">first response 15 min · ticket close 1 hr</span></span>
+</div>
+<div class="wrap">
+  <div class="ki" id="ki-banner" style="padding:8px 14px">
+    <div class="ki-row" style="margin-bottom:0">
+      <div class="ki-icon">&#9888;</div>
+      <div class="ki-text"><strong>Before routing:</strong> confirm this isn't a platform-wide issue. <a href="https://402ventures.atlassian.net/wiki/spaces/Support/pages/99123254" target="_blank">Known Issues</a> &nbsp;·&nbsp; <a href="https://status.hibid.com" target="_blank">HiBid Status</a> &nbsp;·&nbsp; Check Support Escalation inbox for active incidents.</div>
+    </div>
+  </div>
+  <div class="bc" id="bc"></div>
+  <div id="main"></div>
+</div>
+<script>
+const CF='https://402ventures.atlassian.net/wiki/spaces/Support/pages/';
+const SLA_NORM={phone:'10 min',msg:'1 hr',email:'4 hrs',label:'Close target'};
+const SLA_ESC={phone:'15 min',msg:'15 min',email:'15 min',label:'Escalation',note:'ticket close: 1 hr',esc:true};
+const STEPS={
+'create-account':{title:'Creating a HiBid account — walkthrough',sections:[
+  {heading:'Standard account',steps:[
+    {n:1,t:'Go to <b>hibid.com</b> and click <b>Create Account</b> in the top nav. On mobile, tap the profile icon then select Create Account.'},
+    {n:2,t:'Enter the bidder\'s <b>email address</b> and click <b>Continue</b>.'},
+    {n:3,t:'A <b>verification code</b> is sent to that email. Check inbox and spam. Enter the code and click <b>Verify</b>. If expired, click Resend passcode.'},
+    {n:4,t:'Create a <b>password</b> — at least 8 characters, must include a letter and a number or symbol.'},
+    {n:5,t:'Click <b>Agree and create account</b>. Done.'},
+  ]},
+  {heading:'Single Sign On option',steps:[
+    {n:'·',t:'Bidder can also use <b>Google, Apple, or Facebook</b>. Click the corresponding button.'},
+  ]},
+  {heading:'Important',steps:[
+    {n:'·',t:'<em>Account creation doesn\'t grant bidding access. Bidder must register for each auction individually.</em>'},
+  ]}
+]},
+'password-reset':{title:'Password reset — walkthrough',sections:[
+  {heading:null,steps:[
+    {n:1,t:'Go to <b>hibid.com</b> and click <b>Sign In</b>.'},
+    {n:2,t:'Click <b>Forgot Password</b> below the login fields.'},
+    {n:3,t:'Enter the <b>email address</b> on the account and submit.'},
+    {n:4,t:'A reset link is sent. Check <b>spam/junk</b> if not arrived within a few minutes.'},
+    {n:5,t:'Click the link, enter a <b>new password</b> (8+ chars, letter + number/symbol required), confirm it, save.'},
+    {n:6,t:'Bidder can now log in with the new password.'},
+  ]},
+  {heading:'If still failing after reset',steps:[
+    {n:'·',t:'Try <b>incognito window</b> and clear cache/cookies.'},
+    {n:'·',t:'Confirm email used matches the account email exactly.'},
+    {n:'·',t:'If reset succeeds but still can\'t log in — escalate.'},
+  ]}
+]},
+'add-payment':{title:'Adding a payment method — walkthrough',sections:[
+  {heading:null,steps:[
+    {n:1,t:'Sign in to <b>hibid.com</b>.'},
+    {n:2,t:'Click the bidder\'s <b>name in the top-right corner</b> to open the profile menu.'},
+    {n:3,t:'Select <b>Payment Method</b> from the dropdown.'},
+    {n:4,t:'Enter <b>card number, expiration date, CVV, and billing address</b>. Address must match the bank\'s records exactly.'},
+    {n:5,t:'Click <b>Save</b>.'},
+    {n:'·',t:'<em>A temporary $1 authorization hold may appear — this is not a charge and drops off within a few business days.</em>'},
+  ]},
+  {heading:'Prepaid / virtual cards',steps:[
+    {n:'·',t:'Prepaid and most virtual cards are <b>not accepted</b>. Advise bidder to use a standard credit or debit card.'},
+  ]}
+],tip:'If the card keeps failing after correct entry, have the bidder call their bank to confirm the billing address and check for blocks on online transactions.'},
+'avs-error':{title:'AVS error troubleshooting — walkthrough',sections:[
+  {heading:'What causes it',steps:[
+    {n:'·',t:'The billing address entered doesn\'t <b>exactly</b> match what the bank has on file. Even "St" vs "Street" causes failures.'},
+  ]},
+  {heading:'Steps to resolve',steps:[
+    {n:1,t:'Have bidder <b>call their bank</b> and ask for the exact billing address on file for the card.'},
+    {n:2,t:'Re-enter the card using that <b>exact address</b> — match every character.'},
+    {n:3,t:'If exact address still fails: <b>try a different card</b>. Some debit and prepaid cards don\'t support AVS.'},
+  ]},
+  {heading:'If multiple attempts have failed',steps:[
+    {n:'!',t:'Do NOT retry further — multiple AVS failures can trigger account suspension. Escalate if 3+ failed attempts.'},
+  ]}
+],tip:'The $1 authorization hold that appears is normal — it\'s part of card verification, not a real charge.'},
+'card-declined':{title:'Card declined — walkthrough',sections:[
+  {heading:'First checks',steps:[
+    {n:1,t:'Confirm correct <b>card number, expiration date, and CVV</b>.'},
+    {n:2,t:'Confirm <b>billing address matches bank records exactly</b>.'},
+    {n:3,t:'Check for <b>sufficient funds</b> (relevant for debit).'},
+  ]},
+  {heading:'If basics check out',steps:[
+    {n:4,t:'Have bidder <b>call their bank</b> to confirm: no block on online transactions, no block on marketplace charges.'},
+    {n:5,t:'Suggest trying a <b>different card</b>. Prepaid and some debit cards don\'t process correctly on auction platforms.'},
+  ]},
+  {heading:'Still failing',steps:[
+    {n:'·',t:'If bank confirms no issues and card still fails — escalate. May be a processor-side issue.'},
+  ]}
+]},
+'contact-auctioneer':{title:'How to contact the auctioneer — walkthrough',sections:[
+  {heading:'Method 1 — from the lot page',steps:[
+    {n:1,t:'Go to the <b>lot or item page</b> on HiBid.'},
+    {n:2,t:'Click the <b>"Contact Auctioneer"</b> button near the item description.'},
+    {n:3,t:'Fill out the <b>Feedback/Question form</b> — name, email, and question.'},
+    {n:4,t:'Click <b>Send</b>. The auctioneer is notified and will respond via the contact info provided.'},
+  ]},
+  {heading:'Method 2 — view seller contact info',steps:[
+    {n:1,t:'On the auction page, click <b>"Click here for Auctioneer Info"</b> or click the auctioneer\'s name.'},
+    {n:2,t:'The <b>Seller Details Page</b> shows company name, phone number, email, and office location.'},
+  ]},
+  {heading:'Reminder',steps:[
+    {n:'·',t:'<em>HiBid does not own, manage, or ship any items. All auction terms and post-sale arrangements are managed entirely by the individual auctioneer.</em>'},
+  ]}
+]},
+'registration':{title:'How to register for an auction — walkthrough',sections:[
+  {heading:null,steps:[
+    {n:1,t:'Find the auction on <b>hibid.com</b> and open the auction details page.'},
+    {n:2,t:'Read the <b>Terms & Conditions</b> — payment, pickup/shipping, buyer\'s premium.'},
+    {n:3,t:'Click <b>"Register to Bid"</b> — usually on the right side of the page.'},
+    {n:4,t:'Log in or create an account if prompted.'},
+    {n:5,t:'Enter or select a <b>payment method</b>. A $1 authorization hold may appear to verify the card.'},
+    {n:6,t:'Select <b>pickup or shipping</b> preference.'},
+    {n:7,t:'Check the box to <b>agree to terms</b> and click <b>Complete Registration</b>.'},
+  ]},
+  {heading:'After registering',steps:[
+    {n:'·',t:'<b>Instant approval:</b> bidder can bid right away.'},
+    {n:'·',t:'<b>Pending:</b> the auctioneer manually reviews. Can take minutes to hours. Only the auctioneer can approve.'},
+  ]}
+]},
+'captcha':{title:'CAPTCHA troubleshooting — walkthrough',sections:[
+  {heading:'Steps to try in order',steps:[
+    {n:1,t:'Switch to <b>Google Chrome</b> — highest CAPTCHA success rate.'},
+    {n:2,t:'<b>Clear cache and cookies</b> in Chrome: Settings → Privacy → Clear browsing data → Cookies + Cached images → Clear data.'},
+    {n:3,t:'<b>Disable browser extensions</b> one by one — especially ad blockers and privacy extensions.'},
+    {n:4,t:'If using a <b>VPN</b> (app or extension) — disable completely and retry.'},
+    {n:5,t:'Try a <b>different device</b> entirely.'},
+    {n:6,t:'Try a <b>different network</b> — switch WiFi to mobile data or vice versa.'},
+  ]},
+  {heading:'If nothing works',steps:[
+    {n:'·',t:'Persistent failure across all browsers/devices may indicate an IP-level block. <b>Escalate</b> — do not ask bidder to keep trying.'},
+  ]}
+]},
+'finding-auctions':{title:'Finding auctions — walkthrough',sections:[
+  {heading:'Search bar',steps:[
+    {n:1,t:'Go to <b>hibid.com</b>. Use the <b>search bar</b> to search by keyword, item type, or auctioneer name.'},
+    {n:2,t:'Use the <b>Pickup / Shipping toggles</b> to filter by delivery method. Both are on by default.'},
+    {n:3,t:'Enter a <b>location</b> (city, state, ZIP). A <b>radius selector</b> appears — default is 50 miles.'},
+  ]},
+  {heading:'Browse options',steps:[
+    {n:'·',t:'<b>All Auctions:</b> No filters.'},
+    {n:'·',t:'<b>Biddable:</b> Currently open for bidding.'},
+    {n:'·',t:'<b>Company Search:</b> hibid.com/companysearch — find by auctioneer name.'},
+    {n:'·',t:'<b>Auctions by State:</b> Browse state-specific pages.'},
+  ]}
+]},
+'edit-account':{title:'Editing account details — walkthrough',sections:[
+  {heading:null,steps:[
+    {n:1,t:'Sign in to <b>hibid.com</b>.'},
+    {n:2,t:'Click bidder\'s <b>name in the top-left corner</b> (desktop) or top-right (mobile).'},
+    {n:3,t:'Select <b>Account Info</b> from the menu.'},
+    {n:4,t:'HiBid sends a <b>6-digit verification code</b> to the email currently on file. Enter the code to unlock fields. Check spam if not received.'},
+    {n:5,t:'Update <b>name, phone, address, email, password, or username</b> as needed.'},
+    {n:6,t:'For email changes: click <b>Change email</b>, enter new address, confirm via link sent to the new address.'},
+    {n:7,t:'Click <b>Save</b>.'},
+  ]},
+  {heading:'No access to current email',steps:[
+    {n:'·',t:'Verification code goes to the current email. If inaccessible, bidder cannot make changes through self-service. Escalate for manual account review.'},
+  ]}
+]},
+'search-update':{title:'HiBid search update — walkthrough',sections:[
+  {heading:'What changed (April 15, 2026)',steps:[
+    {n:'·',t:'HiBid\'s search engine was rebuilt. Filters, layout, and location experience have all changed.'},
+    {n:1,t:'<b>Delivery filter:</b> Two clear toggles — Pickup and Shipping — replace the old dropdown. Both on by default.'},
+    {n:2,t:'<b>Location:</b> Single text field with typeahead (city, state, ZIP).'},
+    {n:3,t:'<b>Search radius:</b> Appears when location is set. Choose 25, 50, 100, 250, or 500 miles. Default is 50 miles.'},
+    {n:4,t:'<b>Preferences saved:</b> Location and filter choices remembered across sessions on the same device.'},
+    {n:5,t:'<b>State portals:</b> Entering a ZIP in a different state auto-redirects to the global marketplace.'},
+  ]},
+  {heading:'Most common issues',steps:[
+    {n:'·',t:'<b>Can\'t find expected results:</b> Check that both Pickup and Shipping toggles are on. Or the radius may be too narrow — set to Anywhere.'},
+    {n:'·',t:'<b>State portal redirect:</b> Explain that entering an out-of-state location redirects to global search — this is expected behavior.'},
+  ]}
+]}
+};
+const REPLIES={
+'pw-reset':'Hi [First Name], to reset your password, visit hibid.com and click Sign In, then select Forgot Password. You\'ll receive an email with a reset link — please check your spam or junk folder if it doesn\'t arrive within a few minutes. Once you reset, you should be able to log right in. Let us know if you need any further help!',
+'reset-email':'Hi [First Name], if you\'re not receiving the password reset email, here are a few things to check:\n\n1. Check your spam or junk folder — reset emails sometimes get filtered there\n2. Make sure you\'re entering the correct email address associated with your account\n3. Add info@mail.hibid.com to your safe senders list to ensure future delivery\n\nIf you\'ve checked all of the above and still aren\'t receiving it, please reply here with the email address on your account and we\'ll take a closer look.',
+'create-account':'Hi [First Name], creating a HiBid account is quick and free! Here\'s a step-by-step guide: help.hibid.com/en/articles/11395562-creating-a-hibid-account\n\nLet us know if you run into any issues along the way!',
+'account-details':'Hi [First Name], you can update your email address, password, username, and other account details directly from your HiBid profile. Here\'s a step-by-step guide: help.hibid.com/en/articles/12933403-edit-account-details\n\nNote that you\'ll need access to your current email to verify any changes. Let us know if you need any help!',
+'captcha':'Hi [First Name], if you\'re having trouble with the CAPTCHA on login, here are a few things that usually resolve it:\n\n1. Try a different browser — we recommend Chrome for the best experience\n2. Clear your browser\'s cache and cookies, then try again\n3. Disable any browser extensions that might be interfering, such as ad blockers\n4. If you\'re using a VPN, try disabling it temporarily\n\nLet us know if you continue to have trouble after trying these steps!',
+'reg-pending':'Hi [First Name], thank you for registering! Registration approval is controlled entirely by the auctioneer — HiBid isn\'t involved in that process. Many auctioneers approve within a few hours, but the timeline depends on their individual workflow.\n\nIf your registration has been pending for more than 24 hours, we recommend contacting the auctioneer directly. Here\'s how: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'reg-declined':'Hi [First Name], registration decisions are made by the auctioneer — HiBid is not involved in the approval or decline process. Auctioneers set their own criteria, which may include bidder score requirements, credit card verification, or other terms specific to their auction.\n\nWe recommend contacting the auctioneer directly to ask about their requirements: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'how-to-register':'Hi [First Name], here\'s a step-by-step guide to registering for an auction on HiBid: help.hibid.com/en/articles/11989141-registering-to-bid-on-hibid-com\n\nKeep in mind that you need to register for each auction individually — even if you\'ve bid with the same auctioneer before. Let us know if you need any help!',
+'bidder-score':'Hi [First Name], your bidder score is a reputation indicator auctioneers use when reviewing registration requests. Scores improve over time with completed purchases and consistent bidding activity. Factors that can lower a score include non-payment on past auctions or notes left by auctioneers.\n\nIf you believe something was noted in error, the best step is to contact the auctioneer who left the note — only they can address it. Feel free to reply here with any other questions.',
+'avs-error':'Hi [First Name], the address verification error means the billing address entered doesn\'t exactly match what your bank has on file. Even small differences — like "St." vs "Street" — can cause this.\n\n1. Contact your bank to confirm the exact billing address on file\n2. Re-enter your card using that exact address\n3. If it still fails, try a different card — some prepaid and virtual cards don\'t support address verification\n\nMore info: help.hibid.com/en/articles/11395614-adding-a-payment-method',
+'card-declined':'Hi [First Name], if your card is being declined, here are a few things to check:\n\n1. Confirm your card number, expiration date, and CVV are entered correctly\n2. Make sure the billing address matches your bank\'s records exactly\n3. Check with your bank to confirm there are no blocks on online transactions\n4. Try a different card — prepaid and some debit cards sometimes don\'t process correctly\n\nMore info: help.hibid.com/en/articles/11395614-adding-a-payment-method',
+'auth-charge':'Hi [First Name], the $1 you\'re seeing is a standard card authorization hold — not a real charge. It\'s a small verification that confirms your card is valid. This drops off your statement automatically within a few business days. This is completely normal when you add a payment method or register for an auction.',
+'contact-auctioneer':'Hi [First Name], the question you have is one the auctioneer running this sale will be best able to help you with. HiBid hosts the platform but the auctioneer manages the details, terms, and bidder arrangements.\n\nYou can find the auctioneer\'s contact information on the auction listing page: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'bid-retract':'Hi [First Name], bid retractions are handled directly by the auctioneer — HiBid is not able to remove or modify bids. Please contact the auctioneer as soon as possible to request a retraction. Keep in mind that auctioneers are not required to honor retraction requests.\n\nYou can find their contact information here: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'won-lost':'Hi [First Name], won and lost status is determined by the auctioneer after the auction closes — HiBid doesn\'t have visibility into final results. Please contact the auctioneer directly for an update on your status.\n\nTheir contact information can be found on the auction listing: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'shipping-pickup':'Hi [First Name], shipping and pickup are coordinated directly between you and the auctioneer — HiBid is not involved in item fulfillment. Please contact the auctioneer for details on pickup times, locations, and shipping options.\n\nTheir contact information can be found on the auction listing: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'invoice':'Hi [First Name], invoices for auction purchases are generated and managed by the auctioneer — not HiBid. For a copy of your invoice or any billing questions, please contact the auctioneer directly.\n\nTheir contact information can be found on the auction listing: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'item-question':'Hi [First Name], questions about specific items, lot descriptions, or condition are best directed to the auctioneer — HiBid doesn\'t manage auction inventory or content. Please contact the auctioneer directly.\n\nTheir contact information is on the auction listing page: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'item-not-received':'Hi [First Name], we\'re sorry to hear you haven\'t received your item. Pickup and shipping are managed by the auctioneer, so the best next step is to contact them directly.\n\nHere\'s how to find their contact information: help.hibid.com/en/articles/11533847-contacting-an-auctioneer\n\nIf you\'ve already reached out and haven\'t received a response within 48 hours, please let us know and we\'ll assist further.',
+'item-damaged':'Hi [First Name], we\'re sorry to hear your item arrived damaged. The best place to start is with the auctioneer — they manage item fulfillment and are best positioned to work toward a resolution.\n\nPlease contact them with photos and details: help.hibid.com/en/articles/11533847-contacting-an-auctioneer\n\nIf you don\'t receive a response within 5 business days, please come back to us and we can look at next steps.',
+'find-auction':'Hi [First Name], here\'s a guide to browsing and searching for auctions on HiBid — including the new search filters, location search, and radius selector: help.hibid.com/en/articles/11696024-finding-auctions-on-hibid\n\nYou can search by keyword, filter by delivery type, or browse by location. Let us know if you need any help!',
+'fee-redirect':'Hi [First Name], I\'m happy to help with any questions about HiBid. If you\'re seeing higher costs on a specific auction, those are set by the individual auctioneer in their auction terms — specifically the buyer\'s premium. HiBid doesn\'t set those rates.\n\nFor questions about what you\'ll be charged on a specific auction, the auctioneer will be the best person to help: help.hibid.com/en/articles/11533847-contacting-an-auctioneer',
+'search-update':'Hi [First Name], HiBid recently updated how search works — including redesigned delivery filters and improved location-based search. Here\'s a quick guide to what changed and how to find auctions: help.hibid.com/en/articles/11696024-finding-auctions-on-hibid\n\nIf you\'re still having trouble finding what you\'re looking for, let us know and we\'ll help!'
+};
+const SC={'pw-reset':'#password-reset','reset-email':'#reset-email','create-account':'#create-account','account-details':'#account-details','captcha':'#captcha','reg-pending':'#reg-pending','reg-declined':'#reg-declined','how-to-register':'#how-to-register','bidder-score':'#bidder-score','avs-error':'#avs-error','card-declined':'#card-declined','auth-charge':'#auth-charge','contact-auctioneer':'#contact-auctioneer','bid-retract':'#bid-retract','won-lost':'#won-lost','shipping-pickup':'#shipping-pickup','invoice':'#invoice','item-question':'#item-question','item-not-received':'#item-not-received','item-damaged':'#item-damaged','find-auction':'#find-auction','fee-redirect':'#contact-auctioneer','search-update':'#search-update'};
+const ESC_DEFAULT={
+  channel:'Reassign conversation to the Support Escalation inbox in Intercom',
+  capture:'Customer name/email · issue description · steps already tried · any error messages or screenshots',
+  who:'Senior Support Specialist or Customer Support Manager',
+  ki:'If this is a documented known issue: still escalate with full bidder details — include the known issue name and link in your note. We track volume of affected customers per known issue.'
+};
+const ESC_FRAUD={
+  channel:'Reassign to Support Escalation inbox — flag as URGENT',
+  capture:'Auction name/ID · auctioneer name · full description of alleged fraud · any evidence bidder has shared',
+  who:'Customer Support Manager — do not handle at rep level',
+  ki:'If this is a documented known issue: still escalate — fraud and scam reports always require escalation regardless of known issue status.'
+};
+const T={
+root:{q:'What is the bidder contacting about?',o:[
+  {l:'Account / login',n:'account'},
+  {l:'Auction registration',n:'reg'},
+  {l:'Bidder score',n:'score'},
+  {l:'Payment / credit card',n:'payment'},
+  {l:'Bidding or auction issue',n:'bidding'},
+  {l:'Complaint or dispute',n:'complaint'},
+  {l:'Can\'t find an auction',n:'finding'},
+  {l:'Pricing or fee question',n:'fees'},
+  {l:'Search experience changed / confused',n:'searchq',ev:true},
+]},
+fees:{q:'What is the pricing or fee question?',o:[
+  {l:'Asking why they\'re being charged more on an auction',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Buyer\'s premium is set entirely by the auctioneer and disclosed in their auction terms. HiBid does not set or control it. Do not comment on HiBid\'s fee structure. See: Handling Fee and Pricing Questions in the Agent Hub.',url:'1046184079',reply:'fee-redirect',steps:'contact-auctioneer',tag:null,sla:SLA_NORM}},
+  {l:'Asking about the HiBid fee change email or announcement',d:{type:'auctioneer',title:'Redirect — do not discuss auctioneer fees',note:'That communication was for auctioneers, not bidders. Bidders are not directly impacted by bid fee cap changes. Do not explain or justify the fee change. Redirect to the auctioneer for any questions about what they\'re charged on a specific auction. See: Handling Fee and Pricing Questions in the Agent Hub.',url:'1046184079',reply:'fee-redirect',tag:null,sla:SLA_NORM}},
+  {l:'General question about how HiBid pricing works',d:{type:'auctioneer',title:'Redirect — do not discuss HiBid\'s fee structure',note:'We do not discuss HiBid\'s auctioneer-facing fee structure with bidders. The only fees relevant to bidders are buyer\'s premium (set by the auctioneer) and the $1 card auth hold (platform-side). See: Handling Fee and Pricing Questions in the Agent Hub.',url:'1046184079',reply:'fee-redirect',tag:null,sla:SLA_NORM}},
+]},
+searchq:{q:'What is the search issue?',o:[
+  {l:'Confused by the new search layout or filters',d:{type:'kb',title:'HiBid Search Experience',note:'Walk through the new delivery toggles and location search. Most common issue: Pickup-only toggle excluding shipping results.',reply:'search-update',steps:'search-update',tag:'HiBid Search Experience',sla:SLA_NORM}},
+  {l:'Can\'t find auctions they used to find',d:{type:'kb',title:'HiBid Search Experience — results missing',note:'Most common: (1) Pickup-only toggle on, excluding shipping; (2) Location radius too narrow. Walk through steps.',reply:'search-update',steps:'search-update',tag:'HiBid Search Experience',sla:SLA_NORM}},
+  {l:'Search broken / returning errors',d:{type:'escalate',title:'Escalate to senior support',note:'Check Known Issues page first. If not documented, escalate. If it IS a known issue, still escalate with bidder details and reference the issue.',url:'141493017',tag:'HiBid Search Experience',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+account:{q:'What is the account issue?',o:[
+  {l:'Can\'t log in',n:'login'},
+  {l:'Password reset email not arriving',n:'pwnomail'},
+  {l:'Creating a new account',n:'newaccount'},
+  {l:'Email verification not arriving',n:'emailverify'},
+  {l:'CAPTCHA error on login',n:'captcha_d'},
+  {l:'Cloudflare / access blocked',n:'cloudflare'},
+  {l:'Can\'t change email address',d:{type:'hub',title:'Account & Registration',note:'Walk through the email change process. Confirm new address is not already in use.',url:'970588250',reply:'account-details',steps:'edit-account',tag:'Change email address',sla:SLA_NORM}},
+]},
+login:{q:'What happens when they try to log in?',o:[
+  {l:'Forgot password / need reset link',n:'pwreset'},
+  {l:'Got reset link but still can\'t log in',d:{type:'hub',title:'Account & Registration — Password Reset',note:'Try incognito or clear browser cache first. Then walk through the reset steps.',url:'970588250',reply:'pw-reset',steps:'password-reset',tag:'Password Reset',sla:SLA_NORM}},
+  {l:'Account locked or suspended',d:{type:'escalate',title:'Escalate to senior support',note:'Account lockouts require manual review. Do not attempt to reset without escalation.',url:'141493017',tag:'Password Reset',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+pwreset:{q:'Has the reset email arrived?',o:[
+  {l:'Yes — walking them through it',d:{type:'hub',title:'Account & Registration — Password Reset',note:'Walk bidder through the reset steps.',url:'970588250',reply:'pw-reset',steps:'password-reset',tag:'Password Reset',sla:SLA_NORM}},
+  {l:'No email received',n:'pwnomail'},
+]},
+pwnomail:{q:'Troubleshoot the missing reset email:',o:[
+  {l:'Checked spam — found it',d:{type:'resolved',title:'Issue resolved',note:'Reset email was in spam. Advise bidder to whitelist @hibid.com.',reply:'reset-email',steps:'password-reset',tag:'Password Reset',sla:SLA_NORM}},
+  {l:'Checked spam — still nothing',n:'pwnomail2'},
+]},
+pwnomail2:{q:'Is the email address on the account correct?',o:[
+  {l:'Yes — confirmed correct email',d:{type:'escalate',title:'Escalate to support',note:'Correct email confirmed, reset still not arriving. Possible delivery issue — escalate.',url:'141493017',tag:'Password Reset',sla:SLA_ESC,esc:ESC_DEFAULT}},
+  {l:'No / unsure — may be wrong address',d:{type:'hub',title:'Account & Registration — Password Reset',note:'Try to locate account by name or phone number.',url:'970588250',reply:'reset-email',steps:'password-reset',tag:'Password Reset',sla:SLA_NORM}},
+]},
+newaccount:{q:'What do they need with a new account?',o:[
+  {l:'How to create an account',d:{type:'kb',title:'KB — Creating a HiBid Account',note:'Walk through account creation steps with the bidder.',reply:'create-account',steps:'create-account',tag:'Bidder Create New Account',sla:SLA_NORM}},
+  {l:'Email verification not arriving',n:'emailverify'},
+  {l:'Account created but can\'t log in',n:'login'},
+]},
+emailverify:{q:'Troubleshoot email verification:',o:[
+  {l:'Check spam — found it',d:{type:'resolved',title:'Issue resolved',note:'Verification email was in spam. Bidder can now verify and log in.',tag:'Bidder Create New Account',sla:SLA_NORM}},
+  {l:'Not in spam — need to resend',d:{type:'hub',title:'Account & Registration',note:'Resend verification from admin if possible. If unable, escalate.',url:'970588250',tag:'Bidder Create New Account',sla:SLA_NORM}},
+]},
+captcha_d:{q:'What is the CAPTCHA doing?',o:[
+  {l:'Not loading at all',d:{type:'hub',title:'Account & Registration — CAPTCHA',note:'Walk through CAPTCHA troubleshooting steps.',url:'970588250',reply:'captcha',steps:'captcha',tag:'Bidder Login Captcha',sla:SLA_NORM}},
+  {l:'Loads but won\'t show green checkmark',d:{type:'hub',title:'Account & Registration — CAPTCHA',note:'Walk through CAPTCHA troubleshooting steps.',url:'970588250',reply:'captcha',steps:'captcha',tag:'Bidder Login Captcha',sla:SLA_NORM}},
+  {l:'Persistent across all browsers',d:{type:'escalate',title:'Escalate to senior support',note:'Multi-browser CAPTCHA failure may indicate an account-level block or IP issue.',url:'141493017',tag:'Bidder Login Captcha',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+cloudflare:{q:'What is the Cloudflare situation?',o:[
+  {l:'Getting a block / error page',d:{type:'hub',title:'Bidder Error Directory — Cloudflare',note:'Most common cause is VPN or proxy. Advise bidder to disable VPN and retry.',url:'423624705',tag:'Bidder - Cloudflare',sla:SLA_NORM}},
+  {l:'Blocked even without VPN',d:{type:'escalate',title:'Escalate to senior support',note:'Persistent Cloudflare block without VPN — may require IP review.',url:'141493017',tag:'Bidder - Cloudflare',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+reg:{q:'What is the registration issue?',o:[
+  {l:'Registration is pending',n:'regpending'},
+  {l:'Registration was declined',n:'regdeclined'},
+  {l:'Don\'t know how to register',d:{type:'kb',title:'KB — Registering to Bid on HiBid.com',note:'Walk through the registration steps with the bidder.',reply:'how-to-register',steps:'registration',tag:'Bidder Auction Registration',sla:SLA_NORM}},
+  {l:'Registered but still can\'t bid',n:'regcantbid'},
+  {l:'Wants to cancel a registration',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Registration changes are controlled by the auctioneer. HiBid cannot deregister a bidder.',reply:'contact-auctioneer',steps:'contact-auctioneer',tag:'Bidder - Advised to Contact Auctioneer',sla:SLA_NORM}},
+]},
+regpending:{q:'How long has registration been pending?',o:[
+  {l:'Just registered — same day',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Approval is entirely controlled by the auctioneer.',reply:'reg-pending',steps:'contact-auctioneer',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+  {l:'More than 24 hours with no response',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'After 24 hours, advise bidder to contact the auctioneer. HiBid cannot approve or expedite.',reply:'reg-pending',steps:'contact-auctioneer',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+]},
+regdeclined:{q:'Do we know why it was declined?',o:[
+  {l:'Bidder score too low',n:'score'},
+  {l:'Auctioneer declined — no reason given',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Auctioneers set their own criteria. HiBid cannot override a decline.',reply:'reg-declined',steps:'contact-auctioneer',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+  {l:'Bidder didn\'t meet stated requirements',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Advise bidder to review auction terms and contact the auctioneer.',reply:'reg-declined',steps:'contact-auctioneer',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+]},
+regcantbid:{q:'What happens when they try to bid?',o:[
+  {l:'Credit card required / AVS error',n:'payment'},
+  {l:'Bid limit or pending status',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Bid limit means the auctioneer set a max threshold. Only they can adjust it.',reply:'contact-auctioneer',steps:'contact-auctioneer',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+  {l:'Specific error message',d:{type:'hub',title:'Bidder Error Directory',note:'Look up the specific error code or message.',url:'423624705',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+  {l:'Nothing happens — no error',d:{type:'hub',title:'Bidding & Auction Issues',note:'Advise: try different browser, clear cache, disable extensions.',url:'968949779',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+]},
+score:{q:'What is the bidder\'s score question?',o:[
+  {l:'What is my score / how does it work',d:{type:'kb',title:'KB — Bidder Score',note:'Explain the score system. Do not share the exact internal algorithm.',url:'304840803',reply:'bidder-score',tag:'Bidder Score',sla:SLA_NORM}},
+  {l:'Score went down unexpectedly',n:'scorewentdown'},
+  {l:'Score is negative or very low',n:'scorelow'},
+  {l:'How do I improve my score',d:{type:'hub',title:'Bidding & Auction Issues — Bidder Score',note:'Advise: complete auctions, pay on time, avoid bid retractions.',url:'968949779',reply:'bidder-score',tag:'Bidder Score',sla:SLA_NORM}},
+]},
+scorewentdown:{q:'What is the likely cause?',o:[
+  {l:'Non-payment on a past auction',d:{type:'hub',title:'Bidding & Auction Issues — Bidder Score',note:'Non-payment significantly reduces score. Advise to settle outstanding invoices.',url:'968949779',reply:'bidder-score',tag:'Bidder Score',sla:SLA_NORM}},
+  {l:'Auctioneer left a negative note',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Notes can only be removed by the auctioneer who placed them.',reply:'contact-auctioneer',steps:'contact-auctioneer',tag:'Bidder Score',sla:SLA_NORM}},
+  {l:'Unknown reason',d:{type:'hub',title:'Bidding & Auction Issues — Bidder Score',note:'Review available score context. Escalate if erroneous.',url:'968949779',reply:'bidder-score',tag:'Bidder Score',sla:SLA_NORM}},
+]},
+scorelow:{q:'What does the bidder want to do?',o:[
+  {l:'Understand why it\'s low',d:{type:'hub',title:'Bidding & Auction Issues — Bidder Score',note:'Walk through factors that affect score.',url:'968949779',reply:'bidder-score',tag:'Bidder Score',sla:SLA_NORM}},
+  {l:'Dispute the score',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'HiBid cannot manually adjust scores.',reply:'contact-auctioneer',steps:'contact-auctioneer',tag:'Bidder Score',sla:SLA_NORM}},
+  {l:'Request a score reset',d:{type:'escalate',title:'Escalate to senior support',note:'Score resets are not standard. Do not promise a reset.',url:'141493017',tag:'Bidder Score',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+payment:{q:'What is the payment issue?',o:[
+  {l:'AVS / address verification error',n:'avs'},
+  {l:'Card declined',n:'declined'},
+  {l:'Account suspended — too many failed attempts',d:{type:'escalate',title:'Escalate to senior support',note:'Suspension from multiple failed card attempts requires manual review.',url:'141493017',tag:'Bidder Credit Card',sla:SLA_ESC,esc:ESC_DEFAULT}},
+  {l:'How to add or update a card',d:{type:'kb',title:'KB — Adding a Payment Method',note:'Walk through adding a payment method with the bidder.',reply:'auth-charge',steps:'add-payment',tag:'Bidder Credit Card',sla:SLA_NORM}},
+  {l:'Question about a charge',n:'charge'},
+]},
+avs:{q:'What is the AVS situation?',o:[
+  {l:'Billing address doesn\'t match card',d:{type:'hub',title:'Payments & Billing — AVS',note:'Walk through AVS troubleshooting. Have bidder call bank for exact address.',url:'970489905',reply:'avs-error',steps:'avs-error',tag:'Bidder Credit Card',sla:SLA_NORM}},
+  {l:'Address seems correct but still failing',d:{type:'hub',title:'Payments & Billing — AVS',note:'Contact bank to confirm exact billing address. Suggest trying a different card.',url:'970489905',reply:'avs-error',steps:'avs-error',tag:'Bidder Credit Card',sla:SLA_NORM}},
+  {l:'Already failed multiple times',d:{type:'escalate',title:'Escalate to senior support',note:'Multiple AVS failures risk account suspension. Do NOT attempt more retries.',url:'141493017',tag:'Bidder Credit Card',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+declined:{q:'What has the bidder already tried?',o:[
+  {l:'Just tried once',d:{type:'hub',title:'Payments & Billing — Card Declined',note:'Walk through card declined troubleshooting steps.',url:'970489905',reply:'card-declined',steps:'card-declined',tag:'Bidder Credit Card',sla:SLA_NORM}},
+  {l:'Multiple attempts — bank says fine',d:{type:'escalate',title:'Escalate to senior support',note:'If bank confirms no issue and card still fails, may be a processor-side problem.',url:'141493017',tag:'Bidder Credit Card',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+charge:{q:'What type of charge?',o:[
+  {l:'$1 authorization charge',d:{type:'hub',title:'Payments & Billing',note:'Standard AVS hold — not a real charge. Released within a few business days.',url:'970489905',reply:'auth-charge',steps:'add-payment',tag:'Bidder Credit Card',sla:SLA_NORM}},
+  {l:'Invoice charge from an auction',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Auction invoices generated by the auctioneer, not HiBid.',reply:'invoice',steps:'contact-auctioneer',tag:'Auction Settlement',sla:SLA_NORM}},
+  {l:'Unexpected or unrecognized charge',d:{type:'escalate',title:'Escalate to senior support',note:'Charges outside of $1 auth or auction invoices are unusual.',url:'141493017',tag:'Bidder Credit Card',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+bidding:{q:'What is the bidding or auction issue?',o:[
+  {l:'Can\'t place a bid',n:'cantbid'},
+  {l:'Want to retract or cancel a bid',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'HiBid cannot retract bids.',reply:'bid-retract',steps:'contact-auctioneer',tag:'Bidder - Advised to Contact Auctioneer',sla:SLA_NORM}},
+  {l:'Won / lost status question',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Won/lost determined by auctioneer. HiBid has no visibility.',reply:'won-lost',steps:'contact-auctioneer',tag:'Bidder - Advised to Contact Auctioneer',sla:SLA_NORM}},
+  {l:'Shipping or pickup question',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Shipping and pickup arranged between bidder and auctioneer.',reply:'shipping-pickup',steps:'contact-auctioneer',tag:'Bidder - Advised to Contact Auctioneer',sla:SLA_NORM}},
+  {l:'Invoice or receipt needed',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Invoices generated by auctioneer, not HiBid.',reply:'invoice',steps:'contact-auctioneer',tag:'Bidder - Advised to Contact Auctioneer',sla:SLA_NORM}},
+  {l:'Question about an item or lot',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Item details are the auctioneer\'s responsibility.',reply:'item-question',steps:'contact-auctioneer',tag:'Bidder - Advised to Contact Auctioneer',sla:SLA_NORM}},
+  {l:'Technical error during bidding',d:{type:'hub',title:'Bidder Error Directory',note:'Look up the specific error code or message.',url:'423624705',tag:'Bidding & Auction Issues',sla:SLA_NORM}},
+]},
+cantbid:{q:'What is stopping them?',o:[
+  {l:'Not registered for the auction',n:'reg'},
+  {l:'Registration pending or declined',n:'reg'},
+  {l:'No credit card / payment issue',n:'payment'},
+  {l:'Bid limit or pending message',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Bid limit means auctioneer set a max threshold.',reply:'contact-auctioneer',steps:'contact-auctioneer',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+  {l:'Specific error message',d:{type:'hub',title:'Bidder Error Directory',note:'Look up exact error code.',url:'423624705',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+  {l:'Nothing happens — no error',d:{type:'hub',title:'Bidding & Auction Issues',note:'Try different browser, clear cache, disable extensions.',url:'968949779',tag:'Bidder Status / Registration',sla:SLA_NORM}},
+]},
+complaint:{q:'What type of complaint or dispute?',o:[
+  {l:'Item not received',n:'notreceived'},
+  {l:'Item arrived damaged',d:{type:'auctioneer',title:'Advise — contact the auctioneer first',note:'Damaged item claims start with the auctioneer. If unresponsive after 5 days, escalate.',reply:'item-damaged',steps:'contact-auctioneer',tag:'Bidder Complaint About Seller',sla:SLA_NORM}},
+  {l:'Overcharged / billing dispute',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'All auction billing controlled by auctioneer.',reply:'contact-auctioneer',steps:'contact-auctioneer',tag:'Bidder Complaint About Seller',sla:SLA_NORM}},
+  {l:'Complaint about auctioneer conduct',n:'conduct'},
+  {l:'Suspected fraud or scam',d:{type:'escalate',title:'Escalate immediately',note:'Do not dismiss. Document everything. Do not advise bidder to continue engaging with the seller.',url:'141493017',tag:'Bidder Complaint About Seller',sla:SLA_ESC,esc:ESC_FRAUD}},
+]},
+notreceived:{q:'How long since the auction closed?',o:[
+  {l:'Less than 2 weeks',d:{type:'auctioneer',title:'Advise — contact the auctioneer',note:'Most auctions allow 1–2 weeks for coordination.',reply:'item-not-received',steps:'contact-auctioneer',tag:'Bidder Complaint About Seller',sla:SLA_NORM}},
+  {l:'2–4 weeks, auctioneer not responding',d:{type:'auctioneer',title:'Advise — contact the auctioneer (urgent)',note:'Advise direct contact. If no response within 48 hours, escalate.',reply:'item-not-received',steps:'contact-auctioneer',tag:'Bidder Complaint About Seller',sla:SLA_NORM}},
+  {l:'Over 4 weeks, no item or response',d:{type:'escalate',title:'Escalate to senior support',note:'Extended non-delivery with unresponsive auctioneer.',url:'141493017',tag:'Bidder Complaint About Seller',sla:SLA_ESC,esc:ESC_DEFAULT}},
+]},
+conduct:{q:'What is the conduct concern?',o:[
+  {l:'Rude or unprofessional',d:{type:'hub',title:'Complaints & Disputes',note:'Document the complaint. All complaints are logged and reviewed.',url:'970784807',tag:'Bidder Complaint About Seller',sla:SLA_NORM}},
+  {l:'Items materially misrepresented',d:{type:'hub',title:'Complaints & Disputes',note:'Document: auction name, lot numbers, what was described vs delivered.',url:'970784807',tag:'Bidder Complaint About Seller',sla:SLA_NORM}},
+  {l:'Auctioneer acting fraudulently',d:{type:'escalate',title:'Escalate immediately',note:'Fraud allegations require immediate escalation. Document everything.',url:'141493017',tag:'Bidder Complaint About Seller',sla:SLA_ESC,esc:ESC_FRAUD}},
+]},
+finding:{q:'What specifically can\'t they find?',o:[
+  {l:'Can\'t find any auctions on HiBid',d:{type:'kb',title:'KB — Finding Auctions on HiBid',note:'Walk through search, filters, and browse options.',reply:'find-auction',steps:'finding-auctions',tag:'HiBid connection',sla:SLA_NORM}},
+  {l:'Can\'t find a specific auctioneer',d:{type:'kb',title:'KB — Finding Auctions on HiBid',note:'Use Company Search at hibid.com/companysearch.',reply:'find-auction',steps:'finding-auctions',tag:'HiBid connection',sla:SLA_NORM}},
+  {l:'Can\'t access HiBid at all',n:'cloudflare'},
+  {l:'Lost a saved auction or watchlist item',d:{type:'hub',title:'Bidding & Auction Issues',note:'Watchlist items expire when auction closes.',url:'968949779',tag:'HiBid connection',sla:SLA_NORM}},
+]}
+};
+let path=[],dest=null,stepsOpen={};
+function copyText(text,btn){
+  var succeed=function(){btn.textContent='Copied!';btn.classList.add('ok');setTimeout(()=>{btn.textContent='Copy reply';btn.classList.remove('ok');},2000);};
+  var fallback=function(){try{var ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;top:-9999px;left:-9999px;opacity:0';document.body.appendChild(ta);ta.focus();ta.select();document.execCommand('copy');document.body.removeChild(ta);succeed();}catch(e){btn.textContent='Select & copy';btn.classList.add('ok');setTimeout(()=>{btn.textContent='Copy reply';btn.classList.remove('ok');},3000);}};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(succeed).catch(fallback);}else{fallback();}
+}
+function buildSteps(key){
+  const s=STEPS[key];if(!s)return null;
+  const wrap=document.createElement('div');wrap.className='sc';
+  s.sections.forEach(sec=>{
+    if(sec.heading){const h=document.createElement('div');h.className='step-section';h.textContent=sec.heading;wrap.appendChild(h);}
+    sec.steps.forEach(step=>{
+      const item=document.createElement('div');item.className='step-item';
+      const num=document.createElement('div');num.className='step-num'+(step.n==='!'?' warn':step.n==='·'?' dot':'');num.textContent=step.n;
+      const txt=document.createElement('div');txt.className='step-text';txt.innerHTML=step.t;
+      item.appendChild(num);item.appendChild(txt);wrap.appendChild(item);
+    });
+  });
+  if(s.tip){const t=document.createElement('div');t.className='stip';t.textContent=s.tip;wrap.appendChild(t);}
+  return wrap;
+}
+function buildDest(){
+  const d=dest;
+  const arrows={hub:'\u2192',auctioneer:'\u2197',escalate:'!',kb:'\u2192',resolved:'\u2713',event:'\u2605'};
+  const card=document.createElement('div');card.className='dc '+d.type;
+  const head=document.createElement('div');head.className='dh';
+  head.innerHTML='<div class="dt">'+(arrows[d.type]||'\u2192')+' '+d.title+'</div><div class="dn">'+d.note+'</div>'+(d.url?'<div class="dl"><a href="'+CF+d.url+'" target="_blank">Open in Confluence \u2192</a></div>':'');
+  card.appendChild(head);
+  if(d.type==='escalate'&&d.esc){
+    const eb=document.createElement('div');eb.className='esc-box';
+    eb.innerHTML='<div class="esc-title">Escalation details</div>'
+      +'<div class="esc-row"><span class="esc-label">Channel</span><span class="esc-val">'+d.esc.channel+'</span></div>'
+      +'<div class="esc-row"><span class="esc-label">Capture</span><span class="esc-val">'+d.esc.capture+'</span></div>'
+      +'<div class="esc-row"><span class="esc-label">Who</span><span class="esc-val">'+d.esc.who+'</span></div>'
+      +'<div class="esc-ki">&#9888; <strong>If this is a known issue:</strong> '+d.esc.ki+'</div>';
+    card.appendChild(eb);
+  }
+  if(d.reply&&REPLIES[d.reply]){
+    const rs=document.createElement('div');rs.className='rs';
+    const rh=document.createElement('div');rh.className='rh';
+    const left=document.createElement('div');
+    const rl=document.createElement('div');rl.className='rl';rl.textContent='Customer reply';
+    const sr=document.createElement('div');sr.className='shortcut-row';
+    const sl=document.createElement('span');sl.className='shortcut-label';sl.textContent='Type in Intercom:';
+    const sc2=document.createElement('span');sc2.className='shortcut-code';sc2.textContent=SC[d.reply]||'';
+    sr.appendChild(sl);sr.appendChild(sc2);
+    left.appendChild(rl);left.appendChild(sr);
+    const rc=document.createElement('button');rc.className='rcopy';rc.textContent='Copy reply';
+    rc.onclick=()=>copyText(REPLIES[d.reply],rc);
+    rh.appendChild(left);rh.appendChild(rc);
+    const rt=document.createElement('div');rt.className='rt';rt.textContent=REPLIES[d.reply];
+    rs.appendChild(rh);rs.appendChild(rt);
+    card.appendChild(rs);
+  }
+  if(d.steps&&STEPS[d.steps]){
+    const sw=document.createElement('div');sw.className='sw';
+    const key='step_'+d.steps;
+    const btn=document.createElement('button');btn.className='stbtn';
+    const updateBtn=()=>{btn.innerHTML=(stepsOpen[key]?'<span>Hide walkthrough steps</span><span style="font-size:16px">&#8963;</span>':'<span>Walk through steps with customer \u2192</span><span style="font-size:16px">&#8964;</span>');};
+    updateBtn();
+    stepsOpen[key]=true;updateBtn();const si=buildSteps(d.steps);if(si)sw.appendChild(si);
+    btn.onclick=()=>{stepsOpen[key]=!stepsOpen[key];updateBtn();const ex=sw.querySelector('.sc');if(ex)ex.remove();if(stepsOpen[key]){const s=buildSteps(d.steps);if(s)sw.appendChild(s);}};
+    sw.appendChild(btn);card.appendChild(sw);
+  }
+  const bottom=document.createElement('div');bottom.className='bottom-bar';
+  const tb=document.createElement('div');tb.className='tag-bar';
+  if(d.tag){
+    tb.innerHTML='<span class="tag-label">Tag before closing</span><span class="tag-pill">'+d.tag+'</span>'+(d.tagNote?'<span class="tag-note">'+d.tagNote+'</span>':'');
+  } else {
+    tb.innerHTML='<span class="tag-label">Tag before closing</span><span class="tag-note" style="color:#6B7280;font-style:normal">Select best-fit topic or leave blank</span>';
+  }
+  bottom.appendChild(tb);
+  const sla=d.sla||SLA_NORM;
+  const sb=document.createElement('div');sb.className='sla-dest';
+  sb.innerHTML='<span class="sla-dest-title">'+(sla.esc?'Escalation':'Close target')+'</span>'
+    +'<span class="sla-chip phone">&#128222; '+sla.phone+'</span>'
+    +'<span class="sla-chip msg">&#128172; '+sla.msg+'</span>'
+    +(sla.esc?'':('<span class="sla-chip email">&#9993; '+sla.email+'</span>'))
+    +(sla.note?'<span class="sla-chip esc">'+sla.note+'</span>':'');
+  bottom.appendChild(sb);
+  card.appendChild(bottom);
+  return card;
+}
+function cur(){return path.length?T[path[path.length-1].n]:T['root'];}
+function renderBC(){
+  const bc=document.getElementById('bc');
+  const vis=path.filter(p=>p.n!=='__d__');
+  if(dest)vis.push({l:path[path.length-1].l});
+  if(!vis.length){bc.innerHTML='';return;}
+  bc.innerHTML=vis.map((p,i)=>'<span class="bc-i">'+p.l+'</span>'+(i<vis.length-1?'<span style="margin:0 2px;color:#CBD5E1">\u203a</span>':'')).join('')
+    +' <button class="nb" onclick="reset()" style="margin-left:4px;font-size:11px;padding:3px 8px">Reset</button>';
+}
+function renderDest(){
+  renderBC();const m=document.getElementById('main');m.innerHTML='';m.appendChild(buildDest());
+  const nav=document.createElement('div');nav.className='nav';
+  const back=document.createElement('button');back.className='nb';back.textContent='\u2190 Back';back.onclick=()=>{path.pop();dest=null;stepsOpen={};render();};nav.appendChild(back);
+  if(path.length>0){const rst=document.createElement('button');rst.className='nb';rst.textContent='Start over';rst.onclick=()=>{path=[];dest=null;stepsOpen={};render();};nav.appendChild(rst);}
+  m.appendChild(nav);
+}
+function render(){
+  renderBC();if(dest){renderDest();return;}
+  var kb=document.getElementById('ki-banner');if(kb)kb.style.display=path.length?'none':'block';
+  const node=cur();const m=document.getElementById('main');m.innerHTML='';
+  const q=document.createElement('div');q.className='q';q.textContent=node.q;
+  const opts=document.createElement('div');opts.className='opts';
+  node.o.forEach(o=>{
+    const b=document.createElement('button');b.className='opt'+(o.ev?' ev':'');b.textContent=o.l+(o.ev?' 🆕':'');
+    if(o.n)b.onclick=()=>{path.push({n:o.n,l:o.l});dest=null;render();};
+    else if(o.d)b.onclick=()=>{path.push({n:'__d__',l:o.l});dest=o.d;stepsOpen={};renderDest();};
+    opts.appendChild(b);
+  });
+  m.appendChild(q);m.appendChild(opts);
+  if(path.length){
+    const nav=document.createElement('div');nav.className='nav';
+    const back=document.createElement('button');back.className='nb';back.textContent='\u2190 Back';back.onclick=()=>{path.pop();dest=null;stepsOpen={};render();};nav.appendChild(back);
+    if(path.length>1){const rst=document.createElement('button');rst.className='nb';rst.textContent='Start over';rst.onclick=()=>{path=[];dest=null;stepsOpen={};render();};nav.appendChild(rst);}
+    m.appendChild(nav);
+  }
+}
+function reset(){path=[];dest=null;stepsOpen={};render();}
+render();
+</script>
+</body>
+</html>

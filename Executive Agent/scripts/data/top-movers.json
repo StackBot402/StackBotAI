@@ -1,0 +1,522 @@
+{
+  "_source": "fact.charge_item + fact.charge_credit; dim.charge_customer; refreshed 2026-05-03",
+  "_comparison": "Trailing twelve months net vs prior twelve months (365-day windows). Established customers only (first invoice/credit on or before day before current TTM start).",
+  "_new_sellers_cohort": "First invoice or credit in the trailing 90 days ending reporting Saturday; ranked by net (billed − credits) in that same 90-day window.",
+  "_new_sellers_window_days": 90,
+  "_new_sellers_start_ymd": 20260203,
+  "_new_sellers_end_ymd": 20260502,
+  "_snapshot_week_label": "Sat 2026-05-02 (Week 18)",
+  "_reporting_end_ymd": 20260502,
+  "_ttm_start_ymd": 20250503,
+  "_ttm_end_ymd": 20260502,
+  "_prior_ttm_start_ymd": 20240503,
+  "_prior_ttm_end_ymd": 20250502,
+  "_established_cutoff_ymd": 20250502,
+  "movers": [
+    {
+      "customer_id": "18232884",
+      "name": "Gold Standard Auctions",
+      "ttm_net": 1258799.27,
+      "prior_ttm_net": 700849,
+      "delta": 557950.27
+    },
+    {
+      "customer_id": "21769968",
+      "name": "Assured Asset Exchange",
+      "ttm_net": 609685.56,
+      "prior_ttm_net": 217350,
+      "delta": 392335.56
+    },
+    {
+      "customer_id": "16787504",
+      "name": "A.J.C.A LLC",
+      "ttm_net": 565567.78,
+      "prior_ttm_net": 210171,
+      "delta": 355396.78
+    },
+    {
+      "customer_id": "19707789",
+      "name": "One of a Kind Coins",
+      "ttm_net": 338526.1,
+      "prior_ttm_net": 38906,
+      "delta": 299620.1
+    },
+    {
+      "customer_id": "18087927",
+      "name": "Rockey Auctions",
+      "ttm_net": 317952.59,
+      "prior_ttm_net": 101963.7,
+      "delta": 215988.89
+    },
+    {
+      "customer_id": "18451450",
+      "name": "Washington Surplus Inc",
+      "ttm_net": 274972.25,
+      "prior_ttm_net": 90266.13,
+      "delta": 184706.12
+    },
+    {
+      "customer_id": "19381899",
+      "name": "Encore Auctions",
+      "ttm_net": 229218.49,
+      "prior_ttm_net": 69479.3,
+      "delta": 159739.19
+    },
+    {
+      "customer_id": "8732091",
+      "name": "ELITE SALES INCORPORATED",
+      "ttm_net": 219074.49,
+      "prior_ttm_net": 59349.49,
+      "delta": 159725
+    },
+    {
+      "customer_id": "16577589",
+      "name": "AllStar Auctions Inc.",
+      "ttm_net": 198096.87,
+      "prior_ttm_net": 46003.84,
+      "delta": 152093.03
+    },
+    {
+      "customer_id": "9174809",
+      "name": "Clark Auction Company",
+      "ttm_net": 183454.46,
+      "prior_ttm_net": 33044.88,
+      "delta": 150409.58
+    },
+    {
+      "customer_id": "9502625",
+      "name": "Compass Auctions & Real Estate",
+      "ttm_net": 210872.94,
+      "prior_ttm_net": 60708.95,
+      "delta": 150163.99
+    },
+    {
+      "customer_id": "10080639",
+      "name": "Penner Auction Sales Ltd",
+      "ttm_net": 166699,
+      "prior_ttm_net": 21082,
+      "delta": 145617
+    },
+    {
+      "customer_id": "16674083",
+      "name": "Heritage Global Partners, Inc.",
+      "ttm_net": 239556.7,
+      "prior_ttm_net": 95511.4,
+      "delta": 144045.3
+    },
+    {
+      "customer_id": "9184795",
+      "name": "Powell Auction and Realty",
+      "ttm_net": 177870.32,
+      "prior_ttm_net": 40147.54,
+      "delta": 137722.78
+    },
+    {
+      "customer_id": "19083452",
+      "name": "Garnet Gazelle",
+      "ttm_net": 202870.84,
+      "prior_ttm_net": 66927.59,
+      "delta": 135943.25
+    },
+    {
+      "customer_id": "644759",
+      "name": "Bar None Auction",
+      "ttm_net": 191900,
+      "prior_ttm_net": 63561.25,
+      "delta": 128338.75
+    },
+    {
+      "customer_id": "396428",
+      "name": "Gavin Bros. Auctioneers LLC",
+      "ttm_net": 185827.99,
+      "prior_ttm_net": 59833.62,
+      "delta": 125994.37
+    },
+    {
+      "customer_id": "9810875",
+      "name": "Wieman Land & Auction Co.",
+      "ttm_net": 173423.35,
+      "prior_ttm_net": 47550.25,
+      "delta": 125873.1
+    },
+    {
+      "customer_id": "18808386",
+      "name": "AuctionMongers",
+      "ttm_net": 172515.89,
+      "prior_ttm_net": 46924.08,
+      "delta": 125591.81
+    },
+    {
+      "customer_id": "17609373",
+      "name": "Paranzino Brothers Auctioneers",
+      "ttm_net": 180436.41,
+      "prior_ttm_net": 55610.03,
+      "delta": 124826.38
+    },
+    {
+      "customer_id": "8420489",
+      "name": "John M. Hess Auction Service, Inc.",
+      "ttm_net": 164887.57,
+      "prior_ttm_net": 41068.31,
+      "delta": 123819.26
+    },
+    {
+      "customer_id": "18131842",
+      "name": "Meridian Equipment Inc.",
+      "ttm_net": 174929.39,
+      "prior_ttm_net": 51429.12,
+      "delta": 123500.27
+    },
+    {
+      "customer_id": "13217945",
+      "name": "Bryan's Auction Services",
+      "ttm_net": 185846.19,
+      "prior_ttm_net": 62500,
+      "delta": 123346.19
+    },
+    {
+      "customer_id": "16952696",
+      "name": "6and6 Auctions",
+      "ttm_net": 123471.11,
+      "prior_ttm_net": 1201.02,
+      "delta": 122270.09
+    },
+    {
+      "customer_id": "16686895",
+      "name": "Brandon Auction",
+      "ttm_net": 150345.04,
+      "prior_ttm_net": 38492.22,
+      "delta": 111852.82
+    },
+    {
+      "customer_id": "11670",
+      "name": "Lippard Auctioneers",
+      "ttm_net": 126511.35,
+      "prior_ttm_net": 22203.44,
+      "delta": 104307.91
+    },
+    {
+      "customer_id": "16452496",
+      "name": "CLARK COUNTY PUBLIC AUCTION",
+      "ttm_net": 141583.14,
+      "prior_ttm_net": 38531.75,
+      "delta": 103051.39
+    },
+    {
+      "customer_id": "16692388",
+      "name": "Meyer Auction Service",
+      "ttm_net": 111900.44,
+      "prior_ttm_net": 10173.02,
+      "delta": 101727.42
+    },
+    {
+      "customer_id": "26629485",
+      "name": "Amaze Deals",
+      "ttm_net": 120446.17,
+      "prior_ttm_net": 23052.99,
+      "delta": 97393.18
+    },
+    {
+      "customer_id": "16764160",
+      "name": "Affordable Creations",
+      "ttm_net": 179326.35,
+      "prior_ttm_net": 82289.8,
+      "delta": 97036.55
+    },
+    {
+      "customer_id": "19797773",
+      "name": "Central Florida Coin Auctions",
+      "ttm_net": 128624.74,
+      "prior_ttm_net": 32423.83,
+      "delta": 96200.91
+    },
+    {
+      "customer_id": "16684693",
+      "name": "Bauer Auction Service",
+      "ttm_net": 134893.33,
+      "prior_ttm_net": 42531.98,
+      "delta": 92361.35
+    },
+    {
+      "customer_id": "26330814",
+      "name": "RUITO TRADING INC.",
+      "ttm_net": 127437.29,
+      "prior_ttm_net": 37331.19,
+      "delta": 90106.1
+    },
+    {
+      "customer_id": "13654415",
+      "name": "Auction Sales Co",
+      "ttm_net": 96546.3,
+      "prior_ttm_net": 8035.6,
+      "delta": 88510.7
+    },
+    {
+      "customer_id": "17155991",
+      "name": "Kleinfelter's Auction Inc",
+      "ttm_net": 114702.16,
+      "prior_ttm_net": 27040.68,
+      "delta": 87661.48
+    },
+    {
+      "customer_id": "14515071",
+      "name": "Rod Fivecoat Auctions",
+      "ttm_net": 116505.24,
+      "prior_ttm_net": 28846.6,
+      "delta": 87658.64
+    },
+    {
+      "customer_id": "16898192",
+      "name": "McMullen Auctioneers",
+      "ttm_net": 102912.21,
+      "prior_ttm_net": 16063.18,
+      "delta": 86849.03
+    },
+    {
+      "customer_id": "22352661",
+      "name": "Land of Land, Inc.",
+      "ttm_net": 126154.89,
+      "prior_ttm_net": 39780.35,
+      "delta": 86374.54
+    },
+    {
+      "customer_id": "16416350",
+      "name": "Magic Valley Auction",
+      "ttm_net": 125050.47,
+      "prior_ttm_net": 39442,
+      "delta": 85608.47
+    },
+    {
+      "customer_id": "10838765",
+      "name": "Graham Auctions",
+      "ttm_net": 127903.73,
+      "prior_ttm_net": 43749.2,
+      "delta": 84154.53
+    },
+    {
+      "customer_id": "001PP000009GhjlYAC",
+      "name": "Hilda's Auction House",
+      "ttm_net": 3096.25,
+      "prior_ttm_net": 76597.13,
+      "delta": -73500.88
+    },
+    {
+      "customer_id": "17138467",
+      "name": "Burns and Co Auctions",
+      "ttm_net": 17674.63,
+      "prior_ttm_net": 60284.61,
+      "delta": -42609.98
+    },
+    {
+      "customer_id": "001PP00000Yy1kKYAR",
+      "name": "JAG Auction Gallery",
+      "ttm_net": 6240.5,
+      "prior_ttm_net": 45211.65,
+      "delta": -38971.15
+    },
+    {
+      "customer_id": "17129162",
+      "name": "Campen Auktioners eftf. A/S",
+      "ttm_net": 670,
+      "prior_ttm_net": 38650,
+      "delta": -37980
+    },
+    {
+      "customer_id": "17763360",
+      "name": "Key Date Coins",
+      "ttm_net": 169387.52,
+      "prior_ttm_net": 199649.52,
+      "delta": -30262
+    },
+    {
+      "customer_id": "7242241",
+      "name": "Chalkers Equipment and Auction",
+      "ttm_net": 4307.2,
+      "prior_ttm_net": 33968.82,
+      "delta": -29661.62
+    },
+    {
+      "customer_id": "18322514",
+      "name": "Braun and Helmer",
+      "ttm_net": 44034.25,
+      "prior_ttm_net": 69313.5,
+      "delta": -25279.25
+    },
+    {
+      "customer_id": "18186489",
+      "name": "Legacy Realty and Auction, LLC",
+      "ttm_net": 10741.5,
+      "prior_ttm_net": 34109.1,
+      "delta": -23367.6
+    },
+    {
+      "customer_id": "28766722",
+      "name": "Celebs Authentic",
+      "ttm_net": 9994.15,
+      "prior_ttm_net": 32318.67,
+      "delta": -22324.52
+    },
+    {
+      "customer_id": "17572513",
+      "name": "Aiken Reeves & Company, LLC",
+      "ttm_net": 13146.38,
+      "prior_ttm_net": 31488.7,
+      "delta": -18342.32
+    },
+    {
+      "customer_id": "001PP00000gpvthYAA",
+      "name": "Lucky Strike Auctions",
+      "ttm_net": -8824.25,
+      "prior_ttm_net": 8907.3,
+      "delta": -17731.55
+    },
+    {
+      "customer_id": "10712169",
+      "name": "Bruce Schapansky Auctioneers",
+      "ttm_net": 425,
+      "prior_ttm_net": 17380.42,
+      "delta": -16955.42
+    },
+    {
+      "customer_id": "001PP0000062vy1YAA",
+      "name": "Proverbs Auction",
+      "ttm_net": 1140,
+      "prior_ttm_net": 18038.07,
+      "delta": -16898.07
+    },
+    {
+      "customer_id": "001PP00000XjUzqYAF",
+      "name": "Brim Machinery",
+      "ttm_net": 725,
+      "prior_ttm_net": 12767.88,
+      "delta": -12042.88
+    },
+    {
+      "customer_id": "16744523",
+      "name": "Bid Equip, LLC",
+      "ttm_net": 1150,
+      "prior_ttm_net": 12988.26,
+      "delta": -11838.26
+    },
+    {
+      "customer_id": "15763608",
+      "name": "Sieren Auctions",
+      "ttm_net": 10689.06,
+      "prior_ttm_net": 21025.16,
+      "delta": -10336.1
+    },
+    {
+      "customer_id": "7778577",
+      "name": "William Beck Auction & Realty",
+      "ttm_net": 12022.81,
+      "prior_ttm_net": 21572.89,
+      "delta": -9550.08
+    },
+    {
+      "customer_id": "001PP00000GGiblYAD",
+      "name": "Your Bidz",
+      "ttm_net": 1287.31,
+      "prior_ttm_net": 10822.93,
+      "delta": -9535.62
+    },
+    {
+      "customer_id": "17629930",
+      "name": "Cripe's Auction Service",
+      "ttm_net": 13008.02,
+      "prior_ttm_net": 21204.42,
+      "delta": -8196.4
+    }
+  ],
+  "new_sellers": [
+    {
+      "customer_id": "001PP00001OL3SqYAL",
+      "name": "GreyCrest",
+      "first_activity_ymd": 20260302,
+      "net_90": 6795.51
+    },
+    {
+      "customer_id": "001PP00001Ntn2aYAB",
+      "name": "Coinhunters",
+      "first_activity_ymd": 20260220,
+      "net_90": 5206.8
+    },
+    {
+      "customer_id": "001PP00001Mb87yYAB",
+      "name": "Bid2Shop",
+      "first_activity_ymd": 20260216,
+      "net_90": 5096.12
+    },
+    {
+      "customer_id": "001PP00001PzBxJYAV",
+      "name": "Lock Stock & Barrel Auctions",
+      "first_activity_ymd": 20260305,
+      "net_90": 4880
+    },
+    {
+      "customer_id": "001PP00001GSdT1YAL",
+      "name": "Boxing Day Binz Deals and Discounts Store",
+      "first_activity_ymd": 20260205,
+      "net_90": 4847.12
+    },
+    {
+      "customer_id": "001PP00001L0DFBYA3",
+      "name": "Mad Bids Brampton",
+      "first_activity_ymd": 20260203,
+      "net_90": 4188.89
+    },
+    {
+      "customer_id": "16601897",
+      "name": "Ron Brewer Auctions",
+      "first_activity_ymd": 20260206,
+      "net_90": 4173.34
+    },
+    {
+      "customer_id": "001PP00001WVDECYA5",
+      "name": "Sovereign Crown Vault",
+      "first_activity_ymd": 20260414,
+      "net_90": 3602.25
+    },
+    {
+      "customer_id": "001PP00001OhfxgYAB",
+      "name": "Quick Lots",
+      "first_activity_ymd": 20260302,
+      "net_90": 3244.23
+    },
+    {
+      "customer_id": "001PP00001Pd3iLYAR",
+      "name": "R & B Auction Services",
+      "first_activity_ymd": 20260319,
+      "net_90": 2932.9
+    },
+    {
+      "customer_id": "001PP000008BlINYA0",
+      "name": "Janzen Auctions",
+      "first_activity_ymd": 20260206,
+      "net_90": 2477.86
+    },
+    {
+      "customer_id": "001PP00001RiLlSYAV",
+      "name": "Amazing Auctions",
+      "first_activity_ymd": 20260318,
+      "net_90": 2459.9
+    },
+    {
+      "customer_id": "001PP00001OUIMAYA5",
+      "name": "Treasure Trove LLC",
+      "first_activity_ymd": 20260224,
+      "net_90": 2400.16
+    },
+    {
+      "customer_id": "001PP00001Q9OlCYAV",
+      "name": "First Pick Collectibles",
+      "first_activity_ymd": 20260309,
+      "net_90": 2374
+    },
+    {
+      "customer_id": "001PP00001LajRqYAJ",
+      "name": "No Strings Attached",
+      "first_activity_ymd": 20260206,
+      "net_90": 1703.7
+    }
+  ]
+}

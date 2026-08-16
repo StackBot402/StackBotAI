@@ -1,0 +1,67 @@
+---
+description: How to file, summarize, and index customer call transcripts under customer-recordings/
+globs: customer-recordings/**
+alwaysApply: false
+---
+
+# Customer Call Summaries
+
+Use this rule whenever the user mentions a transcript, recording, or call inside `customer-recordings/`, or asks to summarize a customer call.
+
+## Folder layout (enforce this)
+
+```
+customer-recordings/
+└── <customer-slug>/                # lowercase, hyphen-separated (e.g. rockey-auctions)
+    ├── INDEX.md
+    ├── transcripts/
+    │   └── YYYY-MM-DD_HH-MM_<customer-slug>.txt
+    └── summaries/
+        └── YYYY-MM-DD_HH-MM_<customer-slug>.md
+```
+
+- If a transcript lands at the customer-folder root (or with a messy name), move/rename it into `transcripts/` using the naming convention. Derive `YYYY-MM-DD_HH-MM` from the filename or the file’s mtime if it isn’t in the name.
+- The summary filename must match the transcript filename (only the extension differs).
+
+## When asked to summarize a call
+
+1. Read the transcript file end-to-end.
+2. Write the summary to `customer-recordings/<customer-slug>/summaries/<same-base-name>.md` using the template below.
+3. Append a row to `customer-recordings/<customer-slug>/INDEX.md` (create the file if missing) with: date, link to summary, link to transcript, one-line description. Keep the table sorted most-recent-first.
+4. Do not modify the transcript file content.
+
+## Summary template
+
+```markdown
+# <Customer Name> — Call Summary
+
+- **Date:** YYYY-MM-DD
+- **Participants:** <names + companies>
+- **Transcript:** `customer-recordings/<slug>/transcripts/<file>.txt`
+- **Tags:** <short, comma-separated topical tags>
+
+## Context
+1–3 sentences on why the call happened.
+
+## Key topics
+Bulleted, grouped by theme. Capture the customer’s exact concerns and any numbers/dates they cited.
+
+## Decisions
+What was decided on the call.
+
+## Action items
+- [ ] Owner — action — due date (if mentioned)
+
+## Risks / watch-outs
+Anything that could derail the relationship, deal, or launch.
+
+## Tone
+One line on how the customer came across (e.g. frustrated but constructive).
+```
+
+## Style
+
+- Be concrete: prefer the customer’s words and numbers over paraphrase.
+- No filler ("the customer discussed..."). Lead with the substance.
+- Keep action items crisp and owner-attributed.
+- If the transcript is ambiguous, note it explicitly rather than guessing.

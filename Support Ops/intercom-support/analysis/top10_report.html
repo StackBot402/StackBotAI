@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HiBid Support — Top 10 Question Themes</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #ffffff;
+    --text: #0f172a;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --auct: #0369a1;
+    --auct-bg: #f0f9ff;
+    --auct-badge: #0284c7;
+    --bid: #b45309;
+    --bid-bg: #fffbeb;
+    --bid-badge: #d97706;
+    --accent: #f1f5f9;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    background: #f8fafc;
+    line-height: 1.5;
+  }
+  header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: white;
+    padding: 32px 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  header .meta {
+    color: #94a3b8;
+    font-size: 14px;
+  }
+  header .meta strong { color: #e2e8f0; font-weight: 600; }
+  main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+  .columns {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  @media (min-width: 1100px) {
+    .columns { grid-template-columns: 1fr 1fr; }
+  }
+  .category {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .category-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  .category-header.auctioneer { background: var(--auct-bg); border-bottom-color: #bae6fd; }
+  .category-header.bidder { background: var(--bid-bg); border-bottom-color: #fde68a; }
+  .category-header h2 {
+    margin: 0 0 4px 0;
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .category-header.auctioneer h2 { color: var(--auct); }
+  .category-header.bidder h2 { color: var(--bid); }
+  .category-header .subtitle {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .theme {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border);
+  }
+  .theme:last-child { border-bottom: none; }
+  .theme-row {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .rank {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    background: var(--accent);
+    padding: 4px 10px;
+    border-radius: 999px;
+    flex-shrink: 0;
+  }
+  .label {
+    font-size: 16px;
+    font-weight: 600;
+    flex: 1;
+    min-width: 0;
+  }
+  .count-badge {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .auctioneer .count-badge { background: var(--auct-badge); color: white; }
+  .bidder .count-badge { background: var(--bid-badge); color: white; }
+  .description {
+    color: #334155;
+    font-size: 14px;
+    margin: 8px 0 14px 0;
+  }
+  .resolutions-title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 12px 0 6px 0;
+  }
+  .resolutions {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 13.5px;
+    color: #1e293b;
+  }
+  .resolutions li {
+    margin-bottom: 4px;
+  }
+  .resolutions li::marker { color: var(--muted); }
+  .samples {
+    margin-top: 10px;
+    font-size: 11.5px;
+    color: var(--muted);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .samples strong { color: #475569; font-family: inherit; }
+  footer {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 24px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  footer h3 {
+    color: var(--text);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin: 0 0 8px 0;
+  }
+  footer p { margin: 0 0 12px 0; }
+  .caveat-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>HiBid Support — Top 10 Question Themes</h1>
+  <div class="meta">
+    Analysis of <strong>38,313 Intercom-sentiment call transcripts</strong> from auctioneer &amp; bidder support &middot;
+    <strong>22,275 classified calls</strong> (15,195 auctioneer + 7,080 bidder) clustered into themes
+    &middot; Generated 2026-05-13
+  </div>
+</header>
+
+<main>
+<div class="columns">
+
+  <!-- =========== AUCTIONEER =========== -->
+  <section class="category auctioneer">
+    <div class="category-header auctioneer">
+      <h2>Auctioneer Support</h2>
+      <div class="subtitle">15,195 calls analyzed &middot; 11 chunks &middot; top 10 covers ~79% of corpus</div>
+    </div>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#1</span>
+        <span class="label">Activation key, login, password &amp; account-access issues</span>
+        <span class="count-badge">1,483 &middot; 9.8%</span>
+      </div>
+      <p class="description">Auctioneers locked out of Auction Flex (Legacy, Cloud, 360, or AFM Mobile) or my.hibid because the annual activation key has expired, the password is rejected, the AFlex/my.hibid credentials are out of sync, or the account is paused/non-paying. Tightly coupled with billing renewal because a declined card stops the key from regenerating.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Pull up the account, verify billing is current, then email/push a fresh activation key and walk the user to Miscellaneous &gt; Company Information &gt; Update AK to download it</li>
+        <li>Submit a cloud-team ticket to issue a temporary cloud password (user is forced to reset on first login) and confirm the contact email on file</li>
+        <li>Have the auctioneer reset the my.hibid password via the forgot-password link, then mirror the new password into Auction Flex &gt; Miscellaneous &gt; Company Information so AFlex/my.hibid stay in sync</li>
+        <li>Issue a short temporary key (weekend bridge) while billing processes a restart agreement / DocuSign for a paused or canceled account</li>
+        <li>Send a Chargebee payment-method-update link so the customer can replace the expired/compromised card on file, then re-trigger key generation</li>
+        <li>Remote in via auctionflex.com/remote (TeamViewer) to fix mismatched activation key, wrong workstation count, or app-controller host address inline with the customer</li>
+        <li>Confirm exact company name spelling matches what billing has on file and correct one side or the other so the key validates against the license</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 29881150, 22593876, 17407739, 24529244, 16286919, 18130381</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#2</span>
+        <span class="label">Consigner commissions, buyer's premium, tax &amp; surcharge configuration</span>
+        <span class="count-badge">1,395 &middot; 9.2%</span>
+      </div>
+      <p class="description">Setting up or correcting the money math on auctions: consigner commission rates and sliding-scale schedules, buyer's premium percentages and caps, credit-card surcharges, sales tax (state, GST/PST, tax-exempt customers, out-of-state automatic exemption), and per-inventory-type charges. Frequently a post-auction fix where the formula was wrong and clerking needs to be redone.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Walk the auctioneer through Auction Setup &gt; BP &amp; Tax Settings (or Miscellaneous &gt; Settings &amp; Options) to enter the buyer's premium percentage with cap, or to build a tiered tax formula</li>
+        <li>Open Pay Consigners &gt; double-click consigner &gt; Commission tab to adjust percentages, then delete the existing settlement and re-clerk so the corrected commission applies</li>
+        <li>Configure inventory types (vehicle, currency, exempt) so the alternate buyer's premium, commission, or no-tax rule fires automatically per lot</li>
+        <li>Check the 'Automatically Exempt Tax for Out-of-State/International Bidders' box in upload settings, and mark individual buyers tax-exempt on their customer profile</li>
+        <li>Add post-invoice charges (shipping, lot fees, buyback) via View Settlement &gt; Add Buyer Auction Charge / Seller Charges rather than rebuilding the invoice</li>
+        <li>Create credit-card surcharges as a buyer charge (not as buyer's premium) so they show as a separate line on the invoice and don't tax-stack</li>
+        <li>Remote in via TeamViewer to recalc the settlement and re-batch-process after correcting the formula mid-auction</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 23797797, 27202779, 29105639, 31573653, 29383758, 18684849</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#3</span>
+        <span class="label">Workstation install, networking, multi-station mapping &amp; computer migration</span>
+        <span class="count-badge">1,345 &middot; 8.9%</span>
+      </div>
+      <p class="description">Installing Auction Flex on a new or replacement PC, mapping a secondary workstation to the primary (X/Z drive), fixing 'workstation number exceeds license' errors, rebuilding network shares after a Windows update broke SMB1/SMB2, upgrading versions (9.16/9.19/9.22/9.24), and migrating between Legacy desktop, Cloud, and 360.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Initiate a TeamViewer session via auctionflex.com/remote on both primary and secondary to inspect File Explorer mapping and re-map the network drive to the primary computer name</li>
+        <li>Edit the registry to re-enable SMB1/SMB2 (or adjust Core Isolation / Windows sharing) after a Microsoft update broke file sharing between workstations</li>
+        <li>Send the matching version installer link, instruct 'No' to primary prompt and 'Yes' to secondary on additional PCs, and verify all stations are on the same Auction Flex build before networking</li>
+        <li>Submit a billing ticket to increase the licensed workstation count and email the updated activation key reflecting the new seat count</li>
+        <li>Back up the old primary's C:\AuctionFlex folder to a flash drive, install fresh on the new PC, then restore the backup; confirm both machines are on the same private subnet (hard-wired preferred)</li>
+        <li>Walk through Miscellaneous &gt; Workstation Settings/Maintenance to assign a unique workstation number per machine and clear 'workstation number in use' errors</li>
+        <li>For migrations to cloud, have the cloud team provision new cloud credentials, then install the app controller from cloud##.auctionflex.com on each workstation</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 31836978, 23204840, 19457119, 16536668, 19278866, 27872544</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#4</span>
+        <span class="label">Auction upload to HiBid: errors, sync failures &amp; post-upload edits</span>
+        <span class="count-badge">1,268 &middot; 8.3%</span>
+      </div>
+      <p class="description">Auctioneers pushing an auction or lot edits from Auction Flex/360 to HiBid and hitting 'invalid username/password,' archived-auction warnings, stagger mismatches, stuck upload queues, lots not appearing, wrong dates/categories, or hidden lots after AI moderation. Includes routine 'is it safe to re-upload after edits' confirmations.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Sync credentials: go to Miscellaneous &gt; Company Information in Auction Flex and re-enter the my.hibid.com username/password to fix 'username/password not valid' upload errors, then retry</li>
+        <li>Reassure the auctioneer that re-uploading after edits is safe and will not disturb existing bids (except bid-increment changes, which require declining/re-bidding to refresh)</li>
+        <li>Open Pre-Auction &gt; Upload Settings, click the red exclamation flag to identify the missing required field (stagger, time zone, dates, commission default), correct it, and re-upload</li>
+        <li>Reset/clear the stuck upload queue on the backend or wait through the Thursday/Friday peak — re-uploading pushes the job to the back of the queue</li>
+        <li>Adjust the auction ID in Miscellaneous so it does not collide with a previously used ID, and check for 'archived' state — extend bidding dates or create a new auction and move lots over</li>
+        <li>Remote in via TeamViewer to verify settings (open/close times, time zone, hidden flag) and manually trigger the upload while the customer watches</li>
+        <li>Hide the auction on my.hibid.com while corrections are in progress, then unhide and reupload once everything is right</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 21868833, 20160628, 18129188, 26165259, 29442848, 23836526</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#5</span>
+        <span class="label">Auction setup, lot management, bid increments, stagger &amp; soft-close</span>
+        <span class="count-badge">1,217 &middot; 8.0%</span>
+      </div>
+      <p class="description">Pre-launch configuration and mid-auction tuning: bid increments with up-to amounts, stagger time vs soft close, reserves (visible vs hidden), starting bids, sale order, group/choice lots, simulcast/webcast settings, CSV/spreadsheet lot imports, moving/copying lots between auctions, and first-time auctioneer pre-launch reviews.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Walk through Pre-Auction &gt; Upload Settings &gt; Bid Increments and set each tier with the up-to amount one increment below the next tier (e.g., $2.50 up to $47.50, then $5 up to $95), then re-upload</li>
+        <li>Explain stagger time (delay between lot closes) vs soft close (extension when bids continue) with a concrete example; use letter-coded soft-close groups (A,A,B,B) so grouped lots extend together</li>
+        <li>To change bid increments after bids are in, decline the existing top bid in my.hibid lot stats then re-accept (or have the bidder re-bid) so the new schedule takes effect</li>
+        <li>Toggle 'Show Reserve Status' off in upload settings to display reserve-met/not-met without revealing the amount, and verify the reserve is set on the lot itself</li>
+        <li>Move/reassign unsold or passed lots to a new auction via Auction Lots &amp; Preview Images &gt; select &gt; Move/Reassign rather than copy, so reports remain accurate</li>
+        <li>Walk first-time auctioneers through Pre-Auction tabs in order (Details &gt; Lots &gt; Seller &gt; Upload Settings &gt; Bidding), then offer a TeamViewer pre-launch review or booked training session</li>
+        <li>For CSV imports, save as comma-delimited, strip special characters, respect the 50-char title / 250-char description limits, and verify field mapping before importing</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 23892127, 26145320, 29769922, 20943269, 20709467, 16141084</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#6</span>
+        <span class="label">Clerking, batch clerk, settlements &amp; post-auction invoicing</span>
+        <span class="count-badge">1,184 &middot; 7.8%</span>
+      </div>
+      <p class="description">Closing out an online auction after it ends: downloading bids/bidders from HiBid, running batch clerk (often stuck at 0% or partway through), generating/emailing invoices and settlements, fixing mis-clerked lots, deleting and re-clerking after a mistake, marking unsold/passed/buyback, and consolidating or splitting settlements.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Walk the auctioneer in sequence: Auction Day &gt; Download from HiBid (lots, bids, bidders, create invoices) &gt; Lot Stats &gt; Batch Clerk &gt; Settlements tab &gt; Print/Email Invoices</li>
+        <li>When batch clerk hangs, check Auction Day &gt; Registrations and clear the unregistered/unchecked-in bidder or the single un-clerked lot that is blocking the batch; mark it passed/not-sold and retry</li>
+        <li>To fix a mis-clerked lot: delete the invoice/receipt first, then edit the clerking grid (change bid card or hammer) and re-create the settlement so corrected values flow through</li>
+        <li>Use 'Add Receipt' on the bidder invoice screen to record cash/check or split payments; for the whole sale, run Settlements &gt; Batch Process Credit Cards once after invoices are created</li>
+        <li>If the batch clerk server-side is stuck, submit a cloud-team reset and instruct the customer to wait 10-15 minutes rather than re-queueing (which sends the job to the back of the line)</li>
+        <li>Email a Microsoft Print-to-PDF settlement or send the click-to-pay link from View Settlement when SMTP/printer is failing</li>
+        <li>For closed/archived auctions that still need cleanup, copy or un-archive to relist and use Lots &gt; Preview Images &gt; Move Selected Lots to relocate items</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 17093017, 16749774, 21356152, 27950418, 28762950, 29881150</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#7</span>
+        <span class="label">Cloud server &amp; AFM Mobile connectivity, resets and outages</span>
+        <span class="count-badge">1,171 &middot; 7.7%</span>
+      </div>
+      <p class="description">Cloud users can't reach cloud##.auctionflex.com (port 491 / 8990), Auction Flex Mobile / app controller hangs or fails to log in, AFM media server is backed up so phone/iPad cataloging fails, or there is a cluster-wide outage (e.g., the AWS event affecting cloud 30/31/32) that requires a backend reset.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Submit a cloud-team ticket to reboot the customer's specific cloud server (cloud 22-33) with an ETA of 10-15 minutes; advise the customer to log out and try again once notified</li>
+        <li>Confirm the correct host address format (HTTPS://cloud##.auctionflex.com, plus port for AFM e.g., :9007/:8990) and that the Go Global / app controller is being used</li>
+        <li>After a reset, have the user reboot the device or restart the app controller to clear stale sessions, then re-launch and re-authenticate</li>
+        <li>When AFM mobile photo upload is broken, recommend using the AFM web-browser URL on the same cloud server as a workaround until the app server is restarted</li>
+        <li>For known outages, disable auto-archive, extend the auction's end time, and re-upload so previously closed lots reopen; follow up by email once the cloud is back</li>
+        <li>Escalate persistent or cluster-wide issues to the cloud engineering team with screenshots, and offer a promotional credit/chargeback when the outage affected a live sale</li>
+        <li>Verify the workstation/seat count and active cloud user count match the license before opening a second ticket — 'too many sessions' is sometimes a stuck seat rather than a server issue</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 17277220, 16830490, 29697838, 16932163, 21385634, 22810334</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#8</span>
+        <span class="label">Misrouted bidder calls, purchase concerns &amp; wrong-line transfers</span>
+        <span class="count-badge">1,116 &middot; 7.3%</span>
+      </div>
+      <p class="description">Calls (often mis-classified as auctioneer) where the caller is actually a bidder asking about missing items, declined registration, suspended scores, negative auctioneer reviews, shipping/pickup, payment problems, password resets on hibid.com, or wire-transfer scam concerns. The agent's job is to triage and redirect — they cannot resolve the dispute themselves.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Transfer the caller to the bidder support line (844 number) or read out 833-217-5519 for the auctioneer line, then document the case so the right team has context</li>
+        <li>Direct the bidder to file a Purchase Concern ticket via the blue chat bubble at help.hibid.com so the escalation team can contact the auctioneer on their behalf</li>
+        <li>Explain that HiBid is only the platform — refunds, shipping, removed lots, and bidder reviews are all handled by the individual auction company</li>
+        <li>Look up the auction company on HiBid (from the lot's right-side info panel or past bids) and provide the auctioneer's direct phone/email so the bidder can contact them</li>
+        <li>Walk the bidder through hibid.com &gt; Account Info to update card on file, billing address, or password; suggest a different browser (Chrome/Edge) for 'something unexpected' errors</li>
+        <li>For hidden Apple/Google relay emails blocking invoice receipt, advise creating a new HiBid account with a real email — the hidden alias cannot be changed</li>
+        <li>Advise bidders never to wire money to an auctioneer they don't know; recommend filing a Purchase Concern if pressured and forward suspected scams to reportabuse@hibid.com</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 26388109, 28190031, 22429861, 20967152, 29507875, 27352249</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#9</span>
+        <span class="label">Billing, subscription, pause/cancel &amp; payment-method updates</span>
+        <span class="count-badge">1,042 &middot; 6.9%</span>
+      </div>
+      <p class="description">Auctioneers updating an expired or compromised credit card on file, pausing/canceling for the off-season, restarting after a lapse, adding or removing workstation seats, disputing duplicate charges, transferring ownership, asking about pricing tiers, or questioning insertion/real-estate listing fees.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Email the Chargebee / secure payment-method-update link to the address on file so the customer can enter the new card themselves (do not take card numbers over the phone)</li>
+        <li>Submit a pause/cancel/restart ticket via the auctionflex.com chat bubble &gt; Account Information so it is in writing, and confirm the next billing date so no charge occurs</li>
+        <li>For workstation count changes, file a billing ticket to add/remove seats, then issue and email an updated activation key reflecting the new count (prorated on next invoice)</li>
+        <li>Send a DocuSign restart/rental agreement plus a payment-portal link to reactivate a paused or canceled account; once payment posts, key regeneration takes 24-48 business hours</li>
+        <li>Quote standard pricing tiers (one user $95/mo, 2-5 users $145/mo, etc.) and HiBid fees (2% hammer, $1/unique-bid up to cap, $100 real-estate listing) and confirm in writing</li>
+        <li>Issue a credit/refund against open balance for duplicate charges, canceled (no-bid) auctions, or wrongly applied insertion/real-estate fees after manager approval</li>
+        <li>Warm-hand-off or transfer to the billing department (Donna/Marsha) for cancellations, refunds, ownership transfers, or contract re-signing rather than handling in support</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 19731960, 22962077, 16462213, 24829388, 21001192, 26091414</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#10</span>
+        <span class="label">Photo &amp; lot image upload problems</span>
+        <span class="count-badge">990 &middot; 6.5%</span>
+      </div>
+      <p class="description">Lot photos stuck on a spinning gray circle or 'processing' status, drag-and-drop not working in cloud, images uploading distorted/rotated/grayed out, HEIC/JFIF rejected, AFM mobile photo upload failing, wrong featured image, or images not appearing on HiBid after upload. Frequently caused by the media-server queue backlog (peak Thursday/Friday afternoons).</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Reassure the auctioneer that a spinning gray circle / percentage means the media queue is backed up (especially Thu/Fri afternoons) — wait 15-60 minutes rather than re-uploading, which pushes the job back</li>
+        <li>Verify image format is JPEG/JPG (~1024x768): convert HEIC (set iPhone camera to 'Most Compatible'), JFIF, or PNG files; remove rejected images into a separate folder before re-importing</li>
+        <li>Submit a media-server / AFM mobile-server reset ticket to clear a stuck upload queue, then have the user log out, log back in, and retry</li>
+        <li>For cloud Legacy users, open the cloud File Explorer (app controller) and drag images into the M:client C drive, since native drag-and-drop into cloud is not supported</li>
+        <li>Use the bulk Import Images workflow under Auction Lots &amp; Preview Images with the naming convention 1-1, 1-2, 2-1, etc., and auto-map by lot number</li>
+        <li>Toggle the featured/preview image flag by right-clicking the lot in Auction Lots &amp; Preview Images, then re-upload to push the change live on HiBid</li>
+        <li>When AFM crashes (Samsung devices in particular), recommend the AFM web-browser URL on the same cloud server as a workaround until the app is fixed</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 23447810, 22657468, 22752560, 22838738, 22996655, 21125773</div>
+    </article>
+  </section>
+
+  <!-- =========== BIDDER =========== -->
+  <section class="category bidder">
+    <div class="category-header bidder">
+      <h2>Bidder Support</h2>
+      <div class="subtitle">7,080 calls analyzed &middot; 5 chunks &middot; top 10 covers the bulk of routine cases</div>
+    </div>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#1</span>
+        <span class="label">Credit card declined / payment method won't save at registration</span>
+        <span class="count-badge">830 &middot; 11.7%</span>
+      </div>
+      <p class="description">Bidders are blocked at the auction registration step with errors like 'card declined', 'failed to save card info', 'could not verify your payment method', or 'card expires before auction ends', despite holding a valid card. Often tied to billing-address mismatches, expired cards, browser issues, or auctioneer card-type restrictions.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Ask for the exact error message and verify the billing address matches the bank's records exactly (no PO box, spelled-out street, correct postal-code format)</li>
+        <li>Have the bidder add the card directly via hibid.com &gt; Account &gt; Payment Methods (not through the auctioneer's registration portal), entering a 4-digit expiration year</li>
+        <li>Recommend switching to Microsoft Edge or Google Chrome (avoid Safari/Firefox/DuckDuckGo), clearing cache/cookies, and disabling VPN/antivirus</li>
+        <li>Instruct the bidder to delete the old/expired card entirely and re-add the new one (editing the saved card is not allowed)</li>
+        <li>If a specific card type is rejected, explain the auctioneer chooses accepted brands and have the bidder try a different card or pay the auctioneer directly</li>
+        <li>Advise calling the bank to clear any fraud block, and warn that prepaid cards are typically not accepted</li>
+        <li>Unsuspend the account on the agent side if too many failed card-add attempts auto-locked it</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 24070408, 26740730, 19057157, 29957645, 17761403, 25901432</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#2</span>
+        <span class="label">Won item not received / non-responsive auctioneer (non-delivery)</span>
+        <span class="count-badge">780 &middot; 11.0%</span>
+      </div>
+      <p class="description">Bidder won and paid for items weeks or months ago but has never received them, and the auction company has stopped responding to calls and emails. Caller wants either delivery, a refund, or escalation against the seller.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Walk the bidder through filing a Purchase Concern ticket at help.hibid.com via the chat-bubble icon (bottom-right), selecting 'Purchase Concern'</li>
+        <li>Explain the escalation team will contact the auctioneer on the bidder's behalf and set expectation of ~5 business days for a response</li>
+        <li>Look up the auction company in HiBid's directory and provide the phone number and email so the bidder can attempt direct contact first</li>
+        <li>Confirm the bidder has been charged, capture the auction company name, and note the ticket so a manager can follow up via email</li>
+        <li>Advise contacting the credit-card company or bank to dispute the charge / file a chargeback if the auctioneer remains unresponsive</li>
+        <li>Suggest BBB or Google reviews as a last-resort pressure tactic and warn that HiBid cannot act on purchases older than 90 days</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 22926793, 21524544, 22437557, 24906190, 18226637, 30988483</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#3</span>
+        <span class="label">Login / password reset / account locked</span>
+        <span class="count-badge">765 &middot; 10.8%</span>
+      </div>
+      <p class="description">Bidder cannot sign in to HiBid: forgotten password, reset link not arriving or expiring, account locked after too many failed attempts, session-timeout loops, or 'something unexpected happened' on the sign-in page.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Send a fresh password-reset link from the agent's management system and have the bidder click only the most recent link (Gmail bundles them)</li>
+        <li>Direct the bidder to check spam/junk/promotions folders and to clear any older expired reset emails before retrying</li>
+        <li>Advise waiting the ~1-hour auto-unlock period after too many failed attempts, then retry with a password of 8+ characters</li>
+        <li>Manually unsuspend/unlock the account on the back end after verifying the bidder's identity by email</li>
+        <li>Recommend switching to Microsoft Edge or Google Chrome, clearing cache/cookies, disabling VPN, and turning off password auto-fill</li>
+        <li>If the old email is inaccessible for the reset code, instruct the bidder to create a brand-new account with a working email</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 18766703, 23109604, 29535017, 16350029, 16300259, 25904276</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#4</span>
+        <span class="label">Missing invoice / "may have won" status confusion</span>
+        <span class="count-badge">665 &middot; 9.4%</span>
+      </div>
+      <p class="description">Bidder won lots but never received an invoice, settlement, or pickup instructions; or the past-bids page shows 'may have won' / 'price realized not uploaded' and the bidder is unsure whether they actually won.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Explain that invoices are sent directly by the auctioneer (not HiBid), typically within 24-48 hours of auction close</li>
+        <li>Tell the bidder to check spam/junk/promotions folders since invoice emails often come from a non-HiBid domain</li>
+        <li>Direct the bidder to hibid.com &gt; Past Bids, then click the lot to view the auction company name and contact info</li>
+        <li>Explain 'may have won' means a hidden reserve may not have been met or the auction was simulcast across multiple platforms</li>
+        <li>Look up the auction company and read out the phone number/email so the bidder can request the invoice directly</li>
+        <li>If 5+ business days have passed with no invoice and the auctioneer is unresponsive, walk the bidder through filing a Purchase Concern ticket</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 16401757, 23823934, 18509549, 18856267, 27626279, 18077895</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#5</span>
+        <span class="label">Auctioneer contact info / pickup &amp; shipping arrangements</span>
+        <span class="count-badge">640 &middot; 9.0%</span>
+      </div>
+      <p class="description">Bidder needs to coordinate pickup time/location, arrange shipping, update a delivery address, or ask about a specific lot but does not know the auction company's phone number, email, or address. Many callers do not realize HiBid is only a software platform.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Look up the auction company in HiBid's internal directory and read out the phone number and email</li>
+        <li>Walk the bidder through hibid.com &gt; Past Bids &gt; click the lot image to surface the auctioneer's name, phone, and email on the lot page</li>
+        <li>Explain HiBid is only the platform; each auctioneer independently handles pickup, shipping, and payment logistics on their own terms</li>
+        <li>Tell the bidder the shipping address registered at auction time is locked in; the auctioneer (not HiBid) must update or re-route it</li>
+        <li>Suggest forwarding the paid invoice to a friend/relative who will pick up the item as proof of purchase</li>
+        <li>If the auctioneer is unreachable for several days, walk the bidder through filing a Purchase Concern ticket for escalation team follow-up</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 24689480, 28307802, 17462055, 20074911, 19915010, 29629342</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#6</span>
+        <span class="label">Registration pending / bids not approved by auctioneer</span>
+        <span class="count-badge">545 &middot; 7.7%</span>
+      </div>
+      <p class="description">Bidder's registration or bids return 'pending', 'not approved', 'you do not have permission to bid', or 'contact auctioneer for more details'. Bidder is bounced between auctioneer and HiBid trying to figure out why.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Explain that approving/declining bidders is 100% on the auctioneer's side and HiBid cannot override the pending status</li>
+        <li>Look up the auction company and provide the direct phone number/email so the bidder can request manual approval</li>
+        <li>Look up the bidder's score and explain that negative scores default to pending status across most auctioneers</li>
+        <li>Suggest the bidder also email the auctioneer (newer accounts often need manual vetting and email gives a paper trail)</li>
+        <li>Offer to call the auctioneer to walk them through how to approve in their software if they say they don't know how</li>
+        <li>Check for any unpaid invoices or auctioneer-review marks on the account that may be triggering the block</li>
+        <li>Recommend filing a Purchase Concern ticket if the auctioneer is unresponsive to approval requests</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 26636568, 26852552, 22345849, 22710915, 16063119, 29670233</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#7</span>
+        <span class="label">Counterfeit / damaged / not-as-described item disputes</span>
+        <span class="count-badge">540 &middot; 7.6%</span>
+      </div>
+      <p class="description">Bidder received an item that is fake (gold, coins, Pokemon cards, watches, jewelry), damaged, missing parts, or materially different from the listing description. Wants a refund or replacement; auctioneer is slow, refusing, or claims 'as-is, no returns'.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Instruct the bidder to first contact the auctioneer directly with photos and documentation to request a refund or replacement</li>
+        <li>Walk the bidder through filing a Purchase Concern ticket at help.hibid.com (chat bubble, 'Purchase Concerns') if the auctioneer is unresponsive or refuses</li>
+        <li>Explain HiBid does not hold the items or money and cannot force a refund, but the escalation team will pressure the auctioneer</li>
+        <li>Log the complaint against the auctioneer for management review — repeat complaints can lead to fines or platform removal</li>
+        <li>Advise disputing the charge with the credit-card company or bank as a parallel/last-resort option</li>
+        <li>Note that auctioneer terms (e.g. 'as-is, no returns', restocking fees) may legally apply and set realistic expectations</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 17130204, 30674751, 26143919, 24589679, 16366072, 24432256</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#8</span>
+        <span class="label">Negative bidder score / auctioneer review marks</span>
+        <span class="count-badge">320 &middot; 4.5%</span>
+      </div>
+      <p class="description">Bidder discovers a negative bidder score (e.g., -4, -17) on their account that is blocking them from new auctions and putting bids into pending status. They want to know who left the mark and how to clear it.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Explain the 0-to-+100 / 0-to--100 bidder-score system and that negative scores default bids to pending across most auctioneers</li>
+        <li>Tell the bidder HiBid agents cannot see or remove auctioneer-review notes — only the auctioneer who left the mark can remove it</li>
+        <li>Instruct the bidder to contact any auctioneer in their past bids to identify which auction house left the negative remark</li>
+        <li>Have the bidder resolve the underlying issue (pay outstanding invoice, complete a missed pickup) with that specific auctioneer</li>
+        <li>Suggest asking auctioneers with whom the bidder has good rapport to leave positive feedback to offset the negative</li>
+        <li>Acknowledge that a bidder-visible review system is being worked on but has not rolled out; a new account may be the only practical workaround for permanent negatives</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 21571008, 29259353, 16996381, 19729571, 22430385, 27534511</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#9</span>
+        <span class="label">Account email / shipping address update issues</span>
+        <span class="count-badge">295 &middot; 4.2%</span>
+      </div>
+      <p class="description">Bidder needs to change the email, shipping address, or phone number on their HiBid profile but cannot access the old email to receive the 6-digit verification code, or the account was created via Apple/Google/Facebook sign-in which locks the email field.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Walk the bidder through hibid.com &gt; Account Info and send the 6-digit verification code to the email currently on file</li>
+        <li>Explain HiBid agents cannot edit account email on the back end — bidder must verify via the old inbox or create a new account</li>
+        <li>For Apple-ID/Google/Facebook sign-in accounts, explain the email field is permanently locked and a brand-new account is the only option</li>
+        <li>Send the bidder the help.hibid.com link to submit an account-deletion request (45-day processing) for the old account</li>
+        <li>Tell the bidder that for auctions already registered with the old info, they must contact each auctioneer separately to update the record</li>
+        <li>Walk through deleting the old card and re-entering the new payment method when address-on-card changes are involved</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 29097865, 24579995, 29956401, 21128293, 29059206, 30419654</div>
+    </article>
+
+    <article class="theme">
+      <div class="theme-row">
+        <span class="rank">#10</span>
+        <span class="label">Account suspended / locked by HiBid</span>
+        <span class="count-badge">295 &middot; 4.2%</span>
+      </div>
+      <p class="description">Bidder logs in and sees 'your account has been suspended, contact support', or is auto-locked after repeated card-entry attempts, an expired card on file, login from a new location, or long inactivity. Needs reactivation to bid.</p>
+      <div class="resolutions-title">Common Resolutions</div>
+      <ul class="resolutions">
+        <li>Look up the account by email, verify identity, and manually unsuspend on the back end (takes ~5 minutes to take effect)</li>
+        <li>Explain suspension is a security flag (expired card, too many failed login or card-add attempts, new location) and not a punishment</li>
+        <li>Have the bidder delete the expired/old card under hibid.com &gt; Payment Methods and re-enter the new card to avoid retriggering the lock</li>
+        <li>Send a fresh password-reset link in case the bidder also needs to update credentials after unsuspension</li>
+        <li>Confirm billing-address details match the bank exactly before the bidder re-attempts card entry</li>
+        <li>Advise waiting ~1 hour after unsuspend before retrying login, and clearing cache/cookies on Edge or Chrome</li>
+      </ul>
+      <div class="samples"><strong>Sample IDs:</strong> 20823101, 30497186, 20283947, 21820182, 16887149, 21906463</div>
+    </article>
+  </section>
+
+</div>
+</main>
+
+<footer>
+  <div class="caveat-card">
+    <h3>Methodology &amp; Caveats</h3>
+    <p><strong>Source:</strong> 38,313 Intercom-sentiment call transcripts. After filtering (voicemails, non-English, too short, unclassifiable) and classifying via keyword heuristics, 22,275 calls were analyzed: 15,195 auctioneer + 7,080 bidder. Another ~12,500 calls remained "unknown" — typically short, ambiguous, or business-name-only — and were not included in the theme analysis.</p>
+    <p><strong>Approach:</strong> Each labeled call was reduced to (question, resolution) pairs via a deterministic extractor. The corpus was then split into 16 random-shuffled chunks of ~1,500 records each, and one LLM pass per chunk identified themes with counts, sample IDs, and concrete resolution patterns. A final synthesis pass merged overlapping themes across chunks and ranked by total count.</p>
+    <p><strong>Caveats:</strong> A single call can match multiple themes, so the counts above are upper bounds and percentages are approximate. Auctioneer top-10 covers ~79% of its corpus; the remaining ~21% spans below-the-line themes (Global Payments processing, Email/SMTP, auctioneer-side bidder management, reports/exports, phishing, training). "Misrouted bidder calls" is retained as its own auctioneer rank because it represents a distinct operational triage pattern, not a substantive auctioneer issue.</p>
+  </div>
+</footer>
+</body>
+</html>

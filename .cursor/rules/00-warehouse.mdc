@@ -1,0 +1,31 @@
+---
+description: HiBid warehouse connection and core tables
+alwaysApply: true
+---
+
+# HiBid Warehouse
+
+## Connection
+- Database: HiBid warehouse (Postgres)
+- Use the `run_query` MCP tool from `user-hibid-mcp` for all queries
+- Inspect schema via `get_data_source_schema` / `docs_get_schema` before writing new joins
+
+## Core Tables & Aliases
+Always use these aliases for consistency across queries:
+
+| Table | Alias | Purpose |
+|---|---|---|
+| `fact.charge_item` | `ci` | Line-item revenue rows |
+| `fact.charge_invoice` | `inv` | Invoice headers |
+| `dim.charge_account` | `ca` | Account/category mapping |
+| `dim.auction` | `a` | Auction headers (for key metrics) |
+| `fact.auction_lot` | `al` | Lot-level data (THV) |
+| `dim.lot_category` | `lc` | Lot category lookup |
+| `fact.currency_latest` | `fx` | FX rates |
+
+## Standard Join Pattern
+```sql
+FROM fact.charge_item ci
+JOIN fact.charge_invoice inv ON ci.invoice_id = inv.id
+JOIN dim.charge_account   ca  ON ci.account_id = ca.id
+```

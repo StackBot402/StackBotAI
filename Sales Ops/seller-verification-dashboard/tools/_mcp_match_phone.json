@@ -1,0 +1,1 @@
+{"columns":["new_chargebee_id","matched_chargebee_id","matched_company","matched_email","matched_phone","matched_address","matched_bad_debt_flag","matched_unpaid_amount_due_dollars","matched_unpaid_invoice_count","matched_oldest_unpaid_invoice_dt","matched_unbilled_dollars","match_type"],"rows":[]}

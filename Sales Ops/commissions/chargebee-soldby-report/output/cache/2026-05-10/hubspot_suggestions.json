@@ -1,0 +1,18 @@
+{
+  "window": {"from": 20260510, "to": 20260516, "label": "May 10 - May 16, 2026 (week 19)"},
+  "note": "Suggested Sold By rep for Chargebee customers with no/Unattributed rep. Source = most recent HubSpot deal owner per company. Append commission-tier suffix manually (e.g., ' - Existing Customer') when pasting into Chargebee.",
+  "suggestions": {
+    "18430197": {"company": "Show Me Auction", "suggested_rep": "Nicole McGonigal", "hs_company_id": 35658264425, "hs_deal_id": 60177534222, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-11"},
+    "16810913": {"company": "Peddler's Market Auction, LLC", "suggested_rep": "Nicole McGonigal", "hs_company_id": 35629392943, "hs_deal_id": 60177649409, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-11"},
+    "8466791": {"company": "Lloyd Burkhouse Auctions", "suggested_rep": "Marsha Dallas", "hs_company_id": 35651190443, "hs_deal_id": 60275606190, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-15"},
+    "16471606": {"company": "Down Home Auctions LLC", "suggested_rep": null, "hs_company_id": 35641918362, "hs_deal_id": null, "note": "Restart deal (May 2025) and 2023 legacy deal exist but neither has an owner assigned"},
+    "001PP00000DxiAQYAZ": {"company": "Johnson County Antique Tractor Club", "suggested_rep": "Nicole McGonigal", "hs_company_id": 35653154384, "hs_deal_id": 60239682071, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-13"},
+    "001PP00000Fd1ObYAJ": {"company": "Winding River", "suggested_rep": "Nicole McGonigal", "hs_company_id": 35662138214, "hs_deal_id": 60182249003, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-11"},
+    "16677230": {"company": "Ruble Cattle Services", "suggested_rep": "Nicole McGonigal", "hs_company_id": 35642599775, "hs_deal_id": 60256650240, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-14"},
+    "16675198": {"company": "4CS Auction", "suggested_rep": "Nicole McGonigal", "hs_company_id": 35653103191, "hs_deal_id": 60182327729, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-12"},
+    "18959105": {"company": "Cherry Hill Auctions of CA", "suggested_rep": "Nicole McGonigal", "hs_company_id": 35621258895, "hs_deal_id": 60239710862, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-13"},
+    "17687552": {"company": "Ritger & Drendel Auction Specialists", "suggested_rep": "Nicole McGonigal", "hs_company_id": 35622929490, "hs_deal_id": 60177574543, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-12"},
+    "16577056": {"company": "Schroud Auction Service", "suggested_rep": "Marsha Dallas", "hs_company_id": 35620803495, "hs_deal_id": 60083590732, "deal_pipeline": "restarts (720603561)", "deal_closedate": "2026-05-11"},
+    "16507788": {"company": "Florida Estate Sales", "suggested_rep": "Jenny Tran", "hs_company_id": 53883931039, "hs_deal_id": 60257778827, "deal_pipeline": "ads (721662475)", "deal_closedate": "2026-05-30"}
+  }
+}

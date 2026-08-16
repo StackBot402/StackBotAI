@@ -1,0 +1,1249 @@
+{
+  "rep": {
+    "name": "Ryan Schommer",
+    "ownerId": "79763086",
+    "slug": "ryan-schommer"
+  },
+  "today": "2026-05-29T00:00:00.000Z",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 22,
+    "weekOfQuarter": 9,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 62,
+    "totalDays": 91,
+    "elapsedPct": 0.6813186813186813
+  },
+  "goals": {
+    "newSellers": {
+      "actual": 18,
+      "target": 65,
+      "attainmentPct": 0.27692307692307694,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "18 of 65 deals"
+    },
+    "softwareMRR": {
+      "actual": 1910,
+      "target": 5590,
+      "attainmentPct": 0.3416815742397138,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind"
+    },
+    "monthlyGMV": {
+      "actual": 234500,
+      "target": 1250000,
+      "attainmentPct": 0.1876,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind"
+    },
+    "payments": {
+      "actual": 286000,
+      "target": 600000,
+      "attainmentPct": 0.4766666666666667,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "11 deals closed-won"
+    },
+    "advertising": {
+      "actual": 62340,
+      "target": 65000,
+      "attainmentPct": 0.959076923076923,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead",
+      "note": "65 deals closed-won"
+    }
+  },
+  "pipelineHealth": {
+    "winRate30": {
+      "won": 13,
+      "lost": 17,
+      "rate": 0.43333333333333335
+    },
+    "winRate90": {
+      "won": 19,
+      "lost": 34,
+      "rate": 0.3584905660377358
+    },
+    "winRateTrend": "accelerating",
+    "coverage": {
+      "newSellers": {
+        "openValue": 32,
+        "remaining": 47,
+        "ratio": 0.6808510638297872,
+        "status": "low"
+      },
+      "softwareMRR": {
+        "openValue": 3690,
+        "remaining": 3680,
+        "ratio": 1.002717391304348,
+        "status": "low"
+      },
+      "monthlyGMV": {
+        "openValue": 350500,
+        "remaining": 1015500,
+        "ratio": 0.345150172328902,
+        "status": "low"
+      }
+    },
+    "stale": [
+      {
+        "id": 41705542582,
+        "name": "Lion Heart Estate Sales - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 290,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 45002354722,
+        "name": "Stony Ridge Auction - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 239,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58136054880,
+        "name": "Next Steps - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 70,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58289115239,
+        "name": "Nevada Gun Auction - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 65,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58798230059,
+        "name": "Cummings Home Team - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 52,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58754566298,
+        "name": "Gm depot - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 52,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59018149028,
+        "name": "Old Skool Thrift & Treasures - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 49,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "Call In",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59369473712,
+        "name": "Bits & Pieces - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 38,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59569784387,
+        "name": "JUST 4 U - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 35,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59680150309,
+        "name": "Webengers, LLC - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 31,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59680137395,
+        "name": "Ten4 Tactical LLC - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 31,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59728229894,
+        "name": "Dick Brown's Sales & Services - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 30,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59728020271,
+        "name": "Filo Finds - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 29,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59815072599,
+        "name": "First Choice Auctions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 28,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53393762708,
+        "name": "KIK LLC - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 27,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 39631356066,
+        "name": "Peter Hawkins Auctions-",
+        "stage": "Free Trial",
+        "daysInStage": 27,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59915167909,
+        "name": "Ryan's Rides - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 24,
+        "cap": 21,
+        "motion": "outbound",
+        "source": "Prospecting",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 60019848487,
+        "name": "Malone Luiken Liquidation - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 23,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      }
+    ],
+    "staleCount": 18,
+    "trialExpiring": [
+      {
+        "id": 41705542582,
+        "name": "Lion Heart Estate Sales - New Deal",
+        "daysInStage": 290
+      },
+      {
+        "id": 45002354722,
+        "name": "Stony Ridge Auction - New Deal",
+        "daysInStage": 239
+      },
+      {
+        "id": 58136054880,
+        "name": "Next Steps - New Deal",
+        "daysInStage": 70
+      },
+      {
+        "id": 58289115239,
+        "name": "Nevada Gun Auction - New Deal",
+        "daysInStage": 65
+      },
+      {
+        "id": 58798230059,
+        "name": "Cummings Home Team - New Deal",
+        "daysInStage": 52
+      },
+      {
+        "id": 58754566298,
+        "name": "Gm depot - New Deal",
+        "daysInStage": 52
+      },
+      {
+        "id": 59018149028,
+        "name": "Old Skool Thrift & Treasures - New Deal",
+        "daysInStage": 49
+      },
+      {
+        "id": 59369473712,
+        "name": "Bits & Pieces - New Deal",
+        "daysInStage": 38
+      },
+      {
+        "id": 59569784387,
+        "name": "JUST 4 U - New Deal",
+        "daysInStage": 35
+      },
+      {
+        "id": 59680150309,
+        "name": "Webengers, LLC - New Deal",
+        "daysInStage": 31
+      },
+      {
+        "id": 59680137395,
+        "name": "Ten4 Tactical LLC - New Deal",
+        "daysInStage": 31
+      },
+      {
+        "id": 59728229894,
+        "name": "Dick Brown's Sales & Services - New Deal",
+        "daysInStage": 30
+      },
+      {
+        "id": 59728020271,
+        "name": "Filo Finds - New Deal",
+        "daysInStage": 29
+      },
+      {
+        "id": 59815072599,
+        "name": "First Choice Auctions - New Deal",
+        "daysInStage": 28
+      },
+      {
+        "id": 53393762708,
+        "name": "KIK LLC - New Deal",
+        "daysInStage": 27
+      },
+      {
+        "id": 39631356066,
+        "name": "Peter Hawkins Auctions-",
+        "daysInStage": 27
+      }
+    ],
+    "openCount": 32,
+    "openAmountSum": 3690,
+    "openExpectedSum": 350500,
+    "openByMotion": {
+      "inbound": 29,
+      "outbound": 3
+    },
+    "stageCounts": {
+      "discovery": 0,
+      "freeTrial": 30,
+      "proposal": 1,
+      "onboarding": 1
+    }
+  },
+  "activity": {
+    "touchedThisWeek": 2,
+    "touchedPct": 0.0625,
+    "noContact7": 31,
+    "noContact14": 31,
+    "noContactList": [
+      {
+        "id": 60717261468,
+        "name": "Hallmark Home Auction Galleries - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60712966451,
+        "name": "Treasure State Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Onboarding",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60694345532,
+        "name": "STL Vintage - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60670226736,
+        "name": "First Rate Commerce - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60644307575,
+        "name": "Somewhere Else Treasures - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60524859921,
+        "name": "Cutlers Cards and Collectibles - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60353322369,
+        "name": "Aholicdeals Inc - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60236768678,
+        "name": "Trading Legends - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60177695090,
+        "name": "Sassy Sparrow - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "Call In",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60182285829,
+        "name": "MCCO PC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60177845841,
+        "name": "RL Liquidators - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60019848487,
+        "name": "Malone Luiken Liquidation - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59915167909,
+        "name": "Ryan's Rides - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "Prospecting",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59815072599,
+        "name": "First Choice Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59728020271,
+        "name": "Filo Finds - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59680150309,
+        "name": "Webengers, LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59680137395,
+        "name": "Ten4 Tactical LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59369473712,
+        "name": "Bits & Pieces - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59018149028,
+        "name": "Old Skool Thrift & Treasures - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "Call In",
+        "daysSinceContact": null
+      },
+      {
+        "id": 58798230059,
+        "name": "Cummings Home Team - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 58136054880,
+        "name": "Next Steps - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 53393762708,
+        "name": "KIK LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 41705542582,
+        "name": "Lion Heart Estate Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 45002354722,
+        "name": "Stony Ridge Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 239
+      },
+      {
+        "id": 58754566298,
+        "name": "Gm depot - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 52
+      },
+      {
+        "id": 58289115239,
+        "name": "Nevada Gun Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 43
+      },
+      {
+        "id": 59728229894,
+        "name": "Dick Brown's Sales & Services - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 30
+      },
+      {
+        "id": 60177684664,
+        "name": "Good Neighbors - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 16
+      },
+      {
+        "id": 60177655601,
+        "name": "Casper Creations - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 16
+      },
+      {
+        "id": 59569784387,
+        "name": "JUST 4 U - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 15
+      },
+      {
+        "id": 39631356066,
+        "name": "Peter Hawkins Auctions-",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 15
+      },
+      {
+        "id": 60715081568,
+        "name": "southside auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": -1
+      }
+    ],
+    "zeroActivityWins": [
+      {
+        "id": 60712975669,
+        "name": "Browser Notification - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60712988063,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60694981443,
+        "name": "Browser Notification - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 390,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60653701403,
+        "name": "Browser Notification - State (PKG 1)",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60644380563,
+        "name": "Category Banner Ad (PKG 1)",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60644378691,
+        "name": "Social Media Blast (PKG 1)",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60644346535,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60524804152,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60486893468,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60423877788,
+        "name": "Package 1 - BN - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60424001598,
+        "name": "Package 1 - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60423877494,
+        "name": "Package 1 - SMP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60423632451,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60355538999,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60353197934,
+        "name": "Hiatt Auction Service LLC - New Deal",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60355468975,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60182333993,
+        "name": "HiBid Custom Email with Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60056572161,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60170837076,
+        "name": "HiBid Custom Email with Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60108195159,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60076934431,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60075510058,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60075508892,
+        "name": "Category Email Premium Placement",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 750,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60073053844,
+        "name": "Category Banner Ad ",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60036758078,
+        "name": "Social Media Blast x2",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1980,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60036758687,
+        "name": "Custom Email Campaign w Resend x2",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 3000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60035526452,
+        "name": "Nicks Missouri Resell - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 59963222907,
+        "name": "Deluxe Home Source - Global",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59915173231,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59915347265,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59883154752,
+        "name": "HiBid Custom Email W Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59814889256,
+        "name": "HiBid Custom Email NSP w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59815002720,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59815124509,
+        "name": "HiBid Custom Email - NSP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59814999125,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59814813457,
+        "name": "Browser Notification - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 390,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59729770142,
+        "name": "Gracie's Nothing New, LLC - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 2000
+      },
+      {
+        "id": 59680091757,
+        "name": "HiBid Custom Email - NSP",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59609871170,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59609931894,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Call In",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59612831772,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59418838071,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369967437,
+        "name": "Browser Notification - National",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369472086,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369590292,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59370021035,
+        "name": "Browser Notification - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 390,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369959038,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186268047,
+        "name": "Browser Notification - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186386607,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59185322860,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186383705,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186201710,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59185305670,
+        "name": "Browser Notification - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 390,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59185305395,
+        "name": "Category Banner Ad",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59225091181,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186231905,
+        "name": "DLBC AUCTION - New Deal",
+        "pipeline": "New Seller",
+        "source": "AF Free Trial",
+        "amount": 95,
+        "expectedRevenue": 100000
+      },
+      {
+        "id": 59149460042,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59071671083,
+        "name": "HiBid Custom Email w resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59086924922,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59021413917,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58986907530,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58892654989,
+        "name": "Browser Notification - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798360344,
+        "name": "Browser Notification - State",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 585,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58685888837,
+        "name": "HiBid Custom Email",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58630622061,
+        "name": "HiBid Custom Email w RESEND",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 2000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58519395216,
+        "name": "HiBid Custom Email w Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 2000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 47210354203,
+        "name": "Vintage Sales - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 5000
+      }
+    ],
+    "lostLast7": [
+      {
+        "id": 58906101814,
+        "name": "Mom's Cool Bus llc - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 49,
+        "numNotes": 1,
+        "closedate": "2026-05-27T21:50:36.897Z"
+      },
+      {
+        "id": 60231833411,
+        "name": "ADW Auction House - New Deal",
+        "source": "AF Free Trial",
+        "daysInPipe": 14,
+        "numNotes": 9,
+        "closedate": "2026-05-27T20:01:03.332Z"
+      },
+      {
+        "id": 59369590955,
+        "name": "NYPO TATTOO ART GALLERY - New Deal",
+        "source": "AF Free Trial",
+        "daysInPipe": 36,
+        "numNotes": 0,
+        "closedate": "2026-05-27T13:39:28.993Z"
+      }
+    ],
+    "createdQTDTotal": 188
+  }
+}

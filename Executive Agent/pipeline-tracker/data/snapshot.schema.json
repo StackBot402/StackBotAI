@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pipeline-tracker-q3-snapshot",
+  "title": "Q3 Software pipeline snapshot",
+  "description": "One JSON file drives tracker.html and the Excel export. Derived fields (forecast, to-go, coverage, YTD) are computed in compute-snapshot.mjs — not Excel formulas.",
+  "type": "object",
+  "required": ["quarter", "week1Sunday", "currentWeekIndex", "softwareBudget", "weeks"],
+  "properties": {
+    "quarter": { "const": "2026Q3" },
+    "week1Sunday": { "type": "string", "description": "Sunday of W1 (investor week math). Q3 2026 = 2026-06-28." },
+    "currentWeekIndex": { "type": "integer", "minimum": 0, "maximum": 12, "description": "0-based in-progress calendar week. Not filled on weekly sheets until that Saturday completes." },
+    "lastCompleteWeekIndex": { "type": "integer" },
+    "reportWeekIndex": { "type": "integer", "minimum": 0, "maximum": 12, "description": "Last completed week shown on Summary, HTML, Excel, and PPT. Same as lastCompleteWeekIndex during the quarter." },
+    "softwareBudget": { "type": "number", "description": "Q3 Software $MRR plan. 2026Q3 = 42900." },
+    "weeks": {
+      "type": "array",
+      "minItems": 13,
+      "maxItems": 13,
+      "items": {
+        "type": "object",
+        "properties": {
+          "week": { "type": "integer", "minimum": 1, "maximum": 13 },
+          "start": { "type": "string" },
+          "end": { "type": "string" },
+          "complete": { "type": "boolean" },
+          "netNewClosedWon": { "type": ["number", "null"], "description": "Cumulative New Seller closed-won $MRR through that Saturday." },
+          "restartsClosedWon": { "type": ["number", "null"] },
+          "totalClosedWon": { "type": ["number", "null"] },
+          "discovery": { "type": ["number", "null"], "description": "Current-week snapshot only; prior/future weeks null (not zero)." },
+          "freeTrial": { "type": ["number", "null"] },
+          "proposal": { "type": ["number", "null"] },
+          "onboarding": { "type": ["number", "null"] },
+          "totalPipeline": { "type": ["number", "null"] },
+          "impliedForecast": { "type": ["number", "null"], "description": "Net New cumulative / weekNum × 13. Restarts excluded." },
+          "toGoVsPlan": { "type": ["number", "null"] },
+          "toGoCoverage": { "type": ["number", "null"], "description": "Open pipeline / (plan − Net New booked). Current week only." }
+        }
+      }
+    },
+    "ytd": {
+      "type": "object",
+      "description": "Thursday-anchor month buckets from the 13 weekly deltas."
+    }
+  }
+}

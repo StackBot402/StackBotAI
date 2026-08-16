@@ -1,0 +1,29 @@
+{
+  "_comment": "Copy to hubspot-mapping.json and fill in IDs from discover-hubspot.mjs. Stage/workbook mapping TBD with RevOps — the xlsx uses custom rows per line of business.",
+  "dealProperties": [
+    "dealname",
+    "pipeline",
+    "dealstage",
+    "amount",
+    "closedate",
+    "createdate",
+    "hs_is_closed",
+    "hs_is_closed_won"
+  ],
+  "pipelines": [
+    {
+      "label": "Example — replace with real pipeline name",
+      "hubspotPipelineId": "default",
+      "workbook": {
+        "sheet": "1a. Payments Pipeline",
+        "notes": "Map each dealstage id to a row under 'Pipeline by Stage' and/or split Closed Won into Bookings"
+      },
+      "stages": [
+        {
+          "hubspotStageId": "appointmentscheduled",
+          "workbookRowLabel": "Engagement"
+        }
+      ]
+    }
+  ]
+}

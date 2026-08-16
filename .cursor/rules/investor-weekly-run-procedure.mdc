@@ -1,0 +1,215 @@
+---
+description: Step-by-step runbook for executing the investor weekly pipeline sync inside a Claude/Cursor session (MCP-based, no API token required)
+globs: ["Executive Agent/weekly-pipeline/**"]
+---
+
+# Investor Weekly Sync — Run Procedure (MCP-based)
+
+When the user says **"run the investor weekly sync"** (or similar — "update the investor pipeline", "do this week's pipeline sync"), follow these steps. Trigger only via explicit user request, never automatically.
+
+This procedure uses the **HubSpot MCP connection** (`mcp__claude_ai_HubSpot__*` tools), not a Private App API token. The user has not set up a Private App; Claude does the work each week in-session.
+
+## Prerequisites
+
+- HubSpot MCP must be connected. Call `mcp__claude_ai_HubSpot__get_user_details` first to verify — it should return `accountId: 48456079`.
+- Pipeline + property mapping: read `Executive Agent/weekly-pipeline/hubspot-mapping.json`.
+- Tab-level mapping rules: see `.cursor/rules/investor-pipeline-mapping.mdc` for what gets written where + the MPV→ARR conversion + week-to-month bucketing.
+
+## Step 1: Resolve the week context
+
+Use today's date to derive:
+- The **just-ended week** (Sun–Sat ending yesterday-or-most-recent-Saturday).
+- The **quarter** (1–4) and **quarter-week** (1–13) of that week.
+- The **Excel column** on Xa tabs (D=W1, E=W2, …, P=W13).
+- The **quarter-start Sunday** (= W1 Sunday in the live workbook's `1a. Payments Pipeline` cell D8).
+
+Reference: `Executive Agent/weekly-pipeline/scripts/lib/quarter-week.mjs` has the math (`resolveWeekContext()` + `quarterWeekToCol()`). You don't need to run it — just compute mentally.
+
+For 2026 Q2 specifically: quarter starts Sun 3/29; W1=3/29–4/4 (col D), W6=5/3–5/9 (col I), W13=6/21–6/27 (col P).
+
+## Step 2: Query HubSpot via MCP
+
+For each section, run these MCP calls. Use `mcp__claude_ai_HubSpot__search_crm_objects` for searches with pagination.
+
+### 2a. Global Payments (1a/1b/1c)
+
+**Closed Won YTD-in-quarter** (for 1a Row 10):
+```
+search_crm_objects:
+  objectType: DEAL
+  filterGroups: [{
+    filters: [
+      { propertyName: "pipeline", operator: "EQ", value: "721766976" },
+      { propertyName: "dealstage", operator: "EQ", value: "1052383400" },
+      { propertyName: "closedate", operator: "GTE", value: "<quarter-start Sunday as ms epoch>" },
+      { propertyName: "closedate", operator: "LTE", value: "<just-ended Saturday 23:59:59 as ms epoch>" }
+    ]
+  }]
+  properties: ["closedate", "estimated_monthly_credit_card_volume", "dealname"]
+  limit: 200
+```
+Paginate via `offset` until `results.length < limit`.
+
+Compute: for each deal, `arr = estimated_monthly_credit_card_volume × 12 × 0.0085`. Bucket by quarter-week (closedate → which week). Cumulative ARR through week N = sum of all deal ARRs with closedate ≤ week N's Saturday.
+
+**Open Pipeline by Stage** (for 1a Rows 13–16, current week column only):
+```
+search_crm_objects:
+  filterGroups: [{
+    filters: [
+      { propertyName: "pipeline", operator: "EQ", value: "721766976" },
+      { propertyName: "dealstage", operator: "IN", values: ["1052383395","1052383396","1052383397","1052383398","1052383399"] }
+    ]
+  }]
+  properties: ["dealstage", "estimated_monthly_credit_card_volume"]
+```
+Group by `dealstage`, sum ARR per stage. Fold Installation (`1052383399`) into Onboarding row.
+
+| Row | Stage | Stage ID |
+|---|---|---|
+| 13 | Engagement | `1052383395` |
+| 14 | Statements | `1052383396` |
+| 15 | Rate Analysis | `1052383397` |
+| 16 | Onboarding (+Installation) | `1052383398` (+`1052383399`) |
+
+**`expected_revenue` total** (for Summary E12 / L12, Monthly GMV Potential):
+Same open-deals query, sum `expected_revenue` instead of computing ARR.
+
+### 2b. New Seller + Restarts (2a/2b, 3a/3b)
+
+**Net New Closed Won** (2a Row 10 $MRR, 3a Row 11 count):
+```
+filterGroups: [{ filters: [
+  { propertyName: "pipeline", operator: "EQ", value: "default" },
+  { propertyName: "dealstage", operator: "EQ", value: "closedwon" },
+  { propertyName: "closedate", operator: "GTE", value: "<q1Sunday>" },
+  { propertyName: "closedate", operator: "LTE", value: "<weekNSat>" }
+]}]
+properties: ["closedate", "amount", "dealname"]
+```
+For 2a: bucket by week, sum `amount`, cumulative. For 3a: bucket by week, count, cumulative.
+
+**Restarts Closed Won** (2a Row 11, 3a Row 12):
+Same as above but `pipeline = "720603561"` and `dealstage = "1052367984"`.
+
+**New Seller Open Pipeline by Stage** (2a Rows 15–18, 3a Rows 16–19):
+```
+filterGroups: [{ filters: [
+  { propertyName: "pipeline", operator: "EQ", value: "default" },
+  { propertyName: "dealstage", operator: "IN", values: ["qualifiedtobuy","presentationscheduled","decisionmakerboughtin","1052383553"] }
+]}]
+properties: ["dealstage", "amount"]
+```
+Group by stage. For 2a: sum amount. For 3a: count.
+
+| 2a row | 3a row | Stage | Stage ID |
+|---|---|---|---|
+| 15 | 16 | Discovery | `qualifiedtobuy` |
+| 16 | 17 | Free Trial | `presentationscheduled` |
+| 17 | 18 | Proposal | `decisionmakerboughtin` |
+| 18 | 19 | Onboarding | `1052383553` |
+
+### 2c. Ads (4a)
+
+**Not from HubSpot.** Read directly from `Executive Agent/revenue/spreadsheets/weekly-comparisons.xlsx` 2026 block (rows 69–90).
+
+Use the `dump-sheet.mjs` script or exceljs to:
+1. Find the column matching each quarter-week's Sunday in row 69 (week-start dates).
+2. Read the "Featured" row and "Advertising"/"Fixed Ad Sales" row labels in column B.
+3. Pull values for weeks 1 through current week.
+
+Values are already in $k; write to 4a Row 10 (Featured) and Row 11 (Fixed Ad Sales).
+
+### 2d. Monthly tabs (1b, 2b, 3b, 4b)
+
+Derive from the Xa tabs we just populated. For each Xa row:
+- For cumulative rows (1a R10, 2a R10/R11, 3a R11/R12): compute weekly deltas = `cum[w] - cum[w-1]`. Bucket by week's **Wednesday** month (Sun + 3 days = Wed = 4th day, majority-of-days rule).
+- For weekly rows (4a R12): bucket directly.
+- Write monthly sums to:
+  - 1b Row 8 (in $k, divide by 1000)
+  - 2b Row 8 (Net New, $k), Row 9 (Restarts, $k)
+  - 3b Row 8 (Net New count), Row 9 (Restarts count)
+  - 4b Row 8 (in $k, already $k from source)
+
+Only update months whose Wednesday falls in the current quarter.
+
+### 2e. Summary
+
+Once Xa tabs are written, read them and compute Summary values. Reference: `lib/sync-summary.mjs` has the cell map. Write:
+
+| Cell | Source |
+|---|---|
+| E10 | `'3a. Customer Pipeline'!<col>11` (Net New count, current week cumulative) |
+| E11 | `'2a. Software Pipeline'!<col>10 / 1000` ($k Net New MRR) |
+| E12 | `expected_revenue` sum / 1000 from the Global Payments open query (Monthly GMV Potential $k) |
+| E13 | `'1a. Payments Pipeline'!<col>10 / 1000` ($k ARR) |
+| E14 | `'4a. Ads Results'!R12` (already $k quarter total) |
+| E15 | sum of `'4a'!D10:<col>10` (Featured cumulative $k) |
+| E16 | sum of `'4a'!D11:<col>11` (Fixed cumulative $k) |
+| L10 | `'3a'!<col>20` (Total Pipeline count) |
+| L11 | `'2a'!<col>19 / 1000` (Total Pipeline $k MRR) |
+| L12 | same as E12 (Monthly GMV Potential $k) |
+| L13 | `'1a'!<col>17 / 1000` (Total Pipeline $k ARR) |
+| L14:L16 | `-` (Ads has no pipeline tracking) |
+
+## Step 3: Build the writes spec
+
+Create a temporary file `Executive Agent/weekly-pipeline/scripts/writes-<YYYYMMDD>.json` with one section per sheet:
+```json
+{
+  "_comment": "Generated 2026-MM-DD for quarter week N",
+  "1a. Payments Pipeline": { "D10": ..., "E10": ..., ..., "I13": ..., "I14": ..., ... },
+  "2a. Software Pipeline": { ... },
+  "3a. Customer Pipeline": { ... },
+  "4a. Ads Results": { "D10": ..., "E10": ..., ... },
+  "1b. Payments YTD": { "G8": ..., "H8": ... },
+  "2b. Software YTD": { ... },
+  "3b. Customers - YTD": { ... },
+  "4b. Ads YTD Results": { ... },
+  "Summary": { "E10": ..., "E11": ..., "E12": ..., "E13": ..., "E14": ..., "E15": ..., "E16": ..., "L10": ..., "L11": ..., "L12": ..., "L13": ... }
+}
+```
+
+## Step 4: Dry-run first
+
+Run dry-run to verify before saving:
+```powershell
+cd "c:\StackAI\Executive Agent\weekly-pipeline\scripts"
+node apply-writes.mjs writes-<YYYYMMDD>.json --dry-run
+```
+
+The script prints a change report showing each cell's old → new value. Verify:
+- Numbers look reasonable (e.g., cumulative ARR shouldn't decrease week-over-week).
+- Formula cells are preserved (marked `ƒpreserved-formula`).
+- No huge unexpected deltas (>20% week-over-week).
+
+If anything looks wrong, fix the spec and re-run dry-run.
+
+## Step 5: Apply for real
+
+```powershell
+node apply-writes.mjs writes-<YYYYMMDD>.json
+```
+
+This saves the workbook. After saving, delete or archive the spec file (it's regeneratable from MCP each week — no value keeping it).
+
+## Step 6: Save the snapshot
+
+```powershell
+node save-snapshot.mjs
+```
+
+Copies the live workbook to `snapshots/<YYYYMMDD>_Weekly Sales Report_<weekN>.xlsx`.
+
+## Refresh policy
+
+- **Two-week refresh:** Write both current week's cumulative and prior week's cumulative (in case late deal closes shifted things).
+- **Pipeline-by-stage:** Current week only — never back-fill prior weeks' stage snapshots.
+- **Formula preservation:** The `apply-writes.mjs` writer auto-preserves cells that hold formulas; you can include them in the spec without harm.
+- **Anomaly check:** If any cumulative value decreases vs. prior snapshot, flag it. Likely cause: a deal was un-closed or had its `closedate` corrected.
+
+## Open items / known gaps
+
+- **1c/2c/3c restructure:** These tabs only span 2024–2025 currently. Monthly Pipeline Created writes will fail/skip until they're extended through 2026. Skip those writes in the spec; revisit when the user restructures.
+- **3c "inbound" filter:** Per the mapping rule, 3c includes ALL New Seller deals (no inbound filter applied), despite its subtitle. Subtitle should be updated when 1c/2c/3c are restructured.
+- **Customer subtotals on Summary:** Summary has 6 metric rows (Customers, Software, GMV Potential, Payments ARR, Total Ads, Featured, Fixed). All sourced from section tab cells via this procedure.

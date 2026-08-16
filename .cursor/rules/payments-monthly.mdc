@@ -1,0 +1,62 @@
+---
+description: Monthly Global Payments reporting job (volume, GMV, adoption, Slack approvals)
+globs: ["Executive Agent/payments-reporting/**"]
+---
+
+# Payments monthly job
+
+When the user asks to run / refresh payments for a month (e.g. "run July payments", "monthly payments job"):
+
+## Inputs
+- Translink + ActiveMIDs `.xlsx` already dropped in `Volume/<YYYY>/<Month>/`
+- Combined stays in that same month folder
+
+## Steps (in order)
+1. **GMV from warehouse** via HiBid MCP `run_query`:
+   - `dataSource`: `warehouse`
+   - SQL: contents of `Executive Agent/payments-reporting/sql/gmv-monthly.sql`
+   - Write the MCP JSON result to a temp file, then:
+     `node fetch-gmv.js --from-mcp-json <temp.json>`
+     (cwd: `Executive Agent/payments-reporting`)
+2. Run the orchestrator:
+   `node run-monthly.js <YYYY> <Month> --gmv-json <temp.json>`
+   Or if GMV was already written: `node run-monthly.js <YYYY> <Month>`
+3. After the job finishes, run the **approval gate** below (do not post until they say yes).
+
+### Approval gate (required every month)
+
+**Step A — Slack sends (ask first)**  
+Show drafts 1–2 in chat, then ask explicitly:
+
+> Ready to send these Slack messages?
+> 1. **Exec summary** → `#executive-leadership`  
+>    Draft: `output/exec-summary/LATEST-slack.md`
+> 2. **Payroll** → DM to Kenzie Garrison + Chris Stiegal  
+>    Draft: `output/incentive/LATEST-slack-payroll.md`
+>
+> Reply e.g. "send both", "send exec only", "send payroll only", or "don't send".
+
+Only after explicit approval:
+- Post exec summary via Slack MCP to `#executive-leadership` (`C0BCPNXG3B3`)
+- Send payroll message via Slack MCP group DM to Kenzie (`U0BCYBNK6M9`) + Chris (`U0BD49G15DE`)
+- Mark the incentive ledger month `status=hr_notified` after payroll Slack is sent
+- Return message links
+
+**Step B — DJ draft (after Step A prompt / send)**  
+After prompting (and handling) the two Slack sends above, **always show the full DJ specialist draft** in chat for Nate to copy, tweak, and send personally:
+
+- Draft: `output/incentive/LATEST-slack-specialist.md`
+- Slack DM target: DJ Anderson (`U0BDZ0QAWQY`)
+- **Do not** send DJ’s message via Slack MCP — Nate sends it himself
+
+## Output layout
+- `output/volume`, `output/adoption`, `output/customer-volume`, `output/growth`, `output/decks`, `output/exec-summary`, `output/incentive`
+- Each has `archive/<YYYY-MM>/` snapshots
+- Global workbook: `Volume/Global/Global Payments Volume - 402 Ventures.xlsx`
+- Pay history: `output/incentive/incentive-ledger.csv`
+
+## Do not
+- Ask the user to paste GMV manually when MCP warehouse is available
+- Put derived CSVs back into month Volume folders
+- Auto-send Slack (exec or payroll) without user approval that month
+- Auto-send DJ’s incentive message via Slack MCP

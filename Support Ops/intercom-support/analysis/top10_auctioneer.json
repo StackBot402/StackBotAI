@@ -1,0 +1,178 @@
+{
+  "category": "auctioneer",
+  "corpus_size": 15195,
+  "chunks_synthesized": 11,
+  "top_themes": [
+    {
+      "rank": 1,
+      "label": "Activation key, login, password & account-access issues",
+      "description": "Auctioneers locked out of Auction Flex (Legacy, Cloud, 360, or AFM Mobile) or my.hibid because the annual activation key has expired, the password is rejected, the AFlex/my.hibid credentials are out of sync, or the account is paused/non-paying. Tightly coupled with billing renewal because a declined card stops the key from regenerating.",
+      "total_count": 1483,
+      "approx_percent": 9.76,
+      "sample_ids": ["29881150-1774643477875", "22593876-1767645073661", "17407739-1766973009307", "24529244-1769560278855", "16286919-1766972161612", "18130381-1766973545549"],
+      "resolutions": [
+        "Pull up the account, verify billing is current, then email/push a fresh activation key and walk the user to Miscellaneous > Company Information > Update AK to download it",
+        "Submit a cloud-team ticket to issue a temporary cloud password (user is forced to reset on first login) and confirm the contact email on file before sending",
+        "Have the auctioneer reset the my.hibid password via the forgot-password link, then mirror the new password into Auction Flex > Miscellaneous > Company Information so AFlex/my.hibid stay in sync",
+        "Issue a short temporary key (weekend bridge) while billing processes a restart agreement / DocuSign for a paused or canceled account",
+        "Send a Chargebee payment-method-update link so the customer can replace the expired/compromised card on file, then re-trigger key generation",
+        "Remote in via auctionflex.com/remote (TeamViewer) to fix mismatched activation key, wrong workstation count, or app-controller host address inline with the customer",
+        "Confirm exact company name spelling matches what billing has on file and correct one side or the other so the key validates against the license"
+      ]
+    },
+    {
+      "rank": 2,
+      "label": "Consigner commissions, buyer's premium, tax & surcharge configuration",
+      "description": "Setting up or correcting the money math on auctions: consigner commission rates and sliding-scale schedules, buyer's premium percentages and caps, credit-card surcharges, sales tax (state, GST/PST, tax-exempt customers, out-of-state automatic exemption), and per-inventory-type charges. Frequently a post-auction fix where the formula was wrong and clerking needs to be redone.",
+      "total_count": 1395,
+      "approx_percent": 9.18,
+      "sample_ids": ["23797797-1768840275504", "27202779-1772152267477", "29105639-1773937874924", "31573653-1776198695297", "29383758-1774283484652", "18684849-1766973955793"],
+      "resolutions": [
+        "Walk the auctioneer through Auction Setup > BP & Tax Settings (or Miscellaneous > Settings & Options) to enter the buyer's premium percentage with cap, or to build a tiered tax formula",
+        "Open Pay Consigners > double-click consigner > Commission tab to adjust percentages, then delete the existing settlement and re-clerk so the corrected commission applies",
+        "Configure inventory types (e.g., vehicle, currency, exempt) so the alternate buyer's premium, commission, or no-tax rule fires automatically per lot",
+        "Check the 'Automatically Exempt Tax for Out-of-State/International Bidders' box in upload settings, and mark individual buyers tax-exempt on their customer profile",
+        "Add post-invoice charges (shipping, lot fees, buyback) via View Settlement > Add Buyer Auction Charge / Seller Charges rather than rebuilding the invoice",
+        "Create credit-card surcharges as a buyer charge (not as buyer's premium) so they show as a separate line on the invoice and don't tax-stack",
+        "Remote in via TeamViewer to recalc the settlement and re-batch-process after correcting the formula mid-auction"
+      ]
+    },
+    {
+      "rank": 3,
+      "label": "Workstation install, networking, multi-station mapping & computer migration",
+      "description": "Installing Auction Flex on a new or replacement PC, mapping a secondary workstation to the primary (X/Z drive), fixing 'workstation number exceeds license' errors, rebuilding network shares after a Windows update broke SMB1/SMB2, upgrading versions (9.16/9.19/9.22/9.24), and migrating between Legacy desktop, Cloud, and 360.",
+      "total_count": 1345,
+      "approx_percent": 8.85,
+      "sample_ids": ["31836978-1776371506842", "23204840-1768235492837", "19457119-1766988192274", "16536668-1766972330289", "19278866-1766974367004", "27872544-1772757075750"],
+      "resolutions": [
+        "Initiate a TeamViewer session via auctionflex.com/remote on both primary and secondary to inspect File Explorer mapping and re-map the network drive to the primary computer name",
+        "Edit the registry to re-enable SMB1/SMB2 (or adjust Core Isolation / Windows sharing) after a Microsoft update broke file sharing between workstations",
+        "Send the matching version installer link, instruct 'No' to primary prompt and 'Yes' to secondary on additional PCs, and verify all stations are on the same Auction Flex build before networking",
+        "Submit a billing ticket to increase the licensed workstation count and email the updated activation key reflecting the new seat count",
+        "Back up the old primary's C:\\AuctionFlex folder to a flash drive, install fresh on the new PC, then restore the backup; confirm both machines are on the same private subnet (hard-wired preferred)",
+        "Walk through Miscellaneous > Workstation Settings/Maintenance to assign a unique workstation number per machine and clear 'workstation number in use' errors",
+        "For migrations to cloud, have the cloud team provision new cloud credentials, then install the app controller from cloud##.auctionflex.com on each workstation"
+      ]
+    },
+    {
+      "rank": 4,
+      "label": "Auction upload to HiBid: errors, sync failures & post-upload edits",
+      "description": "Auctioneers pushing an auction or lot edits from Auction Flex/360 to HiBid and hitting 'invalid username/password,' archived-auction warnings, stagger mismatches, stuck upload queues, lots not appearing, wrong dates/categories, or hidden lots after AI moderation. Includes routine 'is it safe to re-upload after edits' confirmations.",
+      "total_count": 1268,
+      "approx_percent": 8.35,
+      "sample_ids": ["21868833-1766989690087", "20160628-1766988604310", "18129188-1766973543651", "26165259-1771029087598", "29442848-1774297908954", "23836526-1768869080416"],
+      "resolutions": [
+        "Sync credentials: go to Miscellaneous > Company Information in Auction Flex and re-enter the my.hibid.com username/password to fix 'username/password not valid' upload errors, then retry",
+        "Reassure the auctioneer that re-uploading after edits is safe and will not disturb existing bids (except bid-increment changes, which require declining/re-bidding to refresh)",
+        "Open Pre-Auction > Upload Settings, click the red exclamation flag to identify the missing required field (stagger, time zone, dates, commission default), correct it, and re-upload",
+        "Reset/clear the stuck upload queue on the backend or wait through the Thursday/Friday peak — re-uploading pushes the job to the back of the queue",
+        "Adjust the auction ID in Miscellaneous so it does not collide with a previously used ID, and check for 'archived' state — extend bidding dates or create a new auction and move lots over",
+        "Remote in via TeamViewer to verify settings (open/close times, time zone, hidden flag) and manually trigger the upload while the customer watches",
+        "Hide the auction on my.hibid.com while corrections are in progress, then unhide and reupload once everything is right"
+      ]
+    },
+    {
+      "rank": 5,
+      "label": "Auction setup, lot management, bid increments, stagger & soft-close",
+      "description": "Pre-launch configuration and mid-auction tuning: bid increments with up-to amounts, stagger time vs soft close, reserves (visible vs hidden), starting bids, sale order, group/choice lots, simulcast/webcast settings, CSV/spreadsheet lot imports, moving/copying lots between auctions, and first-time auctioneer pre-launch reviews.",
+      "total_count": 1217,
+      "approx_percent": 8.01,
+      "sample_ids": ["23892127-1768941090002", "26145320-1771029070560", "29769922-1774557087478", "20943269-1766989125004", "20709467-1766988977176", "16141084-1766972049871"],
+      "resolutions": [
+        "Walk through Pre-Auction > Upload Settings > Bid Increments and set each tier with the up-to amount one increment below the next tier (e.g., $2.50 up to $47.50, then $5 up to $95), then re-upload",
+        "Explain stagger time (delay between lot closes) vs soft close (extension when bids continue) with a concrete example; use letter-coded soft-close groups (A,A,B,B) so grouped lots extend together",
+        "To change bid increments after bids are in, decline the existing top bid in my.hibid lot stats then re-accept (or have the bidder re-bid) so the new schedule takes effect",
+        "Toggle 'Show Reserve Status' off in upload settings to display reserve-met/not-met without revealing the amount, and verify the reserve is set on the lot itself",
+        "Move/reassign unsold or passed lots to a new auction via Auction Lots & Preview Images > select > Move/Reassign rather than copy, so reports remain accurate",
+        "Walk first-time auctioneers through Pre-Auction tabs in order (Details > Lots > Seller > Upload Settings > Bidding), then offer a TeamViewer pre-launch review or booked training session",
+        "For CSV imports, save as comma-delimited, strip special characters, respect the 50-char title / 250-char description limits, and verify field mapping (inventory number, seller code, lead title) before importing"
+      ]
+    },
+    {
+      "rank": 6,
+      "label": "Clerking, batch clerk, settlements & post-auction invoicing",
+      "description": "Closing out an online auction after it ends: downloading bids/bidders from HiBid, running batch clerk (often stuck at 0% or partway through), generating/emailing invoices and settlements, fixing mis-clerked lots, deleting and re-clerking after a mistake, marking unsold/passed/buyback, and consolidating or splitting settlements.",
+      "total_count": 1184,
+      "approx_percent": 7.79,
+      "sample_ids": ["17093017-1766972799856", "16749774-1766972494468", "21356152-1766989386619", "27950418-1772814676235", "28762950-1773678686813", "29881150-1774643477875"],
+      "resolutions": [
+        "Walk the auctioneer in sequence: Auction Day > Download from HiBid (lots, bids, bidders, create invoices) > Lot Stats > Batch Clerk > Settlements tab > Print/Email Invoices",
+        "When batch clerk hangs, check Auction Day > Registrations and clear the unregistered/unchecked-in bidder or the single un-clerked lot that is blocking the batch; mark it passed/not-sold and retry",
+        "To fix a mis-clerked lot: delete the invoice/receipt first, then edit the clerking grid (change bid card or hammer) and re-create the settlement so corrected values flow through",
+        "Use 'Add Receipt' on the bidder invoice screen to record cash/check or split payments; for the whole sale, run Settlements > Batch Process Credit Cards once after invoices are created",
+        "If the batch clerk server-side is stuck, submit a cloud-team reset and instruct the customer to wait 10-15 minutes rather than re-queueing (which sends the job to the back of the line)",
+        "Email a Microsoft Print-to-PDF settlement or send the click-to-pay link from View Settlement when SMTP/printer is failing, as a workaround to get the invoice to the bidder",
+        "For closed/archived auctions that still need cleanup, copy or un-archive to relist and use Lots > Preview Images > Move Selected Lots to relocate items"
+      ]
+    },
+    {
+      "rank": 7,
+      "label": "Cloud server & AFM Mobile connectivity, resets and outages",
+      "description": "Cloud users can't reach cloud##.auctionflex.com (port 491 / 8990), Auction Flex Mobile / app controller hangs or fails to log in, AFM media server is backed up so phone/iPad cataloging fails, or there is a cluster-wide outage (e.g., the AWS event affecting cloud 30/31/32) that requires a backend reset.",
+      "total_count": 1171,
+      "approx_percent": 7.71,
+      "sample_ids": ["17277220-1766972898829", "16830490-1766972560450", "29697838-1774485083169", "16932163-1766972643261", "21385634-1766989409668", "22810334-1767803485174"],
+      "resolutions": [
+        "Submit a cloud-team ticket to reboot the customer's specific cloud server (cloud 22-33) with an ETA of 10-15 minutes; advise the customer to log out and try again once notified",
+        "Confirm the correct host address format (HTTPS://cloud##.auctionflex.com, plus port for AFM e.g., :9007/:8990) and that the Go Global / app controller is being used",
+        "After a reset, have the user reboot the device or restart the app controller to clear stale sessions, then re-launch and re-authenticate",
+        "When AFM mobile photo upload is broken, recommend using the AFM web-browser URL on the same cloud server as a workaround until the app server is restarted",
+        "For known outages, disable auto-archive, extend the auction's end time, and re-upload so previously closed lots reopen; follow up by email once the cloud is back",
+        "Escalate persistent or cluster-wide issues to the cloud engineering team with screenshots, and offer a promotional credit/chargeback when the outage affected a live sale",
+        "Verify the workstation/seat count and active cloud user count match the license before opening a second ticket — 'too many sessions' is sometimes a stuck seat rather than a server issue"
+      ]
+    },
+    {
+      "rank": 8,
+      "label": "Misrouted bidder calls, purchase concerns & wrong-line transfers",
+      "description": "Calls (often mis-classified as auctioneer) where the caller is actually a bidder asking about missing items, declined registration, suspended scores, negative auctioneer reviews, shipping/pickup, payment problems, password resets on hibid.com, or wire-transfer scam concerns. The agent's job is to triage and redirect — they cannot resolve the dispute themselves.",
+      "total_count": 1116,
+      "approx_percent": 7.34,
+      "sample_ids": ["26388109-1771360310228", "28190031-1773102679253", "22429861-1767371476917", "20967152-1766989142233", "29507875-1774369882062", "27352249-1772224297910"],
+      "resolutions": [
+        "Transfer the caller to the bidder support line (844 number) or read out 833-217-5519 for the auctioneer line, then document the case so the right team has context",
+        "Direct the bidder to file a Purchase Concern ticket via the blue chat bubble at help.hibid.com so the escalation team can contact the auctioneer on their behalf",
+        "Explain that HiBid is only the platform — refunds, shipping, removed lots, and bidder reviews are all handled by the individual auction company; HiBid support cannot view or edit auctioneer review notes",
+        "Look up the auction company on HiBid (from the lot's right-side info panel or past bids) and provide the auctioneer's direct phone/email so the bidder can contact them",
+        "Walk the bidder through hibid.com > Account Info to update card on file, billing address, or password; suggest a different browser (Chrome/Edge) or clearing cache for 'something unexpected' errors",
+        "For hidden Apple/Google relay emails blocking invoice receipt, advise creating a new HiBid account with a real email — the hidden alias cannot be changed",
+        "Advise bidders never to wire money to an auctioneer they don't know; recommend filing a Purchase Concern if pressured and forward suspected scams to reportabuse@hibid.com"
+      ]
+    },
+    {
+      "rank": 9,
+      "label": "Billing, subscription, pause/cancel, workstation count & payment-method updates",
+      "description": "Auctioneers updating an expired or compromised credit card on file, pausing/canceling for the off-season, restarting after a lapse, adding or removing workstation seats, disputing duplicate charges, transferring ownership, asking about pricing tiers, or questioning insertion/real-estate listing fees.",
+      "total_count": 1042,
+      "approx_percent": 6.86,
+      "sample_ids": ["19731960-1766988386195", "22962077-1767904290128", "16462213-1766972284449", "24829388-1769805079421", "21001192-1766989154081", "26091414-1771000276332"],
+      "resolutions": [
+        "Email the Chargebee / secure payment-method-update link to the address on file so the customer can enter the new card themselves (do not take card numbers over the phone)",
+        "Submit a pause/cancel/restart ticket via the auctionflex.com chat bubble > Account Information so it is in writing, and confirm the next billing date so no charge occurs",
+        "For workstation count changes, file a billing ticket to add/remove seats, then issue and email an updated activation key reflecting the new count (prorated on next invoice)",
+        "Send a DocuSign restart/rental agreement plus a payment-portal link to reactivate a paused or canceled account; once payment posts, key regeneration takes 24-48 business hours",
+        "Quote standard pricing tiers (one user $95/mo, 2-5 users $145/mo, etc.) and HiBid fees (2% hammer, $1/unique-bid up to cap, $100 real-estate listing) and confirm in writing",
+        "Issue a credit/refund against open balance for duplicate charges, canceled (no-bid) auctions, or wrongly applied insertion/real-estate fees after manager approval",
+        "Warm-hand-off or transfer to the billing department (Donna/Marsha) for cancellations, refunds, ownership transfers, or contract re-signing rather than handling in support"
+      ]
+    },
+    {
+      "rank": 10,
+      "label": "Photo & lot image upload problems",
+      "description": "Lot photos stuck on a spinning gray circle or 'processing' status, drag-and-drop not working in cloud, images uploading distorted/rotated/grayed out, HEIC/JFIF rejected, AFM mobile photo upload failing, wrong featured image, or images not appearing on HiBid after upload. Frequently caused by the media-server queue backlog (peak Thursday/Friday afternoons).",
+      "total_count": 990,
+      "approx_percent": 6.52,
+      "sample_ids": ["23447810-1768422664738", "22657468-1767659483219", "22752560-1767745868775", "22838738-1767817881963", "22996655-1767918683629", "21125773-1766989245749"],
+      "resolutions": [
+        "Reassure the auctioneer that a spinning gray circle / percentage means the media queue is backed up (especially Thu/Fri afternoons) — wait 15-60 minutes rather than re-uploading, which pushes the job back",
+        "Verify image format is JPEG/JPG (~1024x768): convert HEIC (set iPhone camera to 'Most Compatible'), JFIF, or PNG files; remove rejected images into a separate folder before re-importing",
+        "Submit a media-server / AFM mobile-server reset ticket to clear a stuck upload queue, then have the user log out, log back in, and retry",
+        "For cloud Legacy users, open the cloud File Explorer (app controller) and drag images into the M:client C drive, since native drag-and-drop into cloud is not supported",
+        "Use the bulk Import Images workflow under Auction Lots & Preview Images with the naming convention 1-1, 1-2, 2-1, etc., and auto-map by lot number",
+        "Toggle the featured/preview image flag by right-clicking the lot in Auction Lots & Preview Images, then re-upload to push the change live on HiBid",
+        "When AFM crashes (Samsung devices in particular), recommend the AFM web-browser URL on the same cloud server as a workaround until the app is fixed"
+      ]
+    }
+  ],
+  "notes": "Methodology: each of the 11 chunk-level themes was hand-allocated to one of 14 candidate clusters; where a chunk theme straddled two clusters (e.g., 'AF/cloud login & AK' mixes auth + cloud connectivity, or 'consigner reports' mixes settlements + reporting), the count was split proportionally rather than double-counted. Top 10 clusters above sum to ~12,031 records / ~79% of the corpus; the remaining ~21% falls into below-the-line themes (Credit-card/Global Payments processing ~883, Email/SMTP & printing ~757, Bidder management auctioneer-side approve/decline/charge-off ~625, Reports & exports ~525, plus phishing/fraud, featured listings, training/onboarding which were small in every chunk). Caveats: (1) several chunks summed their per-theme counts to >1500, meaning the same call was tagged with multiple themes; we did not deflate, so totals above slightly over-count the 15,195 corpus and percentages are upper-bound estimates. (2) The Misrouted Bidder Calls cluster was retained as its own top-10 entry (rank 8) because it appeared in every single chunk at 60-170 records and represents a distinct operational pattern (triage + redirect) rather than a substantive auctioneer issue — flagging it explicitly is more useful to the support org than burying it. (3) Activation key and login/password were intentionally merged into a single cluster because chunk-level labels alternated between splitting and combining them, and the resolutions overlap heavily (credentials sync between AFlex and my.hibid). (4) Clerking/settlements (rank 6) and Consigner/BP/Tax config (rank 2) are operationally distinct (running the close-out flow vs. configuring the money math) and were kept separate even though some chunks combined them."
+}

@@ -1,0 +1,194 @@
+00:00:01 Nate
+Hey Jared, what's up?
+00:00:04 Speaker 2
+Hey, I just want to give you a quick call about the inventory. I did take a quick look at it. I think that with how complex our requirements are is not going to work for what we need today. But The one thing I did notice that might mean that we can start using AuctionFlex three hundred and sixty, which would be a good step in the right direction. Is that you guys have now like item types, And then you can create custom fields for item types in AuctionFlex three hundred and sixty now.
+00:00:44 Nate
+That's one of the big new features. Those user defined fields from AuctionFlex desktop are now custom item types in the new inventory section. You can preset default item types. You can create them on the fly. It's fully customizable. It's pretty slick.
+00:01:04 Speaker 2
+Do you think that we can give Archimedes three hundred and sixty a try? Or what are some other things?
+00:01:09 Nate
+Some other things that I would want to pin down first before we do that? First, I guess the first thing on the inventory side is that you have a very sophisticated operating system warehouse, cataloging system team, all of that. This is hopefully a better way to manage the inventory. I was curious about your thoughts because there's your workspace and you have items and then you have lots. It's like an inventory management system essentially. You can take ten of one item, move two into an auction here, move three into an auction over here, pull them out, move them to a future one if they don't sell.
+00:01:50 Speaker 2
+And then that is where I would say that I
+00:01:57 Speaker 2
+I think that we could use it. The main issue that I am noticing is: right now, what we do is our process, we upload the manifest that we get from our suppliers into MFS, and then it scrapes a stock image from the online. And when we go to catalog it, we just add the barcode on it, and it knows what item we're doing based on the manifest that's already been provided. Then it asks us to add live images and give some information on the condition of the item basically. Then we click save, and then it automatically adds condition reports, and it does all this stuff in the background. Then we export that and put it in Archibald 360. So I think that's the main point here. Okay, so the user wants to know how to set up a meeting with the client. Yeah, the user is asking about setting up a meeting with the client.
+00:02:53 Speaker 2
+But I think for a majority of our items, we have one off. We very rarely have loads where we get one hundred of one thing or fifty of one thing, and we need to slowly allocate it. But we did just start this week. Our first truck will get here tomorrow. That is where we're going to get a bunch of brand new stuff that's never been touched, never been used. And we're getting kids in it all the time. It will be very beneficial if we can use Ultra Plus three hundred and fifty. Dump that inventory in here and then with the location and everything, and then just slowly allocate until the inventory gets zero. That's kind of why I was asking you what your thoughts are on Auction Parts three hundred and sixty. Because we are receiving that truck tomorrow, and I would like to add the inventory into Auction Parts three hundred and sixty the way you are explaining it as well. Because we have one hundred twenty eight items coming tomorrow.
+00:03:51 Speaker 2
+Eleven thousand five hundred units. An average of a hundred items, or a thousand items each. A hundred items of the unit basically. Quantity of one.
+00:04:04 Nate
+Thousand for each of those.
+00:04:08 Speaker 2
+So like, putting that in and then being able to allocate it to the auction would be great. But I am pretty sure like correct me if I am wrong. But I am pretty sure that we can't have an auction that's in both Auction PLEX three sixty and Auction PLEX two. Legacy, like it needs to be in one or the other, right?
+00:04:22 Nate
+We're adding a slimmed down version of three sixty two desktop that'll work with it. But it's not ready and I don't think it's quite what you're going to need.
+00:04:35 Speaker 2
+And what's the concern? Because we can still use many fast scans for some. Let's say we do start using Office 360, and for the lots we're talking about. We use the inventory management for what will work for the inventory management today. The YHM trucks we're getting tomorrow, we allocate the quantity. We do that; that's going to be one person's job, basically every week to allocate the quantity. But we can still scan and upload them to Microsoft 360 the same way we upload things to Microsoft desktop. Correct or no?
+00:05:09 Nate
+Yes and no. Yes in theory; right now, we have a limit on import. You'd have to break it up into thousand less than thousand lot imports to get it in there.
+00:05:19 Speaker 2
+I saw that.
+00:05:20 Nate
+But if you had ten thousand, you'd just do it ten times. It's a it's annoying, but yes, essentially yes. And.
+00:05:29 Speaker 2
+What about images? Do you import the images in CSV separately still? Or how does it work with Auction Plus three hundred and sixty with images?
+00:05:39 Nate
+I know you can import them. I guess I don't know if they're separate or not. I don't use it that often because there is a limit.
+00:05:46 Speaker 2
+I thought I noticed that there is a thousand line limit. On an Excel document, I just want to know how that works with images. Do you basically go through, let's say you have four thousand lots. Do you go through and add the four thousand lots in thousand increments. So four times you do four uploads, which I don't think is that big of a deal. You upload that and then you drop the photos in, and then it adds the photos to them later.
+00:06:09 Nate
+I think you do it at the same time. I would verify that for you. I should know that and I don't off the top of my head.
+00:06:19 Speaker 2
+And then, is there concern? Is there concern about it to me? Hybrid is still running the auction right? So it doesn't matter whether you do auction plus three sixty or you do auction plus legacy, yes, both. But from a reliability perspective, from the customer standpoint, it would be the same right? There is no difference for the customer, whether using auction plus three sixty or auction plus, yes.
+00:06:47 Nate
+That would all be the same. That all runs once you get the inventory in the auction to high bid. That is normal, no difference for the buyer experience. Where I would want to feel more comfortable is the post sale side of this. If you have additional fees, if you're using our invoicing, if you're not, maybe I know you do a lot of this on your own internally. There's just still more to be desired on the settlement side.
+00:07:15 Speaker 2
+We do use your invoices in Auctionplex three hundred and sixty. But the caveat to that is that we like, I don't know, if we really care if the top of the page says invoice or if the top of the page says settlement. I don't know how much we care about formatting on that.
+00:07:32 Nate
+These invoices also get sent from an Auctionplex three hundred and sixty email domain. It is not like you have your SMTP Outlook settings integrated into desktop. Three sixty does not have that yet. It would look like it's coming from Auction Flex with your information in the body of the email for invoices.
+00:07:53 Speaker 2
+I don't know if I hate that, because actually that might solve some of our problems where people junk people put our people put our
+00:08:05 Nate
+They probably mark you as spam.
+00:08:08 Speaker 2
+And then they never get their invoices, and they blame us when we charge their credit card and they start freaking out. I don't even know if I would hate that. Does any of the local competition use Auction Flex three hundred and sixty?
+00:08:20 Nate
+We have over two thousand people that are using it. Most are very small. If there is a fee or a refund that needs to be taken, or it's manageable to work through in the settlement section, it's just I worry with how big you are. If there is one little hitch and you've got a thousand items, I don't want it to be a game breaker. I would want to take you through it and feel really good.
+00:08:44 Speaker 2
+How do you test it without just doing it?
+00:08:46 Nate
+I know. I don't know. We can test it with a smaller auction.
+00:08:50 Speaker 2
+That's why I am kind of wondering like if it is like if we do it, Let's say we do it right, and we do an auction and we and it sucks terribly. The only people that's going to suck terribly for is our staff or our customers won't. My biggest worry is that customers noticing the difference and I don't know if the customers would really notice the difference, except for the fact that they'll see settlements instead of invoices and I don't know like if that. Because I think, Let's say we try it right and it, and we decide that we hate it and we much prefer legacy. Then we hypothetically the next week you can just switch back to legacy. 
+00:09:20 Nate
+Like you don't um I would just
+00:09:22 Speaker 2
+No, there is no. Can we go like forcing us to stick with three sixty clerk
+00:09:26 Nate
+Some items? Look at what the printing settlement looks like, what a refund, some of those, if you do that stuff in auction flex, now they can be very different.
+00:09:38 Speaker 2
+I did clerk some items.
+00:10:09 Speaker 2
+The list of things that sold and who sold them, and it looks like that still exists in this report.
+00:10:15 Nate
+There is a consigner breakdown.
+00:10:18 Speaker 2
+List of sold lots by auction.
+00:10:20 Nate
+That's the one you want to go, just make sure that has everything you need. How do you take payments?
+00:10:30 Speaker 2
+Three hundred sixty is only integrated with global payments. Is that going to be a problem? We don't use anything. We just take the payment manually when they get here in person. You do it on site.
+00:10:41 Nate
+You don't send it in the invoice ahead of time.
+00:10:44 Speaker 2
+No.
+00:10:46 Nate
+Which we should circle back.
+00:10:47 Speaker 2
+To that at some point.
+00:10:48 Nate
+I think that would make your life easier at pickup.
+00:10:53 Speaker 2
+We talked to the we did. We did that more for risk mitigation from global chargebacks, because people come in and they use tip. And if they come in and do tip and pin, then they can't charge it back.
+00:11:08 Nate
+And that is valid. That's fair. I don't know. I just don't want you to get to that point and some big issue hits, and we're not prepared for it. So maybe I need to dig into it a little more.
+00:11:26 Speaker 2
+This report is showing me what I need to see, but it's only showing me as a PDF, Version instead of an Excel document. So I don't know if we can export it to Excel.
+00:11:45 Nate
+Two different types of reports in there. There's a blue header, which are your pre-made PDF reports, and then there are green headers, which are custom reports that you can build or edit and then save them custom to whatever you want. We might have to go find one of those customizable reports that matches this.
+00:12:09 Speaker 2
+Report library. Auction summary: provide a detailed breakdown of invoice, lot, and auction performance.
+00:12:19 Nate
+That's the most common.
+00:12:21 Speaker 2
+Lot performance: summarize the performance of all auctions in the last thirty days. Buyer information. This is exactly what we need because it has the auction ID, the bid card number. Because the thing is, I think with this one, since you guys don't use invoices, it's just a big card number. Every auction is unique. The settlement doesn't show. But I did do settlement. I did make myself an invoice. I am pretty sure. It doesn't. There is no settlement number. It's just a bid card number.
+00:12:59 Nate
+There should be an invoice number on there somewhere.
+00:13:07 Nate
+Old report builder and sort of.
+00:13:07 Speaker 2
+I did get emailed to myself as well.
+00:13:09 Nate
+You did that's what I was going to ask. I want you to see what that looks like when it comes from three hundred and sixty.
+00:13:16 Speaker 2
+I didn't try doing a refund though. We don't use Auction Flex for refunds either. We track that in a separate system.
+00:13:22 Nate
+Do you go to market as like?
+00:13:23 Speaker 2
+We don't use Auction Flex at all for anything to be completely honest. We use it to upload items to the auction and download invoices. That's all we do. Everything else we do in a third party system.
+00:13:37 Speaker 2
+The risk of us noticing something in the settlement process not being as good is probably non-existent because we don't use.
+00:13:45 Nate
+Other than the invoices themselves, either emailing them out or printing them for your team or whatever you need. That piece could be important and seeing what's on it, making sure that the fields on the invoices have everything you need. The really good thing about this inventory thing too is that there's an inventory location so you can put aisle six row twelve, aisle six bay four, whatever. That could be and then it can pass through to the invoice for you. So when they come with their invoice they pay, it's right there on it. You don't have to look up anything in a different system.
+00:14:21 Speaker 2
+I did email the only seems as.
+00:14:26 Nate
+Excited about that inventory field as I wanted you to be.
+00:14:30 Speaker 2
+I think it's good. I think we already use that kind of as a custom field in auction parts.
+00:14:36 Nate
+Got it.
+00:14:38 Speaker 2
+But it would be nice to have native fields that we don't have to like. I do agree that the only thing I noticed is that I'm a little bit concerned about doing a push forum is the settlement on it. It doesn't have a unique identifier on it anywhere. It just has settlement offer auction. The auction name was test auction date April nineteenth. The customer I was testing it last month. Bid card number seven thousand is on there. But the problem is that bid card seven thousand gets used every week by a different person. So then it might be more challenging to get the right information. Right now, we can pull up someone's information really easily in Auction Flex Legacy by looking up the invoice number.
+00:15:26 Nate
+Do you have a unique invoice or settlement ID? That's got to be there. Let me ask on that one. That wouldn't make sense to only have a buyer ID.
+00:15:35 Speaker 2
+And honestly, out of everything that I would say that it seems easier to use. I was able to approve the bidders right from Auction Flex, three hundred and sixty. I feel like that's much easier. We can see the auction performance as it's happening in Auction Flex, three hundred and sixty instead of High Bid. I feel like it looks nicer, and it's easier to follow in Auction Flex, three hundred and sixty. I like the fact that it's all in one place. I think we would be interested in getting it a pilot or a test.
+00:16:08 Nate
+Can I ask, one hundred and twenty eight items, quantity whatever ten thousand. So it's big, but it's a manageable number of item types. Could we do both sort of alongside each other? In case you hit a snag along the way. I don't want you to have to start over and waste a week of work. Maybe I am overthinking it.
+00:16:37 Speaker 2
+We can upload the inventory into the system. The problem is that we don't want to have an auction with only one hundred unique items, so it needs to get mixed with other stuff. And then I know we can't do an auction. We can't do an auction part in Auction Plus Legacy and part in Auction Plus, three sixty. We kind of have to do it all or enough.
+00:16:56 Nate
+You want to mix it with other inventory that you've already had to get.
+00:17:03 Speaker 2
+But it's going to get slowly consumed into auctions as we add other unique items.
+00:17:10 Nate
+But you would be doing that in three hundred and sixty. It sounds like for anything that inventory is.
+00:17:16 Speaker 2
+I like the idea of having in three hundred and sixty having the inventory levels. Because right now, we're going to have to track that in Excel. If we don't do it in Autopilot, three hundred and sixty, we're going to have to do it in Excel where we say, how many did we put in this week? How many did we originally have? How many do we have now? How much did we put in this week? How much did we have last week? How much do we have now instead of just like it would be much easier to do it in Auction Plus, three hundred and sixty because you guys will have the quantity, and you'll know how to fix it.
+00:17:52 Speaker 2
+If we do it in Office 365, we have to switch our other items to Office 365 because they will get mixed together in the same office.
+00:18:00 Nate
+You couldn't do the others in desktop and have them in the same office. That just wouldn't work; there's no way to sync that. So that would be one thing.
+00:18:11 Speaker 2
+But I'm down to try a full launch in an Office 365. I think my only concern with it is that I would be opposed to the idea until we get clarification on that settlement ID. But I think as long as there's a way for us to uniquely identify each order, the report that we need to download into our performance software is the law performance report that you have there. And it's like you have everything that it looks like we would.
+00:18:50 Nate
+I am all for trying this and giving it a shot. This still isn't out to everyone because it's going through our beta, and we haven't taken it to everyone. We're still working through things, feedback, updates, occasional bugs. We've gotten a lot of them, but some. I just make sure I give you that disclaimer if we do it right. We have a product team that is here to take feedback as we're working through it. We're prioritizing bugs if they pop up. But it is not perfect for general release yet; that is the caveat. And the mobile apps are going through the app stores right now, which are a big piece of this.
+00:19:39 Speaker 2
+But the other thing too that I wanted to just quickly mention.
+00:19:49 Speaker 2
+We're still on a really dated version of Legacy. We're four or five versions behind. We're noticing it's really slow and lagging lately. We don't know if it's because we haven't updated. So I don't know if we can get in touch with them, and we also don't know how to do that update. But I think we're on the same version of AutoFlix that we've never updated.
+00:20:13 Nate
+So we are finalizing version ten right now, so I wouldn't update until we have that for you. It has faster downloads post auction. There's some other things that are enhanced images. That's mostly for our high end art antique sellers that needed better quality imaging. There's a handful of things. So I would urge you to get on that as soon as it's out and ready, which should be in a couple weeks.
+00:20:45 Speaker 2
+Will you guys let us know when it happens?
+00:20:47 Nate
+We'll have an announcement on that one. It's a big new version release, so we'll do that for sure.
+00:20:53 Speaker 2
+If you want to get some, maybe clear like I am not saying I want to try it next week. I am just saying, when you guys feel confident that we can give it a shot, know that I am willing to give it a shot. But the problem is that I think there is some stuff in the inventory that will be useful to us. I think we'll have to use a combination of your guys' inventory system for the stuff that we have multiple quantities of, which is twenty percent of our product probably. And then the other eighty percent is one off unique that we really value. The many fast scan engine, pulling the stock photos for us, we'll probably keep using that and uploading.
+00:21:38 Speaker 2
+Realistically, we can't use your inventory system in Auction Cloud 360 until we are using Auction Cloud 360. Unless there is a way to export it somehow into Auction Cloud Legacy, but if you want to get, once you guys feel confident with the performance, I am confident of giving it a try at least. I think when I am in the system and I am playing around with it and I am looking at it, I like everything about it. I think it's astronomically further ahead than the auction price legacy is. I think everything looks prettier, everything looks nicer, everything is easier to navigate. I like everything about it. The only thing I noticed when doing tests and runs was that there was no unique identification to a settlement. It was just showing the bid card number, which makes it challenging for us because I think we export everything into an order fulfillment software.
+00:22:37 Speaker 2
+That can't have duplicate settlement IDs. We can't do duplicate bid card numbers that repeat because then it'll be trying to merge the order from last week to the order this week and it'll break it. We need unique identifiers. That's the only thing I noticed, and I've played around with it quite a bit now. I'm concerned about it because, as I said, we don't really do anything post settlement. Even if there's something different between three hundred and sixty five and legacy from the point of generation, we would never know it because we don't do anything.
+00:23:17 Nate
+You are doing it outside anyway. First thing I am going to check is the invoice settlement ID. It's got to be there. I'll get an answer on that one. Then assuming we have an answer for that, let's talk about how we move forward to make sure we're all comfortable. I might pull in one of our senior support people as well. Make sure they don't see or have any concerns that I am not thinking of. And maybe even pull in our product guy.
+00:23:41 Speaker 2
+And maybe we can walk someone on your team, like someone on your product team, through our entire process from uploading to downloading to order fulfillment in our software, just to make sure that they don't think there is going to be something that might bottleneck. Because the problem is I think that the bottleneck, like for me, I can only see what I can see. If we show them the process, they might know of something that might cause a problem that we wouldn't know until the auction took place, and then we'd be like oh.
+00:24:09 Nate
+I think that's I think that's the right answer. That's our move. That's that's what we do. We get we pull in somebody there, We walk through how you operate and make sure we feel good about all the different steps. I like that. Cool.
+00:24:22 Speaker 2
+Because even then even because the other benefit of that is, at the end of that call, he was like, this is not a good idea. He's going to know why. And then your team can also work on addressing those things to make it. So. It will be a good idea someday, right? So exactly
+00:24:35 Nate
+And it's a good time for that because we're in the beta stage. So like there is attention focused on all of that right now. So it is a it's a good time to run through that with him. I like that a lot.
+00:24:45 Speaker 2
+Maybe find with Kathy to figure out if you have Kathy's email right?
+00:24:52 Nate
+our head of product is out this week. So I want to follow up on a couple things. I'll get a note to him. I have a meeting with him next week. Let me just see what that looks like and I'll I'll get over to you and Cassie. And we can get something on the books. Sounds good. Awesome. That's exciting.
+00:25:11 Speaker 2
+Awesome. Thanks so much.
+00:25:13 Nate
+All rightum Anything else? I don't think so Well holler anytime It's good talking to you.
+00:25:20 Speaker 2
+Oh Thanks All right?
+00:25:22 Nate
+See ya Bye.

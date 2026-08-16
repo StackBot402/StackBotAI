@@ -1,0 +1,107 @@
+---
+description: Weekly revenue report update cadence and behavior rules
+globs: ["Executive Agent/revenue/**"]
+---
+
+# Weekly Update Workflow
+
+## Cadence
+- **Run**: Every Sunday at 7:00 AM **Central Time**
+- **Trigger phrase**: "Update this week's revenue reports" (or similar)
+
+## Week Boundaries
+- Weeks run **Sunday → Saturday** (inclusive)
+- The "target week" for a Sunday 7am run = **the Sunday–Saturday that just ended yesterday**
+- Example: Run on Sun 2026-04-26 → target week = 2026-04-19 through 2026-04-25
+
+## Refresh Scope
+Each run updates **two weeks**:
+1. **Target week** (just-ended Sun–Sat) — primary update
+2. **Prior week** (the week before that) — refresh to catch late-arriving invoices
+
+Never modify data older than the prior week.
+
+## File Update Rules
+
+### `daily-revenue-detail.xlsx`
+- Target the year sheet matching the date (e.g., 2026 sheet for dates in 2026)
+- Update daily rows for every day in both refresh weeks (14 rows)
+- **Column 6 (HB $ Billed)** is a `=SUM(G:M)` formula — NEVER overwrite
+- **Column Z (2026) — Onboarding Success Pkg**: query `ca.id = 331` (Onboarding Fee, $500 flat). Inserted 6/7/2026 to the right of AF360. First real data 6/1/2026; earlier rows left blank.
+- **Column AA (2026) / X (2025) — Credits & Reversals**: query `SELECT SUM(amount_cents)/100.0 FROM fact.charge_credit WHERE created_dt = <YYYYMMDD>` and write the daily total. Positive number; will be subtracted from net.
+- **Column AB (2026) / Y (2025) — Net Billed Revenue**: formula `=C+D+E+F+O+P+Q+R+S+T+U+V+W+X+Y+Z-AA` (2026) or `=C+D+E+F+O+P+Q+R+S+T+U+V+W-X` (2025) — NEVER overwrite
+- If a year rolls over and the target year sheet doesn't exist, **auto-create it** from the prior year's template (copy structure, clear data, pre-populate dates/DOW for the new year). Remember to include OSP + Credits + Net Billed columns at the right edge.
+
+### `weekly-comparisons.xlsx`
+- Target the year block (2026 block = rows 69–90)
+- Locate the column by matching the week-start date in row 69
+- Write metrics to rows 72–77 (Key Metrics literals), 83–87 (Revenue literals), and **row 89 (Credits & Reversals — weekly sum from `fact.charge_credit`)**
+- **Formula rows auto-compute** — NEVER overwrite:
+  - Close Rate (row 78): `=B76/B77`
+  - ASP (row 79): `=B72/B76`
+  - GMV/THV Ratio (row 80): `=B74/B75`
+  - Total (row 88): `=SUM(B83:B87)`
+  - **Net Revenue (row 90): `=B88-B89`**
+- **Take Rate (row 81)** — leave empty, do not populate
+- When year rolls over, add a new block below (follow same 22-row pattern with 2 blank rows above). Include rows 89/90 for Credits & Net Revenue.
+
+## Formula Preservation (Both Files)
+- Before overwriting any cell, check if it contains a formula (starts with `=`)
+- If formula → **preserve it, do not overwrite**
+- Track preserved cells in the review output so the user can decide whether overrides are still needed
+
+## Refresh Policy (Decision Matrix)
+For every cell being refreshed, compare the warehouse value to the current sheet value and apply the appropriate policy. **Use different thresholds depending on the cell type:**
+
+### Revenue cells (dollar-precise, exact match expected)
+Applies to: all of `daily-revenue-detail.xlsx`, plus rows 83–87 in `weekly-comparisons.xlsx`.
+
+| Situation | Action |
+|---|---|
+| Exact match (\|delta\| < $0.005) | Skip — no change |
+| Cell contains a formula | Preserve, run reconciliation check |
+| Sheet is empty/0, warehouse > 0 (new data) | Auto-apply warehouse value |
+| Positive delta (warehouse > sheet — "data caught up") | Auto-apply warehouse value |
+| Negative delta ≤ $5 | Auto-apply warehouse value |
+| **Negative delta > $5** | **Do NOT auto-apply. Flag for review.** A negative delta means previously-recorded revenue would be removed — possibly due to a deleted/voided line item or data issue. |
+| **Exception: explained delta** | If the delta exactly matches a documented daily-sheet correction made in this same run, auto-apply (it's just the weekly aggregate catching up). |
+
+### Key Metrics cells (auction-sourced, ~1–2% variance acknowledged)
+Applies to: rows 72–77 in `weekly-comparisons.xlsx` (GMV, THV, GMV excl r/e, THV excl r/e, Lots Sold, Total Lots).
+
+| Situation | Action |
+|---|---|
+| Exact match (\|delta\| < 0.5 units) | Skip — no change |
+| \|delta\| < 2% of sheet value | Auto-apply warehouse value (within documented tolerance) |
+| \|delta\| ≥ 2% | Flag for review |
+
+Always log every change in the review output, regardless of whether it was auto-applied.
+
+## Manual Override Reconciliation
+Some cells contain manual adjustments like `=9250+244024.51` (e.g., to add a late customer invoice not yet in the warehouse at the time of the original pull).
+
+On each weekly run, for every cell with a formula adjustment:
+1. Parse the formula to extract: base warehouse value + manual addition(s)
+2. Re-query the warehouse for the same day/metric
+3. Compare: has the warehouse "caught up" to include the manual addition?
+4. Flag in review output:
+   - ✅ Still needed: warehouse value ≈ base, manual addition still missing
+   - ⚠️ Warehouse caught up: warehouse value ≈ base + manual → suggest removing override
+   - ❓ Discrepancy: unexpected warehouse value → needs human review
+
+**Known manual overrides to track:**
+- `daily-revenue-detail.xlsx` 2026 sheet, cell G2 (HB GMV, 1/1/2026): `=9250+244024.51` — $9,250 for **customer James G Murphy**
+
+## Change Review Output
+After every run, produce a summary for the user showing:
+- **Changed cells**: sheet/cell, old value, new value, delta
+- **Preserved formula cells**: sheet/cell, formula, current computed value
+- **Reconciliation flags**: any manual override where warehouse may have caught up
+- **Anomalies**: large week-over-week swings (>20%), unexpected zeros, etc.
+
+**Never auto-apply bulk changes without showing this summary first.**
+
+## Year Rollover
+When the target week crosses into a new year:
+- **`daily-revenue-detail.xlsx`**: auto-create the new year sheet by cloning the prior year's structure, clearing data, and pre-filling 365/366 dates + DOW
+- **`weekly-comparisons.xlsx`**: append a new 22-row block at the bottom (preceded by 2 blank rows) with the same layout, year label, week-start date formulas, and metric labels. Carry over the formula rows (Close Rate, ASP, GMV/THV Ratio, Total).

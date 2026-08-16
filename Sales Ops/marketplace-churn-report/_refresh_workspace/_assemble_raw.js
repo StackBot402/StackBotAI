@@ -1,0 +1,38 @@
+const fs = require('fs');
+const path = require('path');
+
+const dir = __dirname;
+
+function load(name) {
+  return JSON.parse(fs.readFileSync(path.join(dir, name), 'utf8'));
+}
+
+function save(name, data) {
+  fs.writeFileSync(path.join(dir, name), JSON.stringify(data));
+  console.log(`Wrote ${name}: ${data.rows.length} rows`);
+}
+
+save('raw_billing.json', load('mcp_billing.json'));
+
+const m1 = load('mcp_mrr_1.json');
+const m2 = load('mcp_mrr_2.json');
+save('raw_mrr.json', {
+  columns: m1.columns,
+  rows: m1.rows.concat(m2.rows).sort((a, b) => a[0].localeCompare(b[0])),
+});
+
+const a1 = load('mcp_auc_1.json');
+const a2 = load('mcp_auc_2.json');
+save('raw_auction.json', {
+  columns: a1.columns,
+  rows: a1.rows.concat(a2.rows),
+});
+
+save('raw_churned.json', load('mcp_churned.json'));
+
+const c1 = load('mcp_co_1.json');
+const c2 = load('mcp_co_2.json');
+save('raw_company_names.json', {
+  columns: c1.columns,
+  rows: c1.rows.concat(c2.rows).sort((a, b) => a[0].localeCompare(b[0])),
+});

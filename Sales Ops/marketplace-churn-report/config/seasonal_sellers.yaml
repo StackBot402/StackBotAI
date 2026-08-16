@@ -1,0 +1,14 @@
+# Manual overrides for known seasonal accounts (expected active windows).
+# Pattern-based detection in code is a starting point; rows here take precedence.
+
+version: 1
+sellers: []
+# Example:
+# sellers:
+#   - seller_id: "acct_123"
+#     display_name: "Example Estate Sales"
+#     # Inclusive month range (1–12); wraps across year-end if start > end.
+#     expected_active_window:
+#       start_month: 3
+#       end_month: 6
+#     notes: "Spring liquidation focus"

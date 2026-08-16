@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-08-06T18:28:07.074Z",
+  "yearMonth": "2025-03",
+  "previousYearMonth": "2025-02",
+  "specialist": {
+    "name": "DJ Anderson",
+    "email": "dj-anderson@hibid.com",
+    "title": "Payments Specialist"
+  },
+  "metric": "MoM processing volume growth excluding HiBid MID",
+  "previousVolumeExHiBid": 27317207.10999998,
+  "currentVolumeExHiBid": 30469011.05000004,
+  "momGrowth": 3151803.940000061,
+  "momGrowthPct": 0.11537797137564197,
+  "tierLabel": "$3-3.9M",
+  "bonus": 500,
+  "sourceCurrent": "adoption-monthly",
+  "sourcePrevious": "adoption-monthly",
+  "tiers": [
+    {
+      "minGrowth": 1000000,
+      "maxGrowthExclusive": 2000000,
+      "bonus": 100,
+      "label": "$1-1.9M"
+    },
+    {
+      "minGrowth": 2000000,
+      "maxGrowthExclusive": 3000000,
+      "bonus": 250,
+      "label": "$2-2.9M"
+    },
+    {
+      "minGrowth": 3000000,
+      "maxGrowthExclusive": 4000000,
+      "bonus": 500,
+      "label": "$3-3.9M"
+    },
+    {
+      "minGrowth": 4000000,
+      "maxGrowthExclusive": 5000000,
+      "bonus": 750,
+      "label": "$4-4.9M"
+    },
+    {
+      "minGrowth": 5000000,
+      "maxGrowthExclusive": null,
+      "bonus": 1000,
+      "label": "$5M+"
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+WEBVTT
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/5-0
+00:00:03.282 --> 00:00:06.594
+<v Nathan Stack>I need to think through is just what,
+if anything,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/5-1
+00:00:06.594 --> 00:00:12.050
+<v Nathan Stack>we need to communicate with the customers
+and then what does that look like when we</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/5-2
+00:00:12.050 --> 00:00:16.012
+<v Nathan Stack>start doing some of these updates to the
+servers themselves?</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/5-3
+00:00:16.012 --> 00:00:21.077
+<v Nathan Stack>I think you had said you were going to
+see what information we could get from</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/5-4
+00:00:21.077 --> 00:00:21.402
+<v Nathan Stack>each.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/7-0
+00:00:23.162 --> 00:00:28.375
+<v Nathan Stack>half server as far as like who's a list
+of who's on it, usage, like by time,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/7-1
+00:00:28.375 --> 00:00:33.722
+<v Nathan Stack>if there's any logs, anything like that,
+that would kind of help dictate if we</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/7-2
+00:00:33.722 --> 00:00:36.362
+<v Nathan Stack>need to and what we would say, I think.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/8-0
+00:00:37.802 --> 00:00:41.747
+<v Nathan Stack>Did you have a chance to check on any of
+that or do you or do you know what that</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/8-1
+00:00:41.747 --> 00:00:42.282
+<v Nathan Stack>looks like?</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/9-0
+00:00:42.762 --> 00:00:46.508
+<v Jimmy Richardson>I did not check on.
+I haven't had a chance to look at that</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/9-1
+00:00:46.508 --> 00:00:46.762
+<v Jimmy Richardson>yet.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/11-0
+00:00:49.242 --> 00:00:52.912
+<v Jimmy Richardson>I know we have some customers,
+we have a couple of them,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/11-1
+00:00:52.912 --> 00:00:54.522
+<v Jimmy Richardson>like I know we had the...</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/13-0
+00:00:55.922 --> 00:01:02.687
+<v Jimmy Richardson>to get with one that was in Namibia a
+couple weeks ago when we were doing some</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/12-0
+00:00:59.962 --> 00:01:00.122
+<v Nathan Stack>Mm.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/13-1
+00:01:02.687 --> 00:01:06.883
+<v Jimmy Richardson>stuff.
+That's the only one I can really think of</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/13-2
+00:01:06.883 --> 00:01:07.482
+<v Jimmy Richardson>that's.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/14-0
+00:01:08.202 --> 00:01:11.002
+<v Jimmy Richardson>It might be an issue. Let me,
+let me grab that information.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/15-0
+00:01:13.322 --> 00:01:19.062
+<v Jimmy Richardson>Let me get that information gathered up.
+I'll get a list of who's on the CAP</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/15-1
+00:01:19.062 --> 00:01:19.882
+<v Jimmy Richardson>servers and</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/16-0
+00:01:21.722 --> 00:01:22.042
+<v Jimmy Richardson>Um...</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/18-0
+00:01:23.362 --> 00:01:28.253
+<v Jimmy Richardson>what country they're in.
+So at least so we can see that if we're</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/18-1
+00:01:28.253 --> 00:01:31.864
+<v Jimmy Richardson>doing this,
+if it's as fast as D CAC is saying,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/17-0
+00:01:28.282 --> 00:01:28.682
+<v Nathan Stack>And.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/18-2
+00:01:31.864 --> 00:01:37.582
+<v Jimmy Richardson>it'll be where we're just basically
+rebooting the changing the one file and</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/18-3
+00:01:37.582 --> 00:01:39.162
+<v Jimmy Richardson>rebooting the server.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/19-0
+00:01:42.122 --> 00:01:46.961
+<v Jimmy Richardson>There shouldn't be too much to do,
+but I feel like we should probably warn</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/19-1
+00:01:46.961 --> 00:01:52.122
+<v Jimmy Richardson>them that there will be some downtime in
+the middle of the night, just in case.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/21-0
+00:01:53.082 --> 00:01:55.402
+<v Jimmy Richardson>or whenever we do it.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/20-0
+00:01:53.242 --> 00:01:55.242
+<v Nathan Stack>Yeah, it feels like.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/22-0
+00:01:56.522 --> 00:02:00.386
+<v Nathan Stack>It feels like it's not really like if we
+know everyone's in the U.S.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/22-1
+00:02:00.386 --> 00:02:01.562
+<v Nathan Stack>and we're doing this.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/24-0
+00:02:02.482 --> 00:02:07.185
+<v Nathan Stack>whatever time, 4 in the morning.
+It's probably not necessary,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/24-1
+00:02:07.185 --> 00:02:13.177
+<v Nathan Stack>but it'd be good to just do our diligence
+and see. So I think if we can ideal,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/23-0
+00:02:11.962 --> 00:02:13.562
+<v Jimmy Richardson>Yep, I agreed.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/24-2
+00:02:13.177 --> 00:02:16.665
+<v Nathan Stack>realistically,
+we probably can't get all this</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/24-3
+00:02:16.665 --> 00:02:22.202
+<v Nathan Stack>information. It's probably not needed.
+But like if we had server number.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/25-0
+00:02:22.442 --> 00:02:26.071
+<v Nathan Stack>which customer's name, company ID,
+if we could get it,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/25-1
+00:02:26.071 --> 00:02:30.360
+<v Nathan Stack>country that they're in,
+if we could map that to like their next</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/25-2
+00:02:30.360 --> 00:02:34.253
+<v Nathan Stack>upcoming auction, you know,
+that would that would be nice.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/25-3
+00:02:34.253 --> 00:02:37.881
+<v Nathan Stack>And then if you just have any like logs
+on the server,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/25-4
+00:02:37.881 --> 00:02:41.642
+<v Nathan Stack>like if you go to server 10 and you're
+like, hey, every.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/27-0
+00:02:41.882 --> 00:02:45.848
+<v Nathan Stack>day it is inactive,
+no one's using it in this window,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/27-1
+00:02:45.848 --> 00:02:50.842
+<v Nathan Stack>then I don't think we would need to send
+anything either. Unless...</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/26-0
+00:02:50.282 --> 00:02:50.642
+<v Jimmy Richardson>Okay.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/28-0
+00:02:52.362 --> 00:02:55.423
+<v Nathan Stack>They're not going to have to do anything
+differently when they log in for the</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/28-1
+00:02:55.423 --> 00:02:56.522
+<v Nathan Stack>first time, it sounded like.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/29-0
+00:02:58.762 --> 00:03:02.251
+<v Jimmy Richardson>No,
+if they're just if they're just rebooting</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/29-1
+00:03:02.251 --> 00:03:04.602
+<v Jimmy Richardson>the server into the new subnet.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/30-0
+00:03:06.362 --> 00:03:10.622
+<v Jimmy Richardson>The nothing's going to change.
+The DNS is still going to map to the same</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/30-1
+00:03:10.622 --> 00:03:11.322
+<v Jimmy Richardson>external ID.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/31-0
+00:03:13.402 --> 00:03:19.123
+<v Jimmy Richardson>I will have to update some licensing on
+each one to make it work again. But again,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/31-1
+00:03:19.123 --> 00:03:24.499
+<v Jimmy Richardson>that's part of the process and the
+customer doesn't see it. So I don't. Yeah.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/31-2
+00:03:24.499 --> 00:03:28.152
+<v Jimmy Richardson>All right.
+Let me get I'll grab that information and</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/31-3
+00:03:28.152 --> 00:03:31.322
+<v Jimmy Richardson>as much as I can and see what I come up
+with.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/32-0
+00:03:33.562 --> 00:03:38.234
+<v Jimmy Richardson>But I don't know when we're actually,
+I don't know when the migration is</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/32-1
+00:03:38.234 --> 00:03:42.330
+<v Jimmy Richardson>actually planned anyway.
+Hopefully not next week because I'm on</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/32-2
+00:03:42.330 --> 00:03:43.162
+<v Jimmy Richardson>vacation, so.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/34-0
+00:03:44.042 --> 00:03:48.602
+<v Nathan Stack>Yeah, yeah, I am too. I think Pat though,
+he, I'm trying to remember.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/33-0
+00:03:44.762 --> 00:03:45.242
+<v Jimmy Richardson>Fisher.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/35-0
+00:03:49.802 --> 00:03:53.482
+<v Nathan Stack>There was a desire to get that done.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/37-0
+00:03:55.762 --> 00:03:57.642
+<v Nathan Stack>like this month, if possible.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/36-0
+00:03:58.282 --> 00:03:58.762
+<v Jimmy Richardson>Okay.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/38-0
+00:03:59.882 --> 00:04:04.485
+<v Nathan Stack>So it might be sooner than we think.
+So if you can just get as much as you</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/38-1
+00:04:04.485 --> 00:04:08.106
+<v Nathan Stack>have, all put together,
+this is what we suggest for comms.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/38-2
+00:04:08.106 --> 00:04:08.842
+<v Nathan Stack>And I think.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/39-0
+00:04:09.962 --> 00:04:12.682
+<v Nathan Stack>It'll be more than we need,
+but we'll be prepared.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/40-0
+00:04:13.722 --> 00:04:19.210
+<v Jimmy Richardson>Okay,
+I will start looking into it then and I</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/40-1
+00:04:19.210 --> 00:04:20.522
+<v Jimmy Richardson>probably...</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/41-0
+00:04:23.802 --> 00:04:26.780
+<v Jimmy Richardson>I'm on vacation next week,
+so I'm gonna try to email you some rough</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/41-1
+00:04:26.780 --> 00:04:27.962
+<v Jimmy Richardson>info by the end of the day.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/43-0
+00:04:28.882 --> 00:04:31.511
+<v Nathan Stack>That'd be great.
+Just whatever you have to get me started.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/42-0
+00:04:30.802 --> 00:04:31.242
+<v Jimmy Richardson>Yep.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/43-1
+00:04:31.511 --> 00:04:34.362
+<v Nathan Stack>That way I can do a little work.
+Where are you going next week?</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/44-0
+00:04:35.722 --> 00:04:40.690
+<v Jimmy Richardson>We are going to Orlando.
+Just we we rented a Airbnb down there</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/44-1
+00:04:40.690 --> 00:04:47.313
+<v Jimmy Richardson>that's close to Disney and we're going to
+go to a Disney park with the we're taking</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/44-2
+00:04:47.313 --> 00:04:53.306
+<v Jimmy Richardson>our kids and his my one kid's girlfriend
+is going to go with us and nothing</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/44-3
+00:04:53.306 --> 00:04:57.642
+<v Jimmy Richardson>special. Nothing, not a big deal.
+Just probably go to.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/45-0
+00:04:57.722 --> 00:05:00.439
+<v Jimmy Richardson>You probably go to Disney and just hang
+out down there,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/45-1
+00:05:00.439 --> 00:05:02.282
+<v Jimmy Richardson>but the Airbnb we rented is on a lake.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/47-0
+00:05:03.482 --> 00:05:07.165
+<v Jimmy Richardson>And my one kid,
+my one kid loves to fish and all of that,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/46-0
+00:05:03.562 --> 00:05:04.122
+<v Nathan Stack>Nice.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/47-1
+00:05:07.165 --> 00:05:07.482
+<v Jimmy Richardson>so...</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/49-0
+00:05:08.922 --> 00:05:12.522
+<v Jimmy Richardson>Just basically going to do as little as
+possible, hopefully.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/48-0
+00:05:09.682 --> 00:05:10.282
+<v Nathan Stack>It's awesome.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/50-0
+00:05:13.322 --> 00:05:16.122
+<v Nathan Stack>Yeah, well, good for you guys.
+That sounds like fun.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/51-0
+00:05:17.882 --> 00:05:22.682
+<v Nathan Stack>I hope you get to enjoy it and not think
+about the CAF servers while you're there.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/53-0
+00:05:23.322 --> 00:05:28.604
+<v Jimmy Richardson>I hope so too. I hope so too.
+I think we got the one issue that we've</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/53-1
+00:05:28.604 --> 00:05:32.603
+<v Jimmy Richardson>been having.
+I think we got that at least ironed out</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/53-2
+00:05:32.603 --> 00:05:36.602
+<v Jimmy Richardson>where that's not popping up anymore.
+And I noticed I</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/52-0
+00:05:34.202 --> 00:05:35.322
+<v Nathan Stack>Yeah, I saw that one.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/55-0
+00:05:37.562 --> 00:05:41.526
+<v Jimmy Richardson>I look at the chart now and there's the
+one spike at the beginning of the week</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/55-1
+00:05:41.526 --> 00:05:44.788
+<v Jimmy Richardson>and then it's just flat the rest of the
+week. And I'm like, yes,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/55-2
+00:05:44.788 --> 00:05:46.042
+<v Jimmy Richardson>that's the way I like it.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/54-0
+00:05:46.842 --> 00:05:47.202
+<v Nathan Stack>God.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/56-0
+00:05:48.522 --> 00:05:50.504
+<v Nathan Stack>Well,
+hopefully we didn't hurt anything by</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/56-1
+00:05:50.504 --> 00:05:52.762
+<v Nathan Stack>taking off the rocket agent,
+but we'll find out.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/57-0
+00:05:53.322 --> 00:05:56.216
+<v Jimmy Richardson>Yeah. And again,
+I think that Rocket Agent,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/57-1
+00:05:56.216 --> 00:06:00.491
+<v Jimmy Richardson>Rocket Agent's on all of these servers,
+but for whatever reason,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/57-2
+00:06:00.491 --> 00:06:04.042
+<v Jimmy Richardson>it was given that one a problem.
+And I kind of think.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/61-0
+00:06:05.122 --> 00:06:10.170
+<v Jimmy Richardson>My suspicion is that it probably has
+policies or groups that each server is</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/61-1
+00:06:10.170 --> 00:06:14.289
+<v Jimmy Richardson>assigned to that do things at a certain
+time and all of that.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/61-2
+00:06:14.289 --> 00:06:19.005
+<v Jimmy Richardson>And this one is misconfigured,
+but hopefully seven later will get back</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/58-0
+00:06:14.482 --> 00:06:14.762
+<v Nathan Stack>Yeah.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/61-3
+00:06:19.005 --> 00:06:22.060
+<v Jimmy Richardson>with us on that.
+They're looking at that now.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/59-0
+00:06:20.482 --> 00:06:20.842
+<v Nathan Stack>Nice.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/61-4
+00:06:22.060 --> 00:06:23.322
+<v Jimmy Richardson>So in the meantime,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/60-0
+00:06:23.162 --> 00:06:23.402
+<v Nathan Stack>Okay.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/62-0
+00:06:25.882 --> 00:06:29.322
+<v Nathan Stack>Well, that all sounds good.
+I appreciate it. Well, um...</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/63-0
+00:06:31.082 --> 00:06:33.899
+<v Nathan Stack>That's all I got.
+Hope you enjoy next week. And if you can,</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/63-1
+00:06:33.899 --> 00:06:37.326
+<v Nathan Stack>just give me whatever you can come up
+with today and I'll get some stuff</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/63-2
+00:06:37.326 --> 00:06:38.922
+<v Nathan Stack>started on my end. We'll be ready.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/64-0
+00:06:39.402 --> 00:06:43.685
+<v Jimmy Richardson>Okay,
+I will get it gathered up what I can</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/64-1
+00:06:43.685 --> 00:06:44.282
+<v Jimmy Richardson>today.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/66-0
+00:06:45.242 --> 00:06:48.602
+<v Nathan Stack>Sounds good. All right. Well, thank you,
+sir. Have a good day. We'll see you.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/65-0
+00:06:46.522 --> 00:06:46.922
+<v Jimmy Richardson>Alright.</v>
+
+88f6cc60-07e8-49e7-ac59-c948d33cecc8/68-0
+00:06:48.122 --> 00:06:49.722
+<v Jimmy Richardson>You guys. See you then.</v>

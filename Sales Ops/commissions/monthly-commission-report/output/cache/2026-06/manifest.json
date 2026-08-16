@@ -1,0 +1,21 @@
+{
+  "month": "2026-06",
+  "monthLabel": "June 2026",
+  "monthStartDt": 20260601,
+  "monthEndDt": 20260630,
+  "dateOfAnalysis": "2026-06-30",
+  "payoutWeeks": 4,
+  "payoutWeeksNote": "June 2026 commissions are paid every Friday across July 2026 = 4 Fridays.",
+  "source": "HiBid warehouse via run_query MCP (full month, all customers)",
+  "pulledUtc": "2026-06-30",
+  "billingsSource": "C:\\Users\\NathanStack\\.claude\\projects\\c--StackAI\\3a8dabe2-e53d-443e-92c7-c0c8d31346b6\\tool-results\\mcp-hibid-mcp-run_query-1782862115368.txt",
+  "creditsSource": "C:\\Users\\NathanStack\\.claude\\projects\\c--StackAI\\3a8dabe2-e53d-443e-92c7-c0c8d31346b6\\tool-results\\mcp-hibid-mcp-run_query-1782862115913.txt",
+  "billingsLocal": "billings.json",
+  "creditsLocal": "credits.json",
+  "accountsFile": "../accounts.json",
+  "manualCredits": [],
+  "manualCreditsNote": "No one-off manual credits this month. (May's Coin Rolls GMV-correction one-off was a 4/30-dated credit consumed on the May invoice; per that note, date-based credit pulls now handle such timing automatically, so nothing is carried into June.)",
+  "excludeCreditIds": ["CN-7612"],
+  "excludeCreditIdsNote": "Ironbid (Dalton Schmitt): the warehouse booked the same $13,955.83 credit twice — 'Auction 741232 Gross Merchandise Refund' (pc_16BTl7VMcbJX5QFP) and a duplicate generic 'CreditNote Other' (CN-7612). Per stakeholder the Ironbid credit is counted once, so the generic duplicate CN-7612 is dropped and the GMV refund is kept (claws at Dalton's marketplace rate).",
+  "notes": "billings/credits = ALL June 2026 line items (no rep filter), classified in SQL. New: Onboarding Success Package billed this month classifies as Fixed Ads (Advertising bucket, 10%) via the description rule added Jun 2026. Rep + tier tag are attributed from the Chargebee 'Sold By' export in ../../input/ (authoritative), joined by customer id then company; warehouse soldby_rep is the fallback. Tag export carried over from May (TOTALREVENUE (18).csv) — net-new June customers without an export entry are treated as untagged. Only the 10 plan reps end up in the report."
+}

@@ -1,0 +1,1009 @@
+{
+  "rep": {
+    "name": "Dalton Schmitt",
+    "ownerId": "83728740",
+    "slug": "dalton-schmitt"
+  },
+  "today": "2026-05-15T00:00:00.000Z",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 20,
+    "weekOfQuarter": 7,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 48,
+    "totalDays": 91,
+    "elapsedPct": 0.5274725274725275
+  },
+  "goals": {
+    "newSellers": {
+      "actual": 31,
+      "target": 65,
+      "attainmentPct": 0.47692307692307695,
+      "elapsedPct": 0.5274725274725275,
+      "status": "behind",
+      "note": "31 of 65 deals"
+    },
+    "softwareMRR": {
+      "actual": 3320,
+      "target": 5590,
+      "attainmentPct": 0.59391771019678,
+      "elapsedPct": 0.5274725274725275,
+      "status": "ahead"
+    },
+    "monthlyGMV": {
+      "actual": 1274500,
+      "target": 1250000,
+      "attainmentPct": 1.0196,
+      "elapsedPct": 0.5274725274725275,
+      "status": "ahead"
+    },
+    "payments": {
+      "actual": 290000,
+      "target": 600000,
+      "attainmentPct": 0.48333333333333334,
+      "elapsedPct": 0.5274725274725275,
+      "status": "onpace",
+      "note": "16 deals closed-won"
+    },
+    "advertising": {
+      "actual": 30210,
+      "target": 65000,
+      "attainmentPct": 0.46476923076923077,
+      "elapsedPct": 0.5274725274725275,
+      "status": "behind",
+      "note": "39 deals closed-won"
+    }
+  },
+  "pipelineHealth": {
+    "winRate30": {
+      "won": 20,
+      "lost": 12,
+      "rate": 0.625
+    },
+    "winRate90": {
+      "won": 55,
+      "lost": 20,
+      "rate": 0.7333333333333333
+    },
+    "winRateTrend": "decelerating",
+    "coverage": {
+      "newSellers": {
+        "openValue": 56,
+        "remaining": 34,
+        "ratio": 1.6470588235294117,
+        "status": "low"
+      },
+      "softwareMRR": {
+        "openValue": 6155,
+        "remaining": 2270,
+        "ratio": 2.711453744493392,
+        "status": "warning"
+      },
+      "monthlyGMV": {
+        "openValue": 1538000,
+        "remaining": 0,
+        "ratio": null,
+        "status": "unknown"
+      }
+    },
+    "stale": [
+      {
+        "id": 53021752399,
+        "name": "Zarteck LLC - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 134,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53500357499,
+        "name": "Secret City Appraisals and Auctions - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 125,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54020430153,
+        "name": "Scooter Renee LLC - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 118,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54128048918,
+        "name": "Another Time - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 115,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54101267374,
+        "name": "Pikes Second Hand Sportsman - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 115,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54726125666,
+        "name": "Indee Online Auctions - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 107,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55031240250,
+        "name": "Two Coast Trading Post - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 105,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55113459349,
+        "name": "BRM Sales LLC - New Seller",
+        "stage": "Onboarding",
+        "daysInStage": 104,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55031261519,
+        "name": "Mercury Auctions - New Seller Leg to 360",
+        "stage": "Free Trial",
+        "daysInStage": 104,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55827517224,
+        "name": "CNK 2nd Time Around - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 94,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55922565237,
+        "name": "Coles Wholesale Services Inc - New Seller",
+        "stage": "Onboarding",
+        "daysInStage": 93,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 56646072681,
+        "name": "HeiWhi Corporation - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 84,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57830418787,
+        "name": "Decorah Tech - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 66,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57830246961,
+        "name": "WISE METALS DEPOST BULLION - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 66,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57826786925,
+        "name": "WilHaven Estate Sales - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 66,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57941102116,
+        "name": "Meyers One Stop Shop - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 63,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57938926161,
+        "name": "Kameo Studio - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 63,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58025470251,
+        "name": "Durbin Custom Designs - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 59,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58029802594,
+        "name": "Technifix - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 58,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58029788595,
+        "name": "Lone Hickory Hustler - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 58,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 48161730454,
+        "name": "180 Auctions - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 57,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58208797597,
+        "name": "The Window Cleaners - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 52,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58208919323,
+        "name": "Bear Commons Gallery - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 52,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58556684332,
+        "name": "Corredor Digital - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 45,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58567431458,
+        "name": "Rust&relic co. - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 45,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58556305704,
+        "name": "Rowan Elias LLC - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 45,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58634199050,
+        "name": "C&R Originals - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 43,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58685947911,
+        "name": "Town and Country Movers - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 42,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58827763209,
+        "name": "Tony McBride Auction - New Seller",
+        "stage": "Onboarding",
+        "daysInStage": 38,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58798280996,
+        "name": "A-Z Storage - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 38,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58986169387,
+        "name": "Abide Armory - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 36,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59021169325,
+        "name": "Anything and everything - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 35,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59087109045,
+        "name": "Buzard's Nest - New Seller",
+        "stage": "Discovery",
+        "daysInStage": 34,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59149488139,
+        "name": "Joyful Opulence - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 31,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59171641671,
+        "name": "US Collectibles NE - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 30,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59185338881,
+        "name": "Corporate Sports Inc. - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 28,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59273234950,
+        "name": "Hammer down estate sales - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 27,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59418400174,
+        "name": "TJ's Treasures - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 23,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59419281502,
+        "name": "Sweet auctions - New Seller",
+        "stage": "Free Trial",
+        "daysInStage": 22,
+        "isStalled": false,
+        "flag": "OVER-CAP"
+      },
+      {
+        "id": 51244020870,
+        "name": "Montalbano Auction - New Seller (From Proxi)",
+        "stage": "Discovery",
+        "daysInStage": 22,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      }
+    ],
+    "staleCount": 40,
+    "trialExpiring": [
+      {
+        "id": 53021752399,
+        "name": "Zarteck LLC - New Seller",
+        "daysInStage": 134
+      },
+      {
+        "id": 53500357499,
+        "name": "Secret City Appraisals and Auctions - New Seller",
+        "daysInStage": 125
+      },
+      {
+        "id": 54020430153,
+        "name": "Scooter Renee LLC - New Seller",
+        "daysInStage": 118
+      },
+      {
+        "id": 54128048918,
+        "name": "Another Time - New Seller",
+        "daysInStage": 115
+      },
+      {
+        "id": 54101267374,
+        "name": "Pikes Second Hand Sportsman - New Seller",
+        "daysInStage": 115
+      },
+      {
+        "id": 54726125666,
+        "name": "Indee Online Auctions - New Seller",
+        "daysInStage": 107
+      },
+      {
+        "id": 55031240250,
+        "name": "Two Coast Trading Post - New Seller",
+        "daysInStage": 105
+      },
+      {
+        "id": 55031261519,
+        "name": "Mercury Auctions - New Seller Leg to 360",
+        "daysInStage": 104
+      },
+      {
+        "id": 55827517224,
+        "name": "CNK 2nd Time Around - New Seller",
+        "daysInStage": 94
+      },
+      {
+        "id": 56646072681,
+        "name": "HeiWhi Corporation - New Seller",
+        "daysInStage": 84
+      },
+      {
+        "id": 57830418787,
+        "name": "Decorah Tech - New Seller",
+        "daysInStage": 66
+      },
+      {
+        "id": 57830246961,
+        "name": "WISE METALS DEPOST BULLION - New Seller",
+        "daysInStage": 66
+      },
+      {
+        "id": 57826786925,
+        "name": "WilHaven Estate Sales - New Seller",
+        "daysInStage": 66
+      },
+      {
+        "id": 57941102116,
+        "name": "Meyers One Stop Shop - New Seller",
+        "daysInStage": 63
+      },
+      {
+        "id": 57938926161,
+        "name": "Kameo Studio - New Seller",
+        "daysInStage": 63
+      },
+      {
+        "id": 58025470251,
+        "name": "Durbin Custom Designs - New Seller",
+        "daysInStage": 59
+      },
+      {
+        "id": 58029802594,
+        "name": "Technifix - New Seller",
+        "daysInStage": 58
+      },
+      {
+        "id": 58029788595,
+        "name": "Lone Hickory Hustler - New Seller",
+        "daysInStage": 58
+      },
+      {
+        "id": 48161730454,
+        "name": "180 Auctions - New Seller",
+        "daysInStage": 57
+      },
+      {
+        "id": 58208797597,
+        "name": "The Window Cleaners - New Seller",
+        "daysInStage": 52
+      },
+      {
+        "id": 58208919323,
+        "name": "Bear Commons Gallery - New Seller",
+        "daysInStage": 52
+      },
+      {
+        "id": 58556684332,
+        "name": "Corredor Digital - New Seller",
+        "daysInStage": 45
+      },
+      {
+        "id": 58567431458,
+        "name": "Rust&relic co. - New Seller",
+        "daysInStage": 45
+      },
+      {
+        "id": 58556305704,
+        "name": "Rowan Elias LLC - New Seller",
+        "daysInStage": 45
+      },
+      {
+        "id": 58634199050,
+        "name": "C&R Originals - New Seller",
+        "daysInStage": 43
+      },
+      {
+        "id": 58685947911,
+        "name": "Town and Country Movers - New Seller",
+        "daysInStage": 42
+      },
+      {
+        "id": 58798280996,
+        "name": "A-Z Storage - New Seller",
+        "daysInStage": 38
+      },
+      {
+        "id": 58986169387,
+        "name": "Abide Armory - New Seller",
+        "daysInStage": 36
+      },
+      {
+        "id": 59021169325,
+        "name": "Anything and everything - New Seller",
+        "daysInStage": 35
+      },
+      {
+        "id": 59149488139,
+        "name": "Joyful Opulence - New Seller",
+        "daysInStage": 31
+      },
+      {
+        "id": 59171641671,
+        "name": "US Collectibles NE - New Seller",
+        "daysInStage": 30
+      },
+      {
+        "id": 59185338881,
+        "name": "Corporate Sports Inc. - New Seller",
+        "daysInStage": 28
+      },
+      {
+        "id": 59273234950,
+        "name": "Hammer down estate sales - New Seller",
+        "daysInStage": 27
+      }
+    ],
+    "openCount": 56,
+    "openAmountSum": 6155,
+    "openExpectedSum": 1538000,
+    "stageCounts": {
+      "discovery": 3,
+      "freeTrial": 50,
+      "proposal": 0,
+      "onboarding": 3
+    }
+  },
+  "activity": {
+    "touchedThisWeek": 19,
+    "touchedPct": 0.3392857142857143,
+    "noContact7": 47,
+    "noContact14": 40,
+    "noContactList": [
+      {
+        "id": 51244020870,
+        "name": "Montalbano Auction - New Seller (From Proxi)",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "daysSinceContact": 161
+      },
+      {
+        "id": 53021752399,
+        "name": "Zarteck LLC - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 134
+      },
+      {
+        "id": 53500357499,
+        "name": "Secret City Appraisals and Auctions - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 125
+      },
+      {
+        "id": 54101267374,
+        "name": "Pikes Second Hand Sportsman - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 115
+      },
+      {
+        "id": 54128048918,
+        "name": "Another Time - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 114
+      },
+      {
+        "id": 54020430153,
+        "name": "Scooter Renee LLC - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 112
+      },
+      {
+        "id": 54726125666,
+        "name": "Indee Online Auctions - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 107
+      },
+      {
+        "id": 55031240250,
+        "name": "Two Coast Trading Post - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 105
+      },
+      {
+        "id": 55113459349,
+        "name": "BRM Sales LLC - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Onboarding",
+        "daysSinceContact": 98
+      },
+      {
+        "id": 55031261519,
+        "name": "Mercury Auctions - New Seller Leg to 360",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 98
+      },
+      {
+        "id": 55827517224,
+        "name": "CNK 2nd Time Around - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 94
+      },
+      {
+        "id": 55922565237,
+        "name": "Coles Wholesale Services Inc - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Onboarding",
+        "daysSinceContact": 93
+      },
+      {
+        "id": 56646072681,
+        "name": "HeiWhi Corporation - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 85
+      },
+      {
+        "id": 57830246961,
+        "name": "WISE METALS DEPOST BULLION - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 66
+      },
+      {
+        "id": 57826786925,
+        "name": "WilHaven Estate Sales - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 66
+      },
+      {
+        "id": 57941102116,
+        "name": "Meyers One Stop Shop - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 63
+      },
+      {
+        "id": 57938926161,
+        "name": "Kameo Studio - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 63
+      },
+      {
+        "id": 58029788595,
+        "name": "Lone Hickory Hustler - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 59
+      },
+      {
+        "id": 58025470251,
+        "name": "Durbin Custom Designs - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 59
+      },
+      {
+        "id": 58029802594,
+        "name": "Technifix - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 58
+      },
+      {
+        "id": 48161730454,
+        "name": "180 Auctions - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 57
+      },
+      {
+        "id": 58208797597,
+        "name": "The Window Cleaners - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 52
+      },
+      {
+        "id": 58208919323,
+        "name": "Bear Commons Gallery - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 52
+      },
+      {
+        "id": 58556684332,
+        "name": "Corredor Digital - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 45
+      },
+      {
+        "id": 58567431458,
+        "name": "Rust&relic co. - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 45
+      },
+      {
+        "id": 58556305704,
+        "name": "Rowan Elias LLC - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 45
+      },
+      {
+        "id": 58685947911,
+        "name": "Town and Country Movers - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 42
+      },
+      {
+        "id": 58827763209,
+        "name": "Tony McBride Auction - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Onboarding",
+        "daysSinceContact": 38
+      },
+      {
+        "id": 58798280996,
+        "name": "A-Z Storage - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 37
+      },
+      {
+        "id": 58986169387,
+        "name": "Abide Armory - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 36
+      },
+      {
+        "id": 59021169325,
+        "name": "Anything and everything - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 35
+      },
+      {
+        "id": 59087109045,
+        "name": "Buzard's Nest - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "daysSinceContact": 34
+      },
+      {
+        "id": 59149488139,
+        "name": "Joyful Opulence - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 31
+      },
+      {
+        "id": 59171641671,
+        "name": "US Collectibles NE - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 30
+      },
+      {
+        "id": 59273234950,
+        "name": "Hammer down estate sales - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 28
+      },
+      {
+        "id": 59185338881,
+        "name": "Corporate Sports Inc. - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 28
+      },
+      {
+        "id": 57830418787,
+        "name": "Decorah Tech - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 28
+      },
+      {
+        "id": 59418400174,
+        "name": "TJ's Treasures - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 27
+      },
+      {
+        "id": 59613269790,
+        "name": "Aimee’s Boutique - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 59610149458,
+        "name": "A&B Auction House LLC - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 17
+      },
+      {
+        "id": 59963222191,
+        "name": "Watermelon Auctions - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 10
+      },
+      {
+        "id": 60019819626,
+        "name": "The Hangar Antique Mall - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 10
+      },
+      {
+        "id": 59419281502,
+        "name": "Sweet auctions - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 10
+      },
+      {
+        "id": 58634199050,
+        "name": "C&R Originals - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 10
+      },
+      {
+        "id": 60008718877,
+        "name": "Black river auction - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 60035541612,
+        "name": "5th Avenue Auctioneers - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 59728016794,
+        "name": "Moss and Meadow Mercantile, LLC - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 60177649950,
+        "name": "Bargain Lane - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "daysSinceContact": 3
+      },
+      {
+        "id": 60083645072,
+        "name": "Blessed&HighlyFavord - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 3
+      },
+      {
+        "id": 60182338739,
+        "name": "Z's 2nd Chance - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 2
+      },
+      {
+        "id": 60108212740,
+        "name": "NICOLE SHERWOOD DECOR ESTATE - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 1
+      },
+      {
+        "id": 60058986008,
+        "name": "Bulldog Sales and Storage - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 1
+      },
+      {
+        "id": 60058973322,
+        "name": "Tri-State Hay Auctions, LLC - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60275595676,
+        "name": "Horizon Farm & Ranch Realty - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": -1
+      },
+      {
+        "id": 60275563894,
+        "name": "Your Online Auction Place LLC - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": -1
+      },
+      {
+        "id": 60273555124,
+        "name": "Echoes of a Dusty Key - New Seller",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": -1
+      }
+    ],
+    "zeroActivityWins": [],
+    "lostLast7": [
+      {
+        "id": 58951335822,
+        "name": "Canada medical & general couriers ltd - New Seller",
+        "daysInPipe": 33,
+        "numNotes": 5,
+        "closedate": "2026-05-11T13:20:59.668Z"
+      },
+      {
+        "id": 58986851904,
+        "name": "Reptile rescue of Wisconsin - New Seller",
+        "daysInPipe": 32,
+        "numNotes": 5,
+        "closedate": "2026-05-11T13:13:21.471Z"
+      }
+    ],
+    "createdQTDTotal": 135
+  }
+}

@@ -1,0 +1,1174 @@
+{
+  "results": [
+    {
+      "id": "63027683235",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-22T21:57:44.928Z",
+        "createdate": "2026-07-23T21:58:39.295Z",
+        "dealname": "CardConnect - Lestinsky Auctioneers LLC",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "20093",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T21:54:56.886Z",
+        "hs_object_id": "63027683235",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-23T21:58:39.295Z",
+      "updatedAt": "2026-08-06T21:54:56.886Z",
+      "archived": false
+    },
+    {
+      "id": "63027746661",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-22T21:59:01.473Z",
+        "createdate": "2026-07-23T22:00:06.905Z",
+        "dealname": "CardConnect - Three Creeks Auction",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "19992",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T06:36:24.121Z",
+        "hs_object_id": "63027746661",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-23T22:00:06.905Z",
+      "updatedAt": "2026-08-06T06:36:24.121Z",
+      "archived": false
+    },
+    {
+      "id": "63027811930",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-22T22:01:51.189Z",
+        "createdate": "2026-07-23T22:02:17.520Z",
+        "dealname": "CardConnect - A to Z and In Between Sales",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "16092",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-09T17:21:54.548Z",
+        "hs_object_id": "63027811930",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-23T22:02:17.520Z",
+      "updatedAt": "2026-08-09T17:21:54.548Z",
+      "archived": false
+    },
+    {
+      "id": "63083905458",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T14:40:54.487Z",
+        "createdate": "2026-07-24T19:04:42.746Z",
+        "dealname": "Card Connect - StillGoode, LLC",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "104115.47",
+        "expected_revenue": "104115.47",
+        "hs_lastmodifieddate": "2026-08-04T16:40:45.339Z",
+        "hs_object_id": "63083905458",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T19:04:42.746Z",
+      "updatedAt": "2026-08-04T16:40:45.339Z",
+      "archived": false
+    },
+    {
+      "id": "63053448281",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T14:56:32.243Z",
+        "createdate": "2026-07-24T14:57:39.849Z",
+        "dealname": "Shamrock Supply Company, Inc. - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-05T16:24:09.584Z",
+        "hs_object_id": "63053448281",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T14:57:39.849Z",
+      "updatedAt": "2026-08-05T16:24:09.584Z",
+      "archived": false
+    },
+    {
+      "id": "63053451811",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T16:36:57.935Z",
+        "createdate": "2026-07-24T16:37:18.454Z",
+        "dealname": "Patriot Auction Company - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T01:17:02.312Z",
+        "hs_object_id": "63053451811",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T16:37:18.454Z",
+      "updatedAt": "2026-08-14T01:17:02.312Z",
+      "archived": false
+    },
+    {
+      "id": "63083916444",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T18:50:11.670Z",
+        "createdate": "2026-07-24T18:50:34.992Z",
+        "dealname": "GP 7/24 - East Coast Auction House",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-12T17:40:21.161Z",
+        "hs_object_id": "63083916444",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T18:50:34.992Z",
+      "updatedAt": "2026-08-12T17:40:21.161Z",
+      "archived": false
+    },
+    {
+      "id": "63085021293",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T20:30:56.222Z",
+        "createdate": "2026-07-24T20:31:28.556Z",
+        "dealname": "DTF Liquidation Sales - GP- New Deal",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T18:58:49.082Z",
+        "hs_object_id": "63085021293",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T20:31:28.556Z",
+      "updatedAt": "2026-08-13T18:58:49.082Z",
+      "archived": false
+    },
+    {
+      "id": "63085083734",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T20:54:21.953Z",
+        "createdate": "2026-07-24T20:55:12.348Z",
+        "dealname": "The Cardverse - GP - New Deal",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-10T14:56:17.645Z",
+        "hs_object_id": "63085083734",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T20:55:12.348Z",
+      "updatedAt": "2026-08-10T14:56:17.645Z",
+      "archived": false
+    },
+    {
+      "id": "63087247126",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T21:13:22.839Z",
+        "createdate": "2026-07-24T21:15:36.627Z",
+        "dealname": "CardConnect - Grenadier Military Antiques",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "158239.82",
+        "expected_revenue": "158239.82",
+        "hs_lastmodifieddate": "2026-08-15T19:32:05.957Z",
+        "hs_object_id": "63087247126",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T21:15:36.627Z",
+      "updatedAt": "2026-08-15T19:32:05.957Z",
+      "archived": false
+    },
+    {
+      "id": "63125312353",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T21:38:51.006Z",
+        "createdate": "2026-07-24T21:40:08.258Z",
+        "dealname": "CardConnect - Cedar Valley Produce Auction",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "31381.25",
+        "expected_revenue": "31381.25",
+        "hs_lastmodifieddate": "2026-08-13T22:02:58.307Z",
+        "hs_object_id": "63125312353",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T21:40:08.258Z",
+      "updatedAt": "2026-08-13T22:02:58.307Z",
+      "archived": false
+    },
+    {
+      "id": "63125457020",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-26T15:30:10.489Z",
+        "createdate": "2026-07-27T15:31:49.931Z",
+        "dealname": "CardConnect - Epic Auctions",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "118135.24",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-04T16:24:07.095Z",
+        "hs_object_id": "63125457020",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T15:31:49.931Z",
+      "updatedAt": "2026-08-04T16:24:07.095Z",
+      "archived": false
+    },
+    {
+      "id": "63087345493",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-26T16:18:49.850Z",
+        "createdate": "2026-07-27T16:21:14.406Z",
+        "dealname": "CardConnect - Atlantic Auction Company",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "95551.2",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-05T16:24:45.481Z",
+        "hs_object_id": "63087345493",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T16:21:14.406Z",
+      "updatedAt": "2026-08-05T16:24:45.481Z",
+      "archived": false
+    },
+    {
+      "id": "63125290789",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-26T16:28:48.667Z",
+        "createdate": "2026-07-27T16:29:20.515Z",
+        "dealname": "CardConnect - Messersmith Auction Co.",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "59670.61",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-10T13:56:42.988Z",
+        "hs_object_id": "63125290789",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T16:29:20.515Z",
+      "updatedAt": "2026-08-10T13:56:42.988Z",
+      "archived": false
+    },
+    {
+      "id": "63125409209",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-26T16:38:28.117Z",
+        "createdate": "2026-07-27T16:39:06.426Z",
+        "dealname": "CardConnect - LL Auctions",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "39531.55",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T06:33:28.696Z",
+        "hs_object_id": "63125409209",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T16:39:06.426Z",
+      "updatedAt": "2026-08-06T06:33:28.696Z",
+      "archived": false
+    },
+    {
+      "id": "63186779823",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-26T21:30:28.912Z",
+        "createdate": "2026-07-27T21:31:20.204Z",
+        "dealname": "CardConnect - THE STEFFEN GROUP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "62733.44",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T20:57:18.200Z",
+        "hs_object_id": "63186779823",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T21:31:20.204Z",
+      "updatedAt": "2026-08-14T20:57:18.200Z",
+      "archived": false
+    },
+    {
+      "id": "63189502308",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-26T21:50:58.057Z",
+        "createdate": "2026-07-27T21:52:50.305Z",
+        "dealname": "CardConnect - Hiatt Auction",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "30830.79",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-09T19:38:51.714Z",
+        "hs_object_id": "63189502308",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T21:52:50.305Z",
+      "updatedAt": "2026-08-09T19:38:51.714Z",
+      "archived": false
+    },
+    {
+      "id": "63222870176",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T14:29:05.536Z",
+        "createdate": "2026-07-28T14:29:47.854Z",
+        "dealname": "CardConnect - The Oaks Of Montgomery Auctions, LLC",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "16675.17",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-12T20:55:20.050Z",
+        "hs_object_id": "63222870176",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T14:29:47.854Z",
+      "updatedAt": "2026-08-12T20:55:20.050Z",
+      "archived": false
+    },
+    {
+      "id": "63222870335",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T14:31:05.204Z",
+        "createdate": "2026-07-28T14:31:26.523Z",
+        "dealname": "CardConnect - Crawford Auction Service",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "24708.58",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-03T20:38:11.573Z",
+        "hs_object_id": "63222870335",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T14:31:26.523Z",
+      "updatedAt": "2026-08-03T20:38:11.573Z",
+      "archived": false
+    },
+    {
+      "id": "63222189922",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T14:33:45.853Z",
+        "createdate": "2026-07-28T14:41:29.150Z",
+        "dealname": "CardConnect - Nebraska Liquidations LLC",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "24708.58",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-03T20:38:03.170Z",
+        "hs_object_id": "63222189922",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T14:41:29.150Z",
+      "updatedAt": "2026-08-03T20:38:03.170Z",
+      "archived": false
+    },
+    {
+      "id": "63222314390",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T14:52:37.036Z",
+        "createdate": "2026-07-28T14:53:35.414Z",
+        "dealname": "CardConnect - Schulman Auction & Realty, LLC ",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "36050.59",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-05T16:25:29.109Z",
+        "hs_object_id": "63222314390",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T14:53:35.414Z",
+      "updatedAt": "2026-08-05T16:25:29.109Z",
+      "archived": false
+    },
+    {
+      "id": "63222872459",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T15:06:05.124Z",
+        "createdate": "2026-07-28T15:06:42.775Z",
+        "dealname": "CardConnect - Klaassen Realty & Auctions",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "49220.07",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T16:24:29.243Z",
+        "hs_object_id": "63222872459",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:06:42.775Z",
+      "updatedAt": "2026-08-13T16:24:29.243Z",
+      "archived": false
+    },
+    {
+      "id": "63222687068",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T15:07:26.877Z",
+        "createdate": "2026-07-28T15:08:17.359Z",
+        "dealname": "CardConnect - K.D. Smith Auctions",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "41328.25",
+        "expected_revenue": "41328.25",
+        "hs_lastmodifieddate": "2026-08-10T14:29:10.156Z",
+        "hs_object_id": "63222687068",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:08:17.359Z",
+      "updatedAt": "2026-08-10T14:29:10.156Z",
+      "archived": false
+    },
+    {
+      "id": "63222377590",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T15:08:44.851Z",
+        "createdate": "2026-07-28T15:14:19.976Z",
+        "dealname": "CardConnect - Leonard's ",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "24037.61",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T14:52:36.438Z",
+        "hs_object_id": "63222377590",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:14:19.976Z",
+      "updatedAt": "2026-08-15T14:52:36.438Z",
+      "archived": false
+    },
+    {
+      "id": "63222872659",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T15:08:46.612Z",
+        "createdate": "2026-07-28T15:09:27.571Z",
+        "dealname": "CardConnect - Bill Ramsey & Associates, LLC",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "54134.18",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T18:44:31.508Z",
+        "hs_object_id": "63222872659",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:09:27.571Z",
+      "updatedAt": "2026-08-13T18:44:31.508Z",
+      "archived": false
+    },
+    {
+      "id": "63222687777",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T15:16:23.835Z",
+        "createdate": "2026-07-28T15:17:46.725Z",
+        "dealname": "CardConnect - Duncan Auctioneers",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "76332.82",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T22:05:56.980Z",
+        "hs_object_id": "63222687777",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:17:46.725Z",
+      "updatedAt": "2026-08-13T22:05:56.980Z",
+      "archived": false
+    },
+    {
+      "id": "63222192462",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T15:19:09.131Z",
+        "createdate": "2026-07-28T15:19:28.329Z",
+        "dealname": "West Central Sales and Auction LLC",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "136745.4",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-10T18:43:38.236Z",
+        "hs_object_id": "63222192462",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:19:28.329Z",
+      "updatedAt": "2026-08-10T18:43:38.236Z",
+      "archived": false
+    },
+    {
+      "id": "63222378255",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T15:23:09.395Z",
+        "createdate": "2026-07-28T15:24:45.323Z",
+        "dealname": "Card Connect - United Country Jelliff Auction Group ",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "23378.21",
+        "expected_revenue": "23378.21",
+        "hs_lastmodifieddate": "2026-08-10T14:29:11.233Z",
+        "hs_object_id": "63222378255",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:24:45.323Z",
+      "updatedAt": "2026-08-10T14:29:11.233Z",
+      "archived": false
+    },
+    {
+      "id": "63222192983",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T15:26:57.163Z",
+        "createdate": "2026-07-28T15:27:46.763Z",
+        "dealname": "Card Connect - Lulich Auction & Reality",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "18857.05",
+        "expected_revenue": "18857.05",
+        "hs_lastmodifieddate": "2026-08-04T16:31:31.053Z",
+        "hs_object_id": "63222192983",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:27:46.763Z",
+      "updatedAt": "2026-08-04T16:31:31.053Z",
+      "archived": false
+    },
+    {
+      "id": "63222754976",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T18:51:42.419Z",
+        "createdate": "2026-07-28T18:52:31.569Z",
+        "dealname": "CardConnect - Carolina Auction House, LLC",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "19185.56",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-10T09:22:37.284Z",
+        "hs_object_id": "63222754976",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T18:52:31.569Z",
+      "updatedAt": "2026-08-10T09:22:37.284Z",
+      "archived": false
+    },
+    {
+      "id": "63222263916",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T19:06:06.026Z",
+        "createdate": "2026-07-28T19:06:55.522Z",
+        "dealname": "CardConnect - Entz Auction & Realty",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "17796.13",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T16:52:27.758Z",
+        "hs_object_id": "63222263916",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T19:06:55.522Z",
+      "updatedAt": "2026-08-06T16:52:27.758Z",
+      "archived": false
+    },
+    {
+      "id": "63222141595",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T21:15:31.904Z",
+        "createdate": "2026-07-28T21:16:04.413Z",
+        "dealname": "CardConnect - Custom Auction Service",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "31009.58",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-03T20:37:20.498Z",
+        "hs_object_id": "63222141595",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T21:16:04.413Z",
+      "updatedAt": "2026-08-03T20:37:20.498Z",
+      "archived": false
+    },
+    {
+      "id": "63222331488",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T21:16:13.285Z",
+        "createdate": "2026-07-28T21:17:03.474Z",
+        "dealname": "CardConnect - Island Auction Company",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "26407.92",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-03T20:37:07.847Z",
+        "hs_object_id": "63222331488",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T21:17:03.474Z",
+      "updatedAt": "2026-08-03T20:37:07.847Z",
+      "archived": false
+    },
+    {
+      "id": "63222658483",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-29T15:17:12.960Z",
+        "createdate": "2026-07-30T15:20:18.848Z",
+        "dealname": "Rare Find Estate Sales - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-13T18:50:40.627Z",
+        "hs_object_id": "63222658483",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-30T15:20:18.848Z",
+      "updatedAt": "2026-08-13T18:50:40.627Z",
+      "archived": false
+    },
+    {
+      "id": "63360957596",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-30T21:06:01.039Z",
+        "createdate": "2026-07-31T21:06:48.252Z",
+        "dealname": "GP 7/31 - Iron Crow Antiques Estate Liquidations",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:53:56.619Z",
+        "hs_object_id": "63360957596",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-31T21:06:48.252Z",
+      "updatedAt": "2026-08-14T19:53:56.619Z",
+      "archived": false
+    },
+    {
+      "id": "63125449848",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T12:55:39.060Z",
+        "createdate": "2026-07-27T12:56:19.885Z",
+        "dealname": "CardConnect - Elite Collectibles",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "135019",
+        "expected_revenue": "135019",
+        "hs_lastmodifieddate": "2026-08-07T17:18:50.683Z",
+        "hs_object_id": "63125449848",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T12:56:19.885Z",
+      "updatedAt": "2026-08-07T17:18:50.683Z",
+      "archived": false
+    },
+    {
+      "id": "63361097010",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T13:55:20.628Z",
+        "createdate": "2026-08-03T13:56:02.132Z",
+        "dealname": "Robinson Auction Service - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "28641.51",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-07T01:27:24.786Z",
+        "hs_object_id": "63361097010",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-03T13:56:02.132Z",
+      "updatedAt": "2026-08-07T01:27:24.786Z",
+      "archived": false
+    },
+    {
+      "id": "63361159085",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T13:59:02.146Z",
+        "createdate": "2026-08-03T13:59:41.102Z",
+        "dealname": "555 Auctions - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "28488.42",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-10T14:29:57.279Z",
+        "hs_object_id": "63361159085",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-03T13:59:41.102Z",
+      "updatedAt": "2026-08-10T14:29:57.279Z",
+      "archived": false
+    },
+    {
+      "id": "63361717890",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T14:01:38.574Z",
+        "createdate": "2026-08-03T14:01:57.928Z",
+        "dealname": "Ball Auction Service - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "23755.07",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-11T16:31:40.894Z",
+        "hs_object_id": "63361717890",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-03T14:01:57.928Z",
+      "updatedAt": "2026-08-11T16:31:40.894Z",
+      "archived": false
+    },
+    {
+      "id": "63361718041",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T14:03:51.474Z",
+        "createdate": "2026-08-03T14:04:12.728Z",
+        "dealname": "Coastal Edge Auction Emporium - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "22761.83",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T17:05:26.302Z",
+        "hs_object_id": "63361718041",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-03T14:04:12.728Z",
+      "updatedAt": "2026-08-14T17:05:26.302Z",
+      "archived": false
+    },
+    {
+      "id": "63361159482",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T14:07:23.840Z",
+        "createdate": "2026-08-03T14:07:50.165Z",
+        "dealname": "Gigi's, Inc. - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "18977.53",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-07T01:27:24.786Z",
+        "hs_object_id": "63361159482",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-03T14:07:50.165Z",
+      "updatedAt": "2026-08-07T01:27:24.786Z",
+      "archived": false
+    },
+    {
+      "id": "63361159584",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T14:10:20.837Z",
+        "createdate": "2026-08-03T14:10:56.084Z",
+        "dealname": "Larry Otten Auctioneers LLC - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "18102.59",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T23:21:38.474Z",
+        "hs_object_id": "63361159584",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-03T14:10:56.084Z",
+      "updatedAt": "2026-08-14T23:21:38.474Z",
+      "archived": false
+    },
+    {
+      "id": "63222379319",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T15:46:33.686Z",
+        "createdate": "2026-07-28T15:47:54.495Z",
+        "dealname": "Johnson Auction Service - GP (CardConnect Lead)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "98995.95",
+        "expected_revenue": "98995.95",
+        "hs_lastmodifieddate": "2026-08-08T19:14:36.595Z",
+        "hs_object_id": "63222379319",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:47:54.495Z",
+      "updatedAt": "2026-08-08T19:14:36.595Z",
+      "archived": false
+    },
+    {
+      "id": "63222875045",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T15:55:27.397Z",
+        "createdate": "2026-07-28T15:56:27.230Z",
+        "dealname": "RAES AUCTION AND ESTATES - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "108531.48",
+        "expected_revenue": "108531.48",
+        "hs_lastmodifieddate": "2026-08-15T15:03:56.556Z",
+        "hs_object_id": "63222875045",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T15:56:27.230Z",
+      "updatedAt": "2026-08-15T15:03:56.556Z",
+      "archived": false
+    },
+    {
+      "id": "63222379827",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T15:59:36.621Z",
+        "createdate": "2026-07-28T16:00:09.666Z",
+        "dealname": "Gardners auction service - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "54479.67",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-08T19:13:42.865Z",
+        "hs_object_id": "63222379827",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T16:00:09.666Z",
+      "updatedAt": "2026-08-08T19:13:42.865Z",
+      "archived": false
+    },
+    {
+      "id": "63222880104",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T17:51:28.361Z",
+        "createdate": "2026-07-28T17:52:12.889Z",
+        "dealname": "Aasness Auctioneers - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "53855.45",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-10T23:58:02.578Z",
+        "hs_object_id": "63222880104",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T17:52:12.889Z",
+      "updatedAt": "2026-08-10T23:58:02.578Z",
+      "archived": false
+    },
+    {
+      "id": "63222752784",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T17:55:44.120Z",
+        "createdate": "2026-07-28T17:57:25.803Z",
+        "dealname": "Burns Auction Service - GP (CardConnect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "38193.7",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-10T09:20:36.166Z",
+        "hs_object_id": "63222752784",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T17:57:25.803Z",
+      "updatedAt": "2026-08-10T09:20:36.166Z",
+      "archived": false
+    },
+    {
+      "id": "63222819356",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T20:02:57.901Z",
+        "createdate": "2026-07-28T20:03:49.066Z",
+        "dealname": "D&C Auctions LLC - GP (Card Connect)",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "36907.07",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:35:13.328Z",
+        "hs_object_id": "63222819356",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T20:03:49.066Z",
+      "updatedAt": "2026-08-14T19:35:13.328Z",
+      "archived": false
+    },
+    {
+      "id": "63084834631",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T20:14:45.627Z",
+        "createdate": "2026-07-24T20:15:05.401Z",
+        "dealname": "Elite Collectibles - GP Conversion CC",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "135019",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T16:35:56.638Z",
+        "hs_object_id": "63084834631",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T20:15:05.401Z",
+      "updatedAt": "2026-08-06T16:35:56.638Z",
+      "archived": false
+    },
+    {
+      "id": "63084896527",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T20:16:40.058Z",
+        "createdate": "2026-07-24T20:17:36.994Z",
+        "dealname": "CardConnect - Fountain City Auction",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "78481",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T13:07:51.485Z",
+        "hs_object_id": "63084896527",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T20:17:36.994Z",
+      "updatedAt": "2026-08-06T13:07:51.485Z",
+      "archived": false
+    },
+    {
+      "id": "61764777045",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T21:29:03.401Z",
+        "createdate": "2026-06-29T19:25:42.850Z",
+        "dealname": "Houghton Auction Service - New Deal",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "300000",
+        "expected_revenue": "300000",
+        "hs_lastmodifieddate": "2026-08-07T15:33:02.715Z",
+        "hs_object_id": "61764777045",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-29T19:25:42.850Z",
+      "updatedAt": "2026-08-07T15:33:02.715Z",
+      "archived": false
+    },
+    {
+      "id": "63189378457",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T21:40:32.842Z",
+        "createdate": "2026-07-27T21:41:10.277Z",
+        "dealname": "CardConnect - Wise Owl Auctions of La Crosse",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "40470.74",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-10T14:34:21.180Z",
+        "hs_object_id": "63189378457",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T21:41:10.277Z",
+      "updatedAt": "2026-08-10T14:34:21.180Z",
+      "archived": false
+    },
+    {
+      "id": "63186842476",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T21:49:06.836Z",
+        "createdate": "2026-07-27T21:49:35.383Z",
+        "dealname": "CardConnect - Machinery Auctioneers",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "49520.92",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T02:02:46.971Z",
+        "hs_object_id": "63186842476",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T21:49:35.383Z",
+      "updatedAt": "2026-08-06T02:02:46.971Z",
+      "archived": false
+    },
+    {
+      "id": "63676953228",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-01T18:01:15.668Z",
+        "createdate": "2026-08-10T18:01:37.056Z",
+        "dealname": "A and A Auction Co LLC - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "8000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-11T16:40:27.064Z",
+        "hs_object_id": "63676953228",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-10T18:01:37.056Z",
+      "updatedAt": "2026-08-11T16:40:27.064Z",
+      "archived": false
+    },
+    {
+      "id": "63436316269",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-03T19:30:52.088Z",
+        "createdate": "2026-08-04T19:32:33.775Z",
+        "dealname": "Overstock Liquidation - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "100000",
+        "expected_revenue": "100000",
+        "hs_lastmodifieddate": "2026-08-15T14:52:01.950Z",
+        "hs_object_id": "63436316269",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-04T19:32:33.775Z",
+      "updatedAt": "2026-08-15T14:52:01.950Z",
+      "archived": false
+    },
+    {
+      "id": "63436376380",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-03T21:49:10.301Z",
+        "createdate": "2026-08-04T21:50:26.182Z",
+        "dealname": "CardConnect - Hash Auctions",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "83383",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-05T16:24:36.564Z",
+        "hs_object_id": "63436376380",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-04T21:50:26.182Z",
+      "updatedAt": "2026-08-05T16:24:36.564Z",
+      "archived": false
+    },
+    {
+      "id": "63433905178",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-04T17:11:07.274Z",
+        "createdate": "2026-08-05T17:11:39.272Z",
+        "dealname": "Butler Supply Group - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "250000",
+        "expected_revenue": "250000",
+        "hs_lastmodifieddate": "2026-08-13T16:24:20.118Z",
+        "hs_object_id": "63433905178",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-05T17:11:39.272Z",
+      "updatedAt": "2026-08-13T16:24:20.118Z",
+      "archived": false
+    },
+    {
+      "id": "63433915926",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-04T21:39:06.216Z",
+        "createdate": "2026-08-05T21:39:33.646Z",
+        "dealname": "TRENDNSAVE INC - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-15T15:04:11.945Z",
+        "hs_object_id": "63433915926",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-05T21:39:33.646Z",
+      "updatedAt": "2026-08-15T15:04:11.945Z",
+      "archived": false
+    },
+    {
+      "id": "63436775459",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-05T20:47:24.349Z",
+        "createdate": "2026-08-06T20:48:20.215Z",
+        "dealname": "EWA Revival Auctions - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "40000",
+        "expected_revenue": "40000",
+        "hs_lastmodifieddate": "2026-08-14T21:06:10.006Z",
+        "hs_object_id": "63436775459",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-06T20:48:20.215Z",
+      "updatedAt": "2026-08-14T21:06:10.006Z",
+      "archived": false
+    },
+    {
+      "id": "63513990055",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-06T15:42:15.673Z",
+        "createdate": "2026-08-07T15:42:41.234Z",
+        "dealname": "Hamilton Imports - GP - New Deal",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-15T15:03:24.641Z",
+        "hs_object_id": "63513990055",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-07T15:42:41.234Z",
+      "updatedAt": "2026-08-15T15:03:24.641Z",
+      "archived": false
+    },
+    {
+      "id": "63513993856",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-06T16:15:49.261Z",
+        "createdate": "2026-08-07T16:17:38.154Z",
+        "dealname": "Land Resource Group LLC - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "100000",
+        "hs_lastmodifieddate": "2026-08-15T15:04:18.890Z",
+        "hs_object_id": "63513993856",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-07T16:17:38.154Z",
+      "updatedAt": "2026-08-15T15:04:18.890Z",
+      "archived": false
+    },
+    {
+      "id": "63834622720",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-12T18:07:43.568Z",
+        "createdate": "2026-08-13T18:08:15.196Z",
+        "dealname": "Diamond B Auctions - GP",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:52:10.548Z",
+        "hs_object_id": "63834622720",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-13T18:08:15.196Z",
+      "updatedAt": "2026-08-14T19:52:10.548Z",
+      "archived": false
+    },
+    {
+      "id": "63925370752",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-13T21:52:05.825Z",
+        "createdate": "2026-08-14T21:52:46.650Z",
+        "dealname": "Joe's Sports Cards - GP - New Deal",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T15:04:13.296Z",
+        "hs_object_id": "63925370752",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-14T21:52:46.650Z",
+      "updatedAt": "2026-08-15T15:04:13.296Z",
+      "archived": false
+    },
+    {
+      "id": "63084835885",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-26T20:53:59.879Z",
+        "createdate": "2026-07-24T20:54:21.540Z",
+        "dealname": "CardConnect - Kraft Auction Service",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "1250624.12",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T01:24:13.479Z",
+        "hs_object_id": "63084835885",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T20:54:21.540Z",
+      "updatedAt": "2026-08-13T01:24:13.479Z",
+      "archived": false
+    },
+    {
+      "id": "63085145459",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-26T20:56:30.726Z",
+        "createdate": "2026-07-24T20:56:41.188Z",
+        "dealname": "CardConnect - Edinburg Auction Sales Inc",
+        "dealstage": "1052383395",
+        "estimated_monthly_credit_card_volume": "282943.44",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T01:24:13.479Z",
+        "hs_object_id": "63085145459",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T20:56:41.188Z",
+      "updatedAt": "2026-08-13T01:24:13.479Z",
+      "archived": false
+    }
+  ]
+}

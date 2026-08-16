@@ -1,0 +1,9 @@
+{
+  "name": "auctioneer-solutions-tree",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync-knowledge": "node scripts/sync-knowledge.mjs",
+    "split-mirror": "node scripts/split-from-index.mjs"
+  }
+}

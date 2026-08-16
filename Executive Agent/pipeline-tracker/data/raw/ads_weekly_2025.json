@@ -1,0 +1,20 @@
+{
+  "source": "warehouse fact.charge_item, 2025 Q3 Sun–Sat weeks starting 2025-06-29",
+  "pulledAt": "2026-08-14",
+  "unit": "USD (ci.net_cents/100)",
+  "weeks": [
+    { "week": 1, "featured": 93251, "fixed": 24710 },
+    { "week": 2, "featured": 99596, "fixed": 26650 },
+    { "week": 3, "featured": 73622, "fixed": 27035 },
+    { "week": 4, "featured": 107938, "fixed": 32235 },
+    { "week": 5, "featured": 122889, "fixed": 29315 },
+    { "week": 6, "featured": 85900, "fixed": 28305 },
+    { "week": 7, "featured": 93574, "fixed": 33795 },
+    { "week": 8, "featured": 84157, "fixed": 31825 },
+    { "week": 9, "featured": 81095, "fixed": 32445 },
+    { "week": 10, "featured": 92567, "fixed": 42170 },
+    { "week": 11, "featured": 108321, "fixed": 34715 },
+    { "week": 12, "featured": 88371, "fixed": 36750 },
+    { "week": 13, "featured": 93634, "fixed": 34785 }
+  ]
+}

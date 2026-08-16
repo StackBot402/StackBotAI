@@ -1,0 +1,13 @@
+{
+  "name": "monthly-commission-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monthly sales-rep commission report builder (402 Ventures / HiBid). Warehouse cache -> Node/exceljs renderer.",
+  "main": "src/build_report.js",
+  "scripts": {
+    "build": "node src/build_report.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_comment": "Q3 Summary targets in $k. GMV QTD/pipeline come from New Seller expected_revenue (Gross Merchandise Volume), not Payments MPV. $10m GMV = 10000 in $k.",
+  "gmvWonK": null,
+  "gmvTargetK": 10000,
+  "featuredTargetK": 1196,
+  "fixedTargetK": 580
+}

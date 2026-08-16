@@ -1,0 +1,1809 @@
+{
+  "results": [
+    {
+      "id": "39628927513",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-10T04:00:00Z",
+        "createdate": "2024-10-10T19:25:36Z",
+        "dealname": "TRYING GPAY AGAIN",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.038Z",
+        "hs_object_id": "39628927513",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-10T19:25:36Z",
+      "updatedAt": "2026-07-02T16:00:01.038Z",
+      "archived": false
+    },
+    {
+      "id": "39631803972",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-11T04:00:00Z",
+        "createdate": "2024-10-11T16:29:58Z",
+        "dealname": "GPAY TALK",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.311Z",
+        "hs_object_id": "39631803972",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-11T16:29:58Z",
+      "updatedAt": "2026-07-02T16:00:01.311Z",
+      "archived": false
+    },
+    {
+      "id": "39627984162",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-14T04:00:00Z",
+        "createdate": "2024-10-14T16:53:21Z",
+        "dealname": "Smart Source Missouri City",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-15T01:59:30.557Z",
+        "hs_object_id": "39627984162",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-14T16:53:21Z",
+      "updatedAt": "2026-07-15T01:59:30.557Z",
+      "archived": false
+    },
+    {
+      "id": "39628434956",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-16T04:00:00Z",
+        "createdate": "2024-10-16T20:36:06Z",
+        "dealname": "GPAY TALK",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.333Z",
+        "hs_object_id": "39628434956",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-16T20:36:06Z",
+      "updatedAt": "2026-07-02T16:00:02.333Z",
+      "archived": false
+    },
+    {
+      "id": "39624946072",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-23T04:00:00Z",
+        "createdate": "2024-10-23T16:49:31Z",
+        "dealname": "GPAY CALL",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.856Z",
+        "hs_object_id": "39624946072",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-23T16:49:31Z",
+      "updatedAt": "2026-07-02T16:00:02.856Z",
+      "archived": false
+    },
+    {
+      "id": "39628389274",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-23T04:00:00Z",
+        "createdate": "2024-10-23T20:07:26Z",
+        "dealname": "GPAY CALL",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-07T13:17:17.142Z",
+        "hs_object_id": "39628389274",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-23T20:07:26Z",
+      "updatedAt": "2026-08-07T13:17:17.142Z",
+      "archived": false
+    },
+    {
+      "id": "39622181521",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-24T04:00:00Z",
+        "createdate": "2024-10-23T19:04:36Z",
+        "dealname": "gpay call",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-07T18:00:02.480Z",
+        "hs_object_id": "39622181521",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-23T19:04:36Z",
+      "updatedAt": "2026-08-07T18:00:02.480Z",
+      "archived": false
+    },
+    {
+      "id": "39624477445",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-25T04:00:00Z",
+        "createdate": "2024-10-04T16:47:53Z",
+        "dealname": "GPAY - Onboard - AW",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.459Z",
+        "hs_object_id": "39624477445",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-04T16:47:53Z",
+      "updatedAt": "2026-07-02T16:00:01.459Z",
+      "archived": false
+    },
+    {
+      "id": "39624139661",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-31T04:00:00Z",
+        "createdate": "2024-10-05T15:30:21Z",
+        "dealname": "Rocco Caputa",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.228Z",
+        "hs_object_id": "39624139661",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-05T15:30:21Z",
+      "updatedAt": "2026-07-02T16:00:01.228Z",
+      "archived": false
+    },
+    {
+      "id": "39624629310",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-31T04:00:00Z",
+        "createdate": "2024-10-09T16:02:16Z",
+        "dealname": "Rocco Caputa",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.005Z",
+        "hs_object_id": "39624629310",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-09T16:02:16Z",
+      "updatedAt": "2026-07-02T16:00:00.005Z",
+      "archived": false
+    },
+    {
+      "id": "39628015676",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-31T04:00:00Z",
+        "createdate": "2024-10-02T16:14:49Z",
+        "dealname": "GPAY TALK",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.407Z",
+        "hs_object_id": "39628015676",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-02T16:14:49Z",
+      "updatedAt": "2026-07-02T16:00:00.407Z",
+      "archived": false
+    },
+    {
+      "id": "39628178538",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-31T04:00:00Z",
+        "createdate": "2024-10-17T16:06:07Z",
+        "dealname": "Global Payments TO Sent",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.016Z",
+        "hs_object_id": "39628178538",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-17T16:06:07Z",
+      "updatedAt": "2026-07-02T16:00:02.016Z",
+      "archived": false
+    },
+    {
+      "id": "39628185124",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-31T04:00:00Z",
+        "createdate": "2024-10-18T16:15:45Z",
+        "dealname": "Global Payments TO Sent",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.143Z",
+        "hs_object_id": "39628185124",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-18T16:15:45Z",
+      "updatedAt": "2026-07-02T16:00:01.143Z",
+      "archived": false
+    },
+    {
+      "id": "39628407462",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-31T04:00:00Z",
+        "createdate": "2024-10-02T14:18:44Z",
+        "dealname": "Former MLB Pitcher's Cards",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-20T08:09:15.283Z",
+        "hs_object_id": "39628407462",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-02T14:18:44Z",
+      "updatedAt": "2026-07-20T08:09:15.283Z",
+      "archived": false
+    },
+    {
+      "id": "39628596036",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-31T04:00:00Z",
+        "createdate": "2024-10-02T19:53:21Z",
+        "dealname": "Gpay talk",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-31T12:12:19.480Z",
+        "hs_object_id": "39628596036",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-02T19:53:21Z",
+      "updatedAt": "2026-07-31T12:12:19.480Z",
+      "archived": false
+    },
+    {
+      "id": "39631427749",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-10-31T04:00:00Z",
+        "createdate": "2024-11-07T19:32:50Z",
+        "dealname": "Global Payments TO Sent",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T12:13:43.681Z",
+        "hs_object_id": "39631427749",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-07T19:32:50Z",
+      "updatedAt": "2026-08-13T12:13:43.681Z",
+      "archived": false
+    },
+    {
+      "id": "39631343690",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-01T04:00:00Z",
+        "createdate": "2024-10-01T21:23:24Z",
+        "dealname": "Detanya Morris - GP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.019Z",
+        "hs_object_id": "39631343690",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-01T21:23:24Z",
+      "updatedAt": "2026-07-02T16:00:01.019Z",
+      "archived": false
+    },
+    {
+      "id": "39627904061",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-04T05:00:00Z",
+        "createdate": "2024-11-04T17:35:48Z",
+        "dealname": "Global Payments",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.191Z",
+        "hs_object_id": "39627904061",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-04T17:35:48Z",
+      "updatedAt": "2026-07-02T16:00:00.191Z",
+      "archived": false
+    },
+    {
+      "id": "39622181524",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-05T05:00:00Z",
+        "createdate": "2024-11-05T18:40:17Z",
+        "dealname": "Global Payments",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.653Z",
+        "hs_object_id": "39622181524",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-05T18:40:17Z",
+      "updatedAt": "2026-07-02T16:00:00.653Z",
+      "archived": false
+    },
+    {
+      "id": "39628206627",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-07T05:00:00Z",
+        "createdate": "2024-11-07T16:53:26Z",
+        "dealname": "GPAY CALL",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.048Z",
+        "hs_object_id": "39628206627",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-07T16:53:26Z",
+      "updatedAt": "2026-07-02T16:00:01.048Z",
+      "archived": false
+    },
+    {
+      "id": "39628435726",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-07T05:00:00Z",
+        "createdate": "2024-11-07T19:50:43Z",
+        "dealname": "GPAY TALK",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-04T17:19:56.409Z",
+        "hs_object_id": "39628435726",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-07T19:50:43Z",
+      "updatedAt": "2026-08-04T17:19:56.409Z",
+      "archived": false
+    },
+    {
+      "id": "39625886555",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-15T05:00:00Z",
+        "createdate": "2024-10-15T14:33:17Z",
+        "dealname": "GP TO SUBMITTED - Kira",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.222Z",
+        "hs_object_id": "39625886555",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-15T14:33:17Z",
+      "updatedAt": "2026-07-02T16:00:02.222Z",
+      "archived": false
+    },
+    {
+      "id": "39627896977",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-15T05:00:00Z",
+        "createdate": "2024-11-13T19:29:32Z",
+        "dealname": "Angelique Twohig",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.329Z",
+        "hs_object_id": "39627896977",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-13T19:29:32Z",
+      "updatedAt": "2026-07-02T16:00:00.329Z",
+      "archived": false
+    },
+    {
+      "id": "39627545862",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-21T05:00:00Z",
+        "createdate": "2024-10-21T14:08:30Z",
+        "dealname": "Zoka Online Auction",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.401Z",
+        "hs_object_id": "39627545862",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-21T14:08:30Z",
+      "updatedAt": "2026-07-02T16:00:00.401Z",
+      "archived": false
+    },
+    {
+      "id": "39628927840",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-22T05:00:00Z",
+        "createdate": "2024-11-22T22:24:16Z",
+        "dealname": "GPAY TALK",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.653Z",
+        "hs_object_id": "39628927840",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-22T22:24:16Z",
+      "updatedAt": "2026-07-02T16:00:00.653Z",
+      "archived": false
+    },
+    {
+      "id": "39631343967",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-22T05:00:00Z",
+        "createdate": "2024-11-22T15:45:51Z",
+        "dealname": "GPAY TALK",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.189Z",
+        "hs_object_id": "39631343967",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-22T15:45:51Z",
+      "updatedAt": "2026-07-02T16:00:00.189Z",
+      "archived": false
+    },
+    {
+      "id": "39621354606",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-25T05:00:00Z",
+        "createdate": "2024-11-25T16:24:35Z",
+        "dealname": "GPAY TALK",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.697Z",
+        "hs_object_id": "39621354606",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-25T16:24:35Z",
+      "updatedAt": "2026-07-02T16:00:00.697Z",
+      "archived": false
+    },
+    {
+      "id": "39631752541",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-27T05:00:00Z",
+        "createdate": "2024-10-23T14:25:08Z",
+        "dealname": "Global Payment Integration",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-14T21:18:10.627Z",
+        "hs_object_id": "39631752541",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-23T14:25:08Z",
+      "updatedAt": "2026-07-14T21:18:10.627Z",
+      "archived": false
+    },
+    {
+      "id": "39627996542",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-11-29T05:00:00Z",
+        "createdate": "2024-11-20T18:15:43Z",
+        "dealname": "Rocco Caputa",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-09T02:54:02.396Z",
+        "hs_object_id": "39627996542",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-20T18:15:43Z",
+      "updatedAt": "2026-07-09T02:54:02.396Z",
+      "archived": false
+    },
+    {
+      "id": "39627984397",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-03T05:00:00Z",
+        "createdate": "2024-12-03T14:37:22Z",
+        "dealname": "GPAY",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.291Z",
+        "hs_object_id": "39627984397",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-03T14:37:22Z",
+      "updatedAt": "2026-07-02T16:00:01.291Z",
+      "archived": false
+    },
+    {
+      "id": "39631752855",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-05T05:00:00Z",
+        "createdate": "2024-12-06T01:41:52Z",
+        "dealname": "GPAY",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.150Z",
+        "hs_object_id": "39631752855",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-06T01:41:52Z",
+      "updatedAt": "2026-07-02T16:00:01.150Z",
+      "archived": false
+    },
+    {
+      "id": "39628596512",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-10T05:00:00Z",
+        "createdate": "2024-12-10T17:48:13Z",
+        "dealname": "Global Payments TO Sent",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.058Z",
+        "hs_object_id": "39628596512",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-10T17:48:13Z",
+      "updatedAt": "2026-07-02T16:00:00.058Z",
+      "archived": false
+    },
+    {
+      "id": "39631378333",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-11T05:00:00Z",
+        "createdate": "2024-12-11T20:30:18Z",
+        "dealname": "Global payments",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.630Z",
+        "hs_object_id": "39631378333",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-11T20:30:18Z",
+      "updatedAt": "2026-07-02T16:00:02.630Z",
+      "archived": false
+    },
+    {
+      "id": "39625568334",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-13T05:00:00Z",
+        "createdate": "2024-11-22T15:55:30Z",
+        "dealname": "Rocco Caputa",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.106Z",
+        "hs_object_id": "39625568334",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-22T15:55:30Z",
+      "updatedAt": "2026-07-02T16:00:01.106Z",
+      "archived": false
+    },
+    {
+      "id": "39628427029",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-19T05:00:00Z",
+        "createdate": "2024-12-17T19:34:11Z",
+        "dealname": "GPAY Onboard",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.478Z",
+        "hs_object_id": "39628427029",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-17T19:34:11Z",
+      "updatedAt": "2026-07-02T16:00:02.478Z",
+      "archived": false
+    },
+    {
+      "id": "39630247011",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-23T05:00:00Z",
+        "createdate": "2024-12-23T20:43:13Z",
+        "dealname": "GP - Lake Like Treasures",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.844Z",
+        "hs_object_id": "39630247011",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-23T20:43:13Z",
+      "updatedAt": "2026-07-02T16:00:02.844Z",
+      "archived": false
+    },
+    {
+      "id": "39628926903",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-31T05:00:00Z",
+        "createdate": "2024-09-26T16:46:47Z",
+        "dealname": "Gp Top 200",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": "292344",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-09T01:17:04.700Z",
+        "hs_object_id": "39628926903",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-09-26T16:46:47Z",
+      "updatedAt": "2026-07-09T01:17:04.700Z",
+      "archived": false
+    },
+    {
+      "id": "39631752273",
+      "properties": {
+        "amount": null,
+        "closedate": "2024-12-31T05:00:00Z",
+        "createdate": "2024-09-26T16:46:47Z",
+        "dealname": "Gp Top 200",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "131274",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-18T01:44:12.375Z",
+        "hs_object_id": "39631752273",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-09-26T16:46:47Z",
+      "updatedAt": "2026-07-18T01:44:12.375Z",
+      "archived": false
+    },
+    {
+      "id": "39631415554",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-01T05:00:00Z",
+        "createdate": "2024-10-15T14:31:55Z",
+        "dealname": "GP TO SUBMITTED",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.949Z",
+        "hs_object_id": "39631415554",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-10-15T14:31:55Z",
+      "updatedAt": "2026-07-02T16:00:01.949Z",
+      "archived": false
+    },
+    {
+      "id": "39627984210",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-05T05:00:00Z",
+        "createdate": "2024-11-12T15:20:20Z",
+        "dealname": "GP TO SUBMITTED - Kira",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T15:59:59.972Z",
+        "hs_object_id": "39627984210",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-12T15:20:20Z",
+      "updatedAt": "2026-07-02T15:59:59.972Z",
+      "archived": false
+    },
+    {
+      "id": "39631369294",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-05T05:00:00Z",
+        "createdate": "2024-11-05T22:42:49Z",
+        "dealname": "GP TO SUBMITTED - Kira",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.918Z",
+        "hs_object_id": "39631369294",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-11-05T22:42:49Z",
+      "updatedAt": "2026-07-02T16:00:02.918Z",
+      "archived": false
+    },
+    {
+      "id": "39628179552",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-09T05:00:00Z",
+        "createdate": "2024-12-23T20:32:49Z",
+        "dealname": "Global Payments Engagement",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.065Z",
+        "hs_object_id": "39628179552",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-23T20:32:49Z",
+      "updatedAt": "2026-07-02T16:00:01.065Z",
+      "archived": false
+    },
+    {
+      "id": "39630247311",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-16T05:00:00Z",
+        "createdate": "2025-01-16T20:41:57Z",
+        "dealname": "adding ach",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T15:59:59.686Z",
+        "hs_object_id": "39630247311",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-16T20:41:57Z",
+      "updatedAt": "2026-07-02T15:59:59.686Z",
+      "archived": false
+    },
+    {
+      "id": "39631399252",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-17T05:00:00Z",
+        "createdate": "2025-01-17T21:15:52Z",
+        "dealname": "GP call",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-15T06:45:15.436Z",
+        "hs_object_id": "39631399252",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-17T21:15:52Z",
+      "updatedAt": "2026-07-15T06:45:15.436Z",
+      "archived": false
+    },
+    {
+      "id": "39628762458",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-22T05:00:00Z",
+        "createdate": "2025-01-22T17:10:42Z",
+        "dealname": "GP - Doerr Auction & Realty",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.162Z",
+        "hs_object_id": "39628762458",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-22T17:10:42Z",
+      "updatedAt": "2026-07-02T16:00:00.162Z",
+      "archived": false
+    },
+    {
+      "id": "39631361610",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-27T05:00:00Z",
+        "createdate": "2025-01-27T19:41:59Z",
+        "dealname": "Global Payments",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:03.093Z",
+        "hs_object_id": "39631361610",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-27T19:41:59Z",
+      "updatedAt": "2026-07-02T16:00:03.093Z",
+      "archived": false
+    },
+    {
+      "id": "39627936693",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-30T05:00:00Z",
+        "createdate": "2024-12-30T15:58:01Z",
+        "dealname": "Lovelace Auctions",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.176Z",
+        "hs_object_id": "39627936693",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-30T15:58:01Z",
+      "updatedAt": "2026-07-02T16:00:01.176Z",
+      "archived": false
+    },
+    {
+      "id": "39631579210",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-30T05:00:00Z",
+        "createdate": "2024-12-20T19:15:22Z",
+        "dealname": "GP TO SUBMITTED",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-16T13:05:35.777Z",
+        "hs_object_id": "39631579210",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-20T19:15:22Z",
+      "updatedAt": "2026-08-16T13:05:35.777Z",
+      "archived": false
+    },
+    {
+      "id": "39621195604",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-31T05:00:00Z",
+        "createdate": "2025-01-23T17:32:58Z",
+        "dealname": "Linda Gaugh",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-16T00:47:30.782Z",
+        "hs_object_id": "39621195604",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-23T17:32:58Z",
+      "updatedAt": "2026-07-16T00:47:30.782Z",
+      "archived": false
+    },
+    {
+      "id": "39628024663",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-31T05:00:00Z",
+        "createdate": "2024-12-30T17:42:58Z",
+        "dealname": "Asset Renew",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T15:59:59.653Z",
+        "hs_object_id": "39628024663",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2024-12-30T17:42:58Z",
+      "updatedAt": "2026-07-02T15:59:59.653Z",
+      "archived": false
+    },
+    {
+      "id": "39628024980",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-31T05:00:00Z",
+        "createdate": "2025-01-08T16:57:57Z",
+        "dealname": "Rocco Caputa",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.780Z",
+        "hs_object_id": "39628024980",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-08T16:57:57Z",
+      "updatedAt": "2026-07-02T16:00:00.780Z",
+      "archived": false
+    },
+    {
+      "id": "39631408426",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-01-31T05:00:00Z",
+        "createdate": "2025-01-31T15:01:56Z",
+        "dealname": "GP - New Braunfels Auction Co",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.650Z",
+        "hs_object_id": "39631408426",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-31T15:01:56Z",
+      "updatedAt": "2026-07-02T16:00:00.650Z",
+      "archived": false
+    },
+    {
+      "id": "39631795243",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-02-05T05:00:00Z",
+        "createdate": "2025-02-05T15:14:39Z",
+        "dealname": "Casper's Auction GP",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T12:08:42.460Z",
+        "hs_object_id": "39631795243",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-02-05T15:14:39Z",
+      "updatedAt": "2026-08-14T12:08:42.460Z",
+      "archived": false
+    },
+    {
+      "id": "39627911211",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-02-08T05:00:00Z",
+        "createdate": "2025-01-09T20:13:55Z",
+        "dealname": "GP TO SUBMITTED",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.146Z",
+        "hs_object_id": "39627911211",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-09T20:13:55Z",
+      "updatedAt": "2026-07-02T16:00:00.146Z",
+      "archived": false
+    },
+    {
+      "id": "39631408159",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-02-08T05:00:00Z",
+        "createdate": "2025-01-21T22:28:29Z",
+        "dealname": "Shameeza Khanoo",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.015Z",
+        "hs_object_id": "39631408159",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-21T22:28:29Z",
+      "updatedAt": "2026-07-02T16:00:02.015Z",
+      "archived": false
+    },
+    {
+      "id": "39623986771",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-02-10T05:00:00Z",
+        "createdate": "2025-01-10T20:42:30Z",
+        "dealname": "Crystal Coast Estate Sales Global Payments",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.272Z",
+        "hs_object_id": "39623986771",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-10T20:42:30Z",
+      "updatedAt": "2026-07-02T16:00:02.272Z",
+      "archived": false
+    },
+    {
+      "id": "39627973465",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-02-13T05:00:00Z",
+        "createdate": "2025-02-13T19:58:48Z",
+        "dealname": "GP - DerekShull Consignment Auctioneers",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.207Z",
+        "hs_object_id": "39627973465",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-02-13T19:58:48Z",
+      "updatedAt": "2026-07-02T16:00:00.207Z",
+      "archived": false
+    },
+    {
+      "id": "39627964425",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-02-27T05:00:00Z",
+        "createdate": "2025-02-27T16:04:22Z",
+        "dealname": "GPAY",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.384Z",
+        "hs_object_id": "39627964425",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-02-27T16:04:22Z",
+      "updatedAt": "2026-07-02T16:00:02.384Z",
+      "archived": false
+    },
+    {
+      "id": "39624946742",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-02-28T05:00:00Z",
+        "createdate": "2025-01-29T18:01:09Z",
+        "dealname": "Elite Bidder Auctions",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-05T10:28:33.178Z",
+        "hs_object_id": "39624946742",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-29T18:01:09Z",
+      "updatedAt": "2026-07-05T10:28:33.178Z",
+      "archived": false
+    },
+    {
+      "id": "39628427898",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-03T05:00:00Z",
+        "createdate": "2025-02-03T14:20:06Z",
+        "dealname": "HEadley's Auctions",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-08T02:04:12.347Z",
+        "hs_object_id": "39628427898",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-02-03T14:20:06Z",
+      "updatedAt": "2026-08-08T02:04:12.347Z",
+      "archived": false
+    },
+    {
+      "id": "39628189058",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-07T05:00:00Z",
+        "createdate": "2025-05-05T18:26:43Z",
+        "dealname": "GP TO submitted",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-12T14:49:43.056Z",
+        "hs_object_id": "39628189058",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-05-05T18:26:43Z",
+      "updatedAt": "2026-08-12T14:49:43.056Z",
+      "archived": false
+    },
+    {
+      "id": "39628383006",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-07T05:00:00Z",
+        "createdate": "2025-03-24T21:27:10Z",
+        "dealname": "GP TO submitted",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.150Z",
+        "hs_object_id": "39628383006",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-03-24T21:27:10Z",
+      "updatedAt": "2026-07-02T16:00:00.150Z",
+      "archived": false
+    },
+    {
+      "id": "39628399622",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-07T05:00:00Z",
+        "createdate": "2025-03-07T20:50:32Z",
+        "dealname": "GP TO submitted",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-04T17:57:29.914Z",
+        "hs_object_id": "39628399622",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-03-07T20:50:32Z",
+      "updatedAt": "2026-08-04T17:57:29.914Z",
+      "archived": false
+    },
+    {
+      "id": "39630404934",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-07T05:00:00Z",
+        "createdate": "2025-05-09T19:21:05Z",
+        "dealname": "GP TO submitted",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.158Z",
+        "hs_object_id": "39630404934",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-05-09T19:21:05Z",
+      "updatedAt": "2026-07-02T16:00:00.158Z",
+      "archived": false
+    },
+    {
+      "id": "39630861123",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-07T05:00:00Z",
+        "createdate": "2025-04-30T18:38:05Z",
+        "dealname": "GP TO submitted",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:03.060Z",
+        "hs_object_id": "39630861123",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-04-30T18:38:05Z",
+      "updatedAt": "2026-07-02T16:00:03.060Z",
+      "archived": false
+    },
+    {
+      "id": "39624947238",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-08T05:00:00Z",
+        "createdate": "2025-02-12T16:22:36Z",
+        "dealname": "GP TO SUBMITTED",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-30T20:24:45.918Z",
+        "hs_object_id": "39624947238",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-02-12T16:22:36Z",
+      "updatedAt": "2026-07-30T20:24:45.918Z",
+      "archived": false
+    },
+    {
+      "id": "39628399148",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-09T05:00:00Z",
+        "createdate": "2025-02-07T21:42:07Z",
+        "dealname": "Jason Dahle",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.903Z",
+        "hs_object_id": "39628399148",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-02-07T21:42:07Z",
+      "updatedAt": "2026-07-02T16:00:00.903Z",
+      "archived": false
+    },
+    {
+      "id": "39628453002",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-13T04:00:00Z",
+        "createdate": "2025-02-11T17:00:33Z",
+        "dealname": "Gpay - NEW",
+        "dealstage": "1052383399",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.749Z",
+        "hs_object_id": "39628453002",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-02-11T17:00:33Z",
+      "updatedAt": "2026-07-02T16:00:00.749Z",
+      "archived": false
+    },
+    {
+      "id": "39628213779",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-15T04:00:00Z",
+        "createdate": "2025-02-17T14:56:25Z",
+        "dealname": "Michelle Byrd",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-03T12:26:16.098Z",
+        "hs_object_id": "39628213779",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-02-17T14:56:25Z",
+      "updatedAt": "2026-08-03T12:26:16.098Z",
+      "archived": false
+    },
+    {
+      "id": "39628009266",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-18T04:00:00Z",
+        "createdate": "2025-03-04T15:18:44Z",
+        "dealname": "Global Payments",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.885Z",
+        "hs_object_id": "39628009266",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-03-04T15:18:44Z",
+      "updatedAt": "2026-07-02T16:00:02.885Z",
+      "archived": false
+    },
+    {
+      "id": "39624791811",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-24T04:00:00Z",
+        "createdate": "2025-03-17T14:05:08Z",
+        "dealname": "Global Payments",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "2500",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-27T15:23:16.597Z",
+        "hs_object_id": "39624791811",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-03-17T14:05:08Z",
+      "updatedAt": "2026-07-27T15:23:16.597Z",
+      "archived": false
+    },
+    {
+      "id": "39627997217",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-31T04:00:00Z",
+        "createdate": "2025-01-09T16:39:56Z",
+        "dealname": "2025Q1 GP - ASP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "719474",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T12:10:33.278Z",
+        "hs_object_id": "39627997217",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-09T16:39:56Z",
+      "updatedAt": "2026-08-13T12:10:33.278Z",
+      "archived": false
+    },
+    {
+      "id": "39631379308",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-31T04:00:00Z",
+        "createdate": "2025-01-09T16:39:56Z",
+        "dealname": "2025Q1 GP - ASP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "3331885",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-04T14:27:09.617Z",
+        "hs_object_id": "39631379308",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-09T16:39:56Z",
+      "updatedAt": "2026-08-04T14:27:09.617Z",
+      "archived": false
+    },
+    {
+      "id": "39631752971",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-03-31T04:00:00Z",
+        "createdate": "2025-01-09T16:39:56Z",
+        "dealname": "2025Q1 GP - ASP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "293470",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-17T18:52:06.687Z",
+        "hs_object_id": "39631752971",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-01-09T16:39:56Z",
+      "updatedAt": "2026-07-17T18:52:06.687Z",
+      "archived": false
+    },
+    {
+      "id": "39628419937",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-04-05T04:00:00Z",
+        "createdate": "2025-03-09T20:15:20Z",
+        "dealname": "GP TO SUBMITTED",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-29T17:18:53.940Z",
+        "hs_object_id": "39628419937",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-03-09T20:15:20Z",
+      "updatedAt": "2026-07-29T17:18:53.940Z",
+      "archived": false
+    },
+    {
+      "id": "39631345419",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-04-05T04:00:00Z",
+        "createdate": "2025-03-07T04:17:41Z",
+        "dealname": "GP TO SUBMITTED",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.336Z",
+        "hs_object_id": "39631345419",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-03-07T04:17:41Z",
+      "updatedAt": "2026-07-02T16:00:02.336Z",
+      "archived": false
+    },
+    {
+      "id": "39631346327",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-05-05T04:00:00Z",
+        "createdate": "2025-04-23T16:38:24Z",
+        "dealname": "Global",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-03T17:01:08.057Z",
+        "hs_object_id": "39631346327",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-04-23T16:38:24Z",
+      "updatedAt": "2026-08-03T17:01:08.057Z",
+      "archived": false
+    },
+    {
+      "id": "39624480331",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-05-07T04:00:00Z",
+        "createdate": "2025-04-25T16:09:17Z",
+        "dealname": "Global",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T02:03:36.333Z",
+        "hs_object_id": "39624480331",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-04-25T16:09:17Z",
+      "updatedAt": "2026-08-06T02:03:36.333Z",
+      "archived": false
+    },
+    {
+      "id": "39630249001",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-06-01T04:00:00Z",
+        "createdate": "2025-05-12T13:04:20Z",
+        "dealname": "Global",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.772Z",
+        "hs_object_id": "39630249001",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-05-12T13:04:20Z",
+      "updatedAt": "2026-07-02T16:00:00.772Z",
+      "archived": false
+    },
+    {
+      "id": "39628182332",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-06-14T04:00:00Z",
+        "createdate": "2025-06-02T21:55:58Z",
+        "dealname": "GP TO Submitted",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T18:58:42.095Z",
+        "hs_object_id": "39628182332",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-02T21:55:58Z",
+      "updatedAt": "2026-08-13T18:58:42.095Z",
+      "archived": false
+    },
+    {
+      "id": "39624948642",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-06-23T04:00:00Z",
+        "createdate": "2025-06-02T21:15:28Z",
+        "dealname": "Whitaker Auction Firm LLC",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.791Z",
+        "hs_object_id": "39624948642",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-02T21:15:28Z",
+      "updatedAt": "2026-07-02T16:00:01.791Z",
+      "archived": false
+    },
+    {
+      "id": "39620864330",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-06-25T04:00:00Z",
+        "createdate": "2025-06-25T17:32:54Z",
+        "dealname": "GP - 06.25",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "8000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-17T18:09:33.124Z",
+        "hs_object_id": "39620864330",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-25T17:32:54Z",
+      "updatedAt": "2026-07-17T18:09:33.124Z",
+      "archived": false
+    },
+    {
+      "id": "39622186303",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-06-25T04:00:00Z",
+        "createdate": "2025-06-25T17:31:10Z",
+        "dealname": "GP - 06.25",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "7500",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-18T01:48:49.268Z",
+        "hs_object_id": "39622186303",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-25T17:31:10Z",
+      "updatedAt": "2026-07-18T01:48:49.268Z",
+      "archived": false
+    },
+    {
+      "id": "39620864265",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-06-27T04:00:00Z",
+        "createdate": "2025-06-17T15:00:55Z",
+        "dealname": "GP TO Submitted on 5/30 forgot to add the opportunity",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:00.919Z",
+        "hs_object_id": "39620864265",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-17T15:00:55Z",
+      "updatedAt": "2026-07-02T16:00:00.919Z",
+      "archived": false
+    },
+    {
+      "id": "39628019483",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-07-03T04:00:00Z",
+        "createdate": "2025-06-12T16:10:19Z",
+        "dealname": "Aloha Auctions LLC",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.852Z",
+        "hs_object_id": "39628019483",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-12T16:10:19Z",
+      "updatedAt": "2026-07-02T16:00:02.852Z",
+      "archived": false
+    },
+    {
+      "id": "39628182631",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-07-23T04:00:00Z",
+        "createdate": "2025-06-23T21:28:28Z",
+        "dealname": "GP- Motion Mobile Mechanic",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-10T00:52:21.059Z",
+        "hs_object_id": "39628182631",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-23T21:28:28Z",
+      "updatedAt": "2026-07-10T00:52:21.059Z",
+      "archived": false
+    },
+    {
+      "id": "39624143880",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-07-24T04:00:00Z",
+        "createdate": "2025-06-24T21:39:55Z",
+        "dealname": "GP- Firearms International LLC",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-18T02:26:26.036Z",
+        "hs_object_id": "39624143880",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-24T21:39:55Z",
+      "updatedAt": "2026-07-18T02:26:26.036Z",
+      "archived": false
+    },
+    {
+      "id": "39621357738",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-07-25T04:00:00Z",
+        "createdate": "2025-06-20T18:29:23Z",
+        "dealname": "GP- MJ's Equipment LLC",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-11T06:07:55.831Z",
+        "hs_object_id": "39621357738",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-20T18:29:23Z",
+      "updatedAt": "2026-07-11T06:07:55.831Z",
+      "archived": false
+    },
+    {
+      "id": "39628448807",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-07-31T04:00:00Z",
+        "createdate": "2025-06-04T18:42:12Z",
+        "dealname": "GP - KIRA",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-09T21:25:05.869Z",
+        "hs_object_id": "39628448807",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-04T18:42:12Z",
+      "updatedAt": "2026-07-09T21:25:05.869Z",
+      "archived": false
+    },
+    {
+      "id": "39629444123",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-01T04:00:00Z",
+        "createdate": "2025-06-04T18:37:01Z",
+        "dealname": "GP - KIRA",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:02.380Z",
+        "hs_object_id": "39629444123",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-04T18:37:01Z",
+      "updatedAt": "2026-07-02T16:00:02.380Z",
+      "archived": false
+    },
+    {
+      "id": "39631381172",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-01T04:00:00Z",
+        "createdate": "2025-06-04T18:40:57Z",
+        "dealname": "GP- Kira",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-31T00:55:55.882Z",
+        "hs_object_id": "39631381172",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-04T18:40:57Z",
+      "updatedAt": "2026-07-31T00:55:55.882Z",
+      "archived": false
+    },
+    {
+      "id": "39631430233",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-01T04:00:00Z",
+        "createdate": "2025-06-04T20:51:30Z",
+        "dealname": "GP - Kira",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-02T16:00:01.163Z",
+        "hs_object_id": "39631430233",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-04T20:51:30Z",
+      "updatedAt": "2026-07-02T16:00:01.163Z",
+      "archived": false
+    },
+    {
+      "id": "39864282477",
+      "properties": {
+        "amount": "5000",
+        "closedate": "2025-08-07T13:56:30.378Z",
+        "createdate": "2025-07-08T13:56:50.770Z",
+        "dealname": "Outlet 25 - GP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-17T14:42:52.443Z",
+        "hs_object_id": "39864282477",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-07-08T13:56:50.770Z",
+      "updatedAt": "2026-07-17T14:42:52.443Z",
+      "archived": false
+    },
+    {
+      "id": "39975663361",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-09T15:11:21.549Z",
+        "createdate": "2025-07-10T15:12:13.241Z",
+        "dealname": "RareHammer INC. - GP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T06:37:57.677Z",
+        "hs_object_id": "39975663361",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-07-10T15:12:13.241Z",
+      "updatedAt": "2026-08-06T06:37:57.677Z",
+      "archived": false
+    },
+    {
+      "id": "40011131004",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-10T15:05:21.952Z",
+        "createdate": "2025-07-11T15:06:32.586Z",
+        "dealname": "Where-House Toronto - GP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T21:54:27.087Z",
+        "hs_object_id": "40011131004",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-07-11T15:06:32.586Z",
+      "updatedAt": "2026-08-06T21:54:27.087Z",
+      "archived": false
+    },
+    {
+      "id": "40011184954",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-10T21:34:53.521Z",
+        "createdate": "2025-07-11T21:35:41.086Z",
+        "dealname": "307 Estate Liquidations - GP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-12T16:20:14.415Z",
+        "hs_object_id": "40011184954",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-07-11T21:35:41.086Z",
+      "updatedAt": "2026-08-12T16:20:14.415Z",
+      "archived": false
+    },
+    {
+      "id": "40344449906",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-15T21:53:40.714Z",
+        "createdate": "2025-07-16T21:54:46.062Z",
+        "dealname": "Teton Auctions - GP",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-07-09T01:09:30.860Z",
+        "hs_object_id": "40344449906",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-07-16T21:54:46.062Z",
+      "updatedAt": "2026-07-09T01:09:30.860Z",
+      "archived": false
+    },
+    {
+      "id": "39631581739",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-18T21:14:41.166Z",
+        "createdate": "2025-06-16T16:14:58Z",
+        "dealname": "GP- Junkee's Auction House",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-18T00:51:06.767Z",
+        "hs_object_id": "39631581739",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-16T16:14:58Z",
+      "updatedAt": "2026-07-18T00:51:06.767Z",
+      "archived": false
+    },
+    {
+      "id": "39630565240",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-18T21:17:49.995Z",
+        "createdate": "2025-06-06T20:26:40Z",
+        "dealname": "GP - JlpL Property Management",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-16T23:27:25.871Z",
+        "hs_object_id": "39630565240",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-06T20:26:40Z",
+      "updatedAt": "2026-07-16T23:27:25.871Z",
+      "archived": false
+    },
+    {
+      "id": "39623988579",
+      "properties": {
+        "amount": null,
+        "closedate": "2025-08-18T21:17:59.528Z",
+        "createdate": "2025-06-09T20:09:53Z",
+        "dealname": "GP - Dunn@CoSWVA",
+        "dealstage": "1052383398",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-17T15:42:10.575Z",
+        "hs_object_id": "39623988579",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-06-09T20:09:53Z",
+      "updatedAt": "2026-07-17T15:42:10.575Z",
+      "archived": false
+    }
+  ],
+  "paging": {
+    "next": {
+      "after": "100"
+    }
+  }
+}

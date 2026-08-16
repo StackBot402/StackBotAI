@@ -1,0 +1,61 @@
+{
+  "_comment": "Frozen weekly Global Payments open-pipeline $ARR from the 1a Payments sheet (2026-08-14). Later complete weeks are stamped from the prior live pull. Never overwrite a week that already has values. Current in-progress week always comes from HubSpot MPV × 12 × 0.0085.",
+  "source": "1a. Payments Pipeline sheet, W1–W6 stage rows",
+  "weeks": [
+    {
+      "week": 1,
+      "engagement": 107406,
+      "statements": 32844,
+      "rateAnalysis": 19380,
+      "onboarding": 132294
+    },
+    {
+      "week": 2,
+      "engagement": 104499,
+      "statements": 25704,
+      "rateAnalysis": 24480,
+      "onboarding": 133875
+    },
+    {
+      "week": 3,
+      "engagement": 94503,
+      "statements": 27948,
+      "rateAnalysis": 25755,
+      "onboarding": 135323
+    },
+    {
+      "week": 4,
+      "engagement": 451530,
+      "statements": 32334,
+      "rateAnalysis": 11475,
+      "onboarding": 130801
+    },
+    {
+      "week": 5,
+      "engagement": 552555,
+      "statements": 51339,
+      "rateAnalysis": 11475,
+      "onboarding": 157300
+    },
+    {
+      "week": 6,
+      "engagement": 613785,
+      "statements": 33354,
+      "rateAnalysis": 23103,
+      "onboarding": 183603
+    },
+    {
+      "week": 7,
+      "engagement": 847369,
+      "statements": 79251,
+      "rateAnalysis": 97665,
+      "onboarding": 449672
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ]
+}

@@ -1,0 +1,1704 @@
+{
+  "rep": {
+    "name": "Jenny Tran",
+    "ownerId": "79763075",
+    "slug": "jenny-tran"
+  },
+  "today": "2026-05-29T00:00:00.000Z",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 22,
+    "weekOfQuarter": 9,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 62,
+    "totalDays": 91,
+    "elapsedPct": 0.6813186813186813
+  },
+  "goals": {
+    "newSellers": {
+      "actual": 36,
+      "target": 65,
+      "attainmentPct": 0.5538461538461539,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "36 of 65 deals"
+    },
+    "softwareMRR": {
+      "actual": 3675,
+      "target": 5590,
+      "attainmentPct": 0.6574239713774598,
+      "elapsedPct": 0.6813186813186813,
+      "status": "onpace"
+    },
+    "monthlyGMV": {
+      "actual": 1048000,
+      "target": 1250000,
+      "attainmentPct": 0.8384,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead"
+    },
+    "payments": {
+      "actual": 985000,
+      "target": 600000,
+      "attainmentPct": 1.6416666666666666,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead",
+      "note": "25 deals closed-won"
+    },
+    "advertising": {
+      "actual": 50490,
+      "target": 65000,
+      "attainmentPct": 0.7767692307692308,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead",
+      "note": "50 deals closed-won"
+    }
+  },
+  "pipelineHealth": {
+    "winRate30": {
+      "won": 15,
+      "lost": 90,
+      "rate": 0.14285714285714285
+    },
+    "winRate90": {
+      "won": 59,
+      "lost": 128,
+      "rate": 0.3155080213903743
+    },
+    "winRateTrend": "decelerating",
+    "coverage": {
+      "newSellers": {
+        "openValue": 42,
+        "remaining": 29,
+        "ratio": 1.4482758620689655,
+        "status": "low"
+      },
+      "softwareMRR": {
+        "openValue": 2285,
+        "remaining": 1915,
+        "ratio": 1.1932114882506528,
+        "status": "low"
+      },
+      "monthlyGMV": {
+        "openValue": 607000,
+        "remaining": 202000,
+        "ratio": 3.004950495049505,
+        "status": "healthy"
+      }
+    },
+    "stale": [
+      {
+        "id": 46557584666,
+        "name": "Crown & Curio Estate Sales - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 220,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 47831547909,
+        "name": "Liboly, LLC - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 210,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 47831424537,
+        "name": "Fort collins auctions - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 210,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 48359180712,
+        "name": "Sharp Family estate sales & Consignment - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 204,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 49070510777,
+        "name": "Rushit Patel - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 195,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 50432754243,
+        "name": "Central Ohio Motor Exchange - New Deal",
+        "stage": "Proposal",
+        "daysInStage": 184,
+        "cap": 10,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59150429614,
+        "name": "NS 5/10 - Hammergrabs Finds",
+        "stage": "Free Trial",
+        "daysInStage": 45,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59277712192,
+        "name": "NS 5/17 - Oldish stuff part 2",
+        "stage": "Free Trial",
+        "daysInStage": 41,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59370059663,
+        "name": "FT 5/20 - Pasco Liquidation Warehouse",
+        "stage": "Free Trial",
+        "daysInStage": 37,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59086429954,
+        "name": "NS 5/20 - Backwards Boots Farm LLC",
+        "stage": "Free Trial",
+        "daysInStage": 37,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59503235419,
+        "name": "UPGRADE - thisoldattic48",
+        "stage": "Free Trial",
+        "daysInStage": 35,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59418841711,
+        "name": "NS 5/22 - Tasteful Tortoise",
+        "stage": "Free Trial",
+        "daysInStage": 35,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59680151601,
+        "name": "NS 4/30 - Dudding's Auction Service, LLC",
+        "stage": "Free Trial",
+        "daysInStage": 31,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59610211931,
+        "name": "5/22 - Gumb Auction & Realty, Inc. ",
+        "stage": "Free Trial",
+        "daysInStage": 31,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59728207511,
+        "name": "NS 5/28 - CC LIQUIDATIONS",
+        "stage": "Discovery",
+        "daysInStage": 30,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59812190374,
+        "name": "NS  5/27 - Smiths Recycle",
+        "stage": "Free Trial",
+        "daysInStage": 29,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59812458638,
+        "name": "NS 5/29 - Kennedy Auctions",
+        "stage": "Free Trial",
+        "daysInStage": 28,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59815007491,
+        "name": "NS - Benoit Auction Service",
+        "stage": "Discovery",
+        "daysInStage": 28,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59915309069,
+        "name": "NS 5/29 - Cameron Davis",
+        "stage": "Free Trial",
+        "daysInStage": 27,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": false,
+        "flag": "OVER-CAP"
+      },
+      {
+        "id": 60054222102,
+        "name": "FT 5/31 - Salvage Estates Services",
+        "stage": "Free Trial",
+        "daysInStage": 22,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": false,
+        "flag": "OVER-CAP"
+      },
+      {
+        "id": 60239684743,
+        "name": "NS 6/10 - Clover Coin & Bullion, LLC",
+        "stage": "Discovery",
+        "daysInStage": 15,
+        "cap": 60,
+        "motion": "outbound",
+        "source": "New Customer",
+        "isStalled": true,
+        "flag": "STALLED"
+      }
+    ],
+    "staleCount": 21,
+    "trialExpiring": [
+      {
+        "id": 48359180712,
+        "name": "Sharp Family estate sales & Consignment - New Deal",
+        "daysInStage": 204
+      },
+      {
+        "id": 59150429614,
+        "name": "NS 5/10 - Hammergrabs Finds",
+        "daysInStage": 45
+      },
+      {
+        "id": 59277712192,
+        "name": "NS 5/17 - Oldish stuff part 2",
+        "daysInStage": 41
+      },
+      {
+        "id": 59370059663,
+        "name": "FT 5/20 - Pasco Liquidation Warehouse",
+        "daysInStage": 37
+      },
+      {
+        "id": 59086429954,
+        "name": "NS 5/20 - Backwards Boots Farm LLC",
+        "daysInStage": 37
+      },
+      {
+        "id": 59503235419,
+        "name": "UPGRADE - thisoldattic48",
+        "daysInStage": 35
+      },
+      {
+        "id": 59418841711,
+        "name": "NS 5/22 - Tasteful Tortoise",
+        "daysInStage": 35
+      },
+      {
+        "id": 59680151601,
+        "name": "NS 4/30 - Dudding's Auction Service, LLC",
+        "daysInStage": 31
+      },
+      {
+        "id": 59610211931,
+        "name": "5/22 - Gumb Auction & Realty, Inc. ",
+        "daysInStage": 31
+      },
+      {
+        "id": 59812190374,
+        "name": "NS  5/27 - Smiths Recycle",
+        "daysInStage": 29
+      },
+      {
+        "id": 59812458638,
+        "name": "NS 5/29 - Kennedy Auctions",
+        "daysInStage": 28
+      },
+      {
+        "id": 59915309069,
+        "name": "NS 5/29 - Cameron Davis",
+        "daysInStage": 27
+      }
+    ],
+    "openCount": 42,
+    "openAmountSum": 2285,
+    "openExpectedSum": 607000,
+    "openByMotion": {
+      "inbound": 40,
+      "outbound": 2
+    },
+    "stageCounts": {
+      "discovery": 8,
+      "freeTrial": 29,
+      "proposal": 3,
+      "onboarding": 2
+    }
+  },
+  "activity": {
+    "touchedThisWeek": 19,
+    "touchedPct": 0.4523809523809524,
+    "noContact7": 33,
+    "noContact14": 27,
+    "noContactList": [
+      {
+        "id": 60712985610,
+        "name": "FT 6/22 - 2764273 ALBERTA LTD.",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60675690822,
+        "name": "FT 6/24 - Ursus Financial Group",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60667741581,
+        "name": "FT 5/31 - Troon Family Auctions",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60419971197,
+        "name": "Prospect 6/20 - Full of Surprizes Estate and Tag Sales",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "outbound",
+        "source": "Prospecting",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60419969808,
+        "name": "FT 6/17 - Shared Ventures LLC",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60353259427,
+        "name": "FT 6/16 - ttp liquidation",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60330282651,
+        "name": "FT 6/13 - Tn 1501 Incorporated",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60273557077,
+        "name": "FT 6/14 - Bloom with love",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60239684743,
+        "name": "NS 6/10 - Clover Coin & Bullion, LLC",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "outbound",
+        "source": "New Customer",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60177788024,
+        "name": "FT 6/6 - TradeMe1",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60177379597,
+        "name": "FT 6/8 - Deja Vu Furnishings",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 50432754243,
+        "name": "Central Ohio Motor Exchange - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 49070510777,
+        "name": "Rushit Patel - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 48359180712,
+        "name": "Sharp Family estate sales & Consignment - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 47831547909,
+        "name": "Liboly, LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 47831424537,
+        "name": "Fort collins auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 46557584666,
+        "name": "Crown & Curio Estate Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59610211931,
+        "name": "5/22 - Gumb Auction & Realty, Inc. ",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 31
+      },
+      {
+        "id": 59418841711,
+        "name": "NS 5/22 - Tasteful Tortoise",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 31
+      },
+      {
+        "id": 59680151601,
+        "name": "NS 4/30 - Dudding's Auction Service, LLC",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 30
+      },
+      {
+        "id": 59503235419,
+        "name": "UPGRADE - thisoldattic48",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 28
+      },
+      {
+        "id": 59915309069,
+        "name": "NS 5/29 - Cameron Davis",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 25
+      },
+      {
+        "id": 59815007491,
+        "name": "NS - Benoit Auction Service",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 21
+      },
+      {
+        "id": 59728207511,
+        "name": "NS 5/28 - CC LIQUIDATIONS",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 21
+      },
+      {
+        "id": 58025279923,
+        "name": "NS 4/15 - South Bend Estate Liquidation",
+        "pipeline": "New Seller",
+        "stage": "Onboarding",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 60054222102,
+        "name": "FT 5/31 - Salvage Estates Services",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 17
+      },
+      {
+        "id": 60083470467,
+        "name": "FT 6/3 - EL Auctioneers Ltd.",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 14
+      },
+      {
+        "id": 59812190374,
+        "name": "NS  5/27 - Smiths Recycle",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 13
+      },
+      {
+        "id": 60239731548,
+        "name": "FT 6/12 - Katie’s Toy Tractors",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 60182324653,
+        "name": "6/10 - FT The Crows Nest",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 59812458638,
+        "name": "NS 5/29 - Kennedy Auctions",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 60177780820,
+        "name": "FT 5/16 - VaultedVIP",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 60078287360,
+        "name": "FT 6/6 - Mullin Trading Co.",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 60524952145,
+        "name": "FT 6/20 - J&M Estate Sales",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 60177579315,
+        "name": "FT 6/7 - Vitcom LLC",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 59370059663,
+        "name": "FT 5/20 - Pasco Liquidation Warehouse",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 57506419596,
+        "name": "NS 5/16 - Prime Finds and Collectables Auction",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 59277712192,
+        "name": "NS 5/17 - Oldish stuff part 2",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 5
+      },
+      {
+        "id": 59150429614,
+        "name": "NS 5/10 - Hammergrabs Finds",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 5
+      },
+      {
+        "id": 59086429954,
+        "name": "NS 5/20 - Backwards Boots Farm LLC",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 5
+      },
+      {
+        "id": 59477312334,
+        "name": "NS 5/9 - Mr Dilly’s Deals",
+        "pipeline": "New Seller",
+        "stage": "Onboarding",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 2
+      },
+      {
+        "id": 60331544111,
+        "name": "FT 6/12 - Walters Classic Toy Auctions",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      }
+    ],
+    "zeroActivityWins": [
+      {
+        "id": 60715075490,
+        "name": "CBE 5/29 - Centsles Auction",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60673010867,
+        "name": "5/26 CBA - AllStar Auctions Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60675691611,
+        "name": "CBE 2 5/27 - Crazy Richard Sold It",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60675691583,
+        "name": "CBE 1 5/27 - Crazy Richard Sold It",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60525082922,
+        "name": "5/22 NSP - George Auction Service",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60486794274,
+        "name": "5/22 State BN Package 2 - Bill Ramsey & Associates, LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60486918473,
+        "name": "5/22 Nat BN Package 2 - Bill Ramsey & Associates, LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60525052596,
+        "name": "5/22 SMB Package 2 - Bill Ramsey & Associates, LLC ",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60524990344,
+        "name": "5/22 CBA Package 2 -Bill Ramsey & Associates, LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60486768431,
+        "name": "CBE 5/21 - Bill Ramsey & Associates, LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60486706440,
+        "name": "CBE 5/22 - Land of Land, Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60332804647,
+        "name": "FT 6/15 - Firehouse Pets Co",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 20000
+      },
+      {
+        "id": 60275572580,
+        "name": "A.J.C.A LLC - Custom Email #3",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60275572242,
+        "name": "CBE 5/17 - Centsles Auction",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60257806004,
+        "name": "CBE 5/16 - Centsles Auction",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60257799984,
+        "name": "CBE 5/15 - Centsles Auction",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60177539344,
+        "name": "Baker Auction Service (AF360) - New Deal",
+        "pipeline": "Ads",
+        "source": "Advertisement",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60142149193,
+        "name": "CBE 5/8 - Bill Ramsey & Associates, LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60142213697,
+        "name": "SMB 5/8 - Bill Ramsey & Associates, LLC",
+        "pipeline": "Ads",
+        "source": "Advertisement",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60078277715,
+        "name": "CBE 5/10 - Crazy Richard Sold It",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60058981243,
+        "name": "CBE 5/7 - Central Florida Coin Auctions",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59963221546,
+        "name": "CBA 5/7 - AllStar Auctions Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60008681329,
+        "name": "CBA 5/6 - AllStar Auctions Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59809234872,
+        "name": "CBE 4/29 - Central Florida Auction",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59728118673,
+        "name": "The Archive Auction LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59729849093,
+        "name": "SMB 1 4/28 - The Archive Auction LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59610151039,
+        "name": "GP 4/27 - There's No Place Like Home Estate Sales, LLC",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59609813398,
+        "name": "NSP 4/27 - Big Boys Surplus & Auction Co",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59609929835,
+        "name": "NS 4/24 - ZEVANTIQUES",
+        "pipeline": "New Seller",
+        "source": "Prospecting",
+        "amount": 120,
+        "expectedRevenue": 25000
+      },
+      {
+        "id": 59613205637,
+        "name": "Real Estate CBA 4/24 - Furrow Auction Company",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59545540740,
+        "name": "CBE 4/24 - Bill Ramsey & Associates, LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59569850441,
+        "name": "SMB 4/24 - Bill Ramsey & Associates, LLC",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59419400541,
+        "name": "4/23 CBE - Crazy Richard Sold",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 2000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59418651667,
+        "name": "GP 4/22 - Estate Sales Barrie",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59418463835,
+        "name": "4/21 CBA - Amazing Auctions",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369541214,
+        "name": "GP 4/20 - Roshon's Auction Service",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369974333,
+        "name": "CBA 4/20 - C & A AUCTION",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369968809,
+        "name": "NS 4/21 - Estate Sales Barrie",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59277404580,
+        "name": "Stanly Auction Co.",
+        "pipeline": "Global Payments",
+        "source": "Existing Customer",
+        "amount": 0,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59277713169,
+        "name": "NSP 4/21 - Dollar Auction Deals Inc.",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59277587234,
+        "name": "CBE 4/18 - Central Florida Coin Auctions",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59171582815,
+        "name": "CBE 4/13 - Land of Land, Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59171578538,
+        "name": "NSP 4/13 - 116 Auctions",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59168632702,
+        "name": "CBE 4/15 - Baker Auction Service (AF360)",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59021425202,
+        "name": "CBE 4/10 - Central Florida Coin Auctions",
+        "pipeline": "Ads",
+        "source": "Advertisement",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59018211086,
+        "name": "NSP 4/10 - My Consignment Store",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58986217047,
+        "name": "CBE 4/11 - Crazy Richard Sold It",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58986216799,
+        "name": "CBE 4/9 - Crazy Richard Sold It",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798294275,
+        "name": "CBA 4/6 - AllStar Auctions Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 0,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798167632,
+        "name": "CBE 4/6 - Land of Land, Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798227238,
+        "name": "CBE 4/6 - Dalshire International Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 3000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58686872138,
+        "name": "CBE 4/2 - Central Florida Auction",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58686255370,
+        "name": "CBE 4/2 - Central Florida Coin Auction",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58630673432,
+        "name": "NSP 4/1 - Amazing Auctions",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58634201877,
+        "name": "CBA 4/1 - Amazing Auctions",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58634199706,
+        "name": "CBA 4/1 - AllStar Auctions Inc.",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58479468078,
+        "name": "GP - Lubic Sales and Marketing LLC ",
+        "pipeline": "Global Payments",
+        "source": "Existing Customer",
+        "amount": 0,
+        "expectedRevenue": 25000
+      },
+      {
+        "id": 58136153456,
+        "name": "GP 3/18 - S and E Hobbies",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 15000
+      },
+      {
+        "id": 58029823374,
+        "name": "GP 3/16 - Dollar Auction Deals Inc.",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 30000
+      },
+      {
+        "id": 57939187465,
+        "name": "GP 3/12 - SATX Retail Group Arlington",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 100000
+      }
+    ],
+    "lostLast7": [
+      {
+        "id": 58025377604,
+        "name": "SS 4/16 - Asset Eon",
+        "source": "AF Free Trial",
+        "daysInPipe": 71,
+        "numNotes": 38,
+        "closedate": "2026-05-28T15:47:21.806Z"
+      },
+      {
+        "id": 59186307860,
+        "name": "Proxibid Prospect - Liberty Machine Works",
+        "source": "Prospecting",
+        "daysInPipe": 36,
+        "numNotes": 5,
+        "closedate": "2026-05-22T21:47:51.482Z"
+      },
+      {
+        "id": 59185246344,
+        "name": "Ntsotfc - New Deal",
+        "source": "AF Free Trial",
+        "daysInPipe": 36,
+        "numNotes": 2,
+        "closedate": "2026-05-22T21:46:52.208Z"
+      },
+      {
+        "id": 59477434730,
+        "name": "NS 5/15 - Blue Moon Estate Sales NW Houston",
+        "source": "AF Free Trial",
+        "daysInPipe": 29,
+        "numNotes": 15,
+        "closedate": "2026-05-22T21:45:57.489Z"
+      },
+      {
+        "id": 59171625104,
+        "name": "NS 4/14 - KEE ENTERPRISE HOLDING",
+        "source": "AF Free Trial",
+        "daysInPipe": 38,
+        "numNotes": 1,
+        "closedate": "2026-05-22T21:44:59.118Z"
+      },
+      {
+        "id": 59153673488,
+        "name": "NS 5/1 - TechCycle",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 38,
+        "numNotes": 2,
+        "closedate": "2026-05-22T21:34:16.650Z"
+      },
+      {
+        "id": 58599387528,
+        "name": " NS 3/30 - MEGA DISCOUNT TOOLS",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 52,
+        "numNotes": 3,
+        "closedate": "2026-05-22T17:39:22.120Z"
+      },
+      {
+        "id": 58630676828,
+        "name": "NS 4/1 - Calvin coolidge",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 50,
+        "numNotes": 4,
+        "closedate": "2026-05-22T17:38:38.318Z"
+      },
+      {
+        "id": 58798358679,
+        "name": "NS 5/3 - Dan's Auction Service",
+        "source": "AF Free Trial",
+        "daysInPipe": 46,
+        "numNotes": 4,
+        "closedate": "2026-05-22T17:38:24.480Z"
+      },
+      {
+        "id": 58754551391,
+        "name": "NS 5/5 - Universal Auctions",
+        "source": "AF Free Trial",
+        "daysInPipe": 46,
+        "numNotes": 0,
+        "closedate": "2026-05-22T17:37:26.945Z"
+      },
+      {
+        "id": 58798294337,
+        "name": "NS - 5/5 2752936 Ontario Inc.",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 45,
+        "numNotes": 1,
+        "closedate": "2026-05-22T17:36:39.742Z"
+      },
+      {
+        "id": 58798433399,
+        "name": "NS 5/5 - Amerson Group",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 45,
+        "numNotes": 8,
+        "closedate": "2026-05-22T17:36:28.640Z"
+      },
+      {
+        "id": 58906084970,
+        "name": "NS 5/5 - Alan T Lynn Inc",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 44,
+        "numNotes": 1,
+        "closedate": "2026-05-22T17:35:18.368Z"
+      },
+      {
+        "id": 58986971717,
+        "name": "NS 4/8 Staletolamps",
+        "source": "AF Free Trial",
+        "daysInPipe": 43,
+        "numNotes": 2,
+        "closedate": "2026-05-22T17:34:35.243Z"
+      },
+      {
+        "id": 58986293097,
+        "name": "Gary B Endeavors",
+        "source": "Prospecting",
+        "daysInPipe": 43,
+        "numNotes": 0,
+        "closedate": "2026-05-22T17:34:16.392Z"
+      },
+      {
+        "id": 59018218052,
+        "name": "NS (need to restart ft) - Staletolamps",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 42,
+        "numNotes": 4,
+        "closedate": "2026-05-22T17:32:28.742Z"
+      },
+      {
+        "id": 57177743776,
+        "name": "APS Global, llc - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 83,
+        "numNotes": 0,
+        "closedate": "2026-05-22T17:13:49.628Z"
+      },
+      {
+        "id": 57093527629,
+        "name": "NS 4/2 - TLC House & Estates Sales—Appraisal Service",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 84,
+        "numNotes": 17,
+        "closedate": "2026-05-22T17:13:02.983Z"
+      },
+      {
+        "id": 57200686505,
+        "name": "NS 3/26 - The Gracious Gecko",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 83,
+        "numNotes": 20,
+        "closedate": "2026-05-22T17:12:43.134Z"
+      },
+      {
+        "id": 56889244975,
+        "name": "NS 2/23 - GRAVO INC",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 87,
+        "numNotes": 9,
+        "closedate": "2026-05-22T17:11:44.323Z"
+      },
+      {
+        "id": 56706795643,
+        "name": "FT 2/20 - Haman Auction Service",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 90,
+        "numNotes": 6,
+        "closedate": "2026-05-22T17:11:07.201Z"
+      },
+      {
+        "id": 56549280567,
+        "name": "FT 3/10 - Sweet Tea Boutique",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 93,
+        "numNotes": 4,
+        "closedate": "2026-05-22T17:10:59.479Z"
+      },
+      {
+        "id": 56645904239,
+        "name": "FT 2/19 - Connie's Estate Sales",
+        "source": "AF Free Trial",
+        "daysInPipe": 91,
+        "numNotes": 0,
+        "closedate": "2026-05-22T17:10:41.837Z"
+      },
+      {
+        "id": 56516618667,
+        "name": "FT 2/17 - White Oak Vintage Shop",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 94,
+        "numNotes": 0,
+        "closedate": "2026-05-22T17:10:04.556Z"
+      },
+      {
+        "id": 55978765874,
+        "name": "FT 3/12 - Salvage Solution Services",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 99,
+        "numNotes": 6,
+        "closedate": "2026-05-22T17:09:44.275Z"
+      },
+      {
+        "id": 55827819114,
+        "name": "NS 2/5 - Fame City Cards and Collectibles",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 101,
+        "numNotes": 8,
+        "closedate": "2026-05-22T17:08:59.220Z"
+      },
+      {
+        "id": 55827756555,
+        "name": "NS 2/9 - Hershberger Auctions LLC",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 101,
+        "numNotes": 2,
+        "closedate": "2026-05-22T17:08:02.467Z"
+      },
+      {
+        "id": 55815311781,
+        "name": "NS 2/9 - MK Cards & Collectibles",
+        "source": "AF Free Trial",
+        "daysInPipe": 101,
+        "numNotes": 8,
+        "closedate": "2026-05-22T17:07:19.330Z"
+      },
+      {
+        "id": 55662841483,
+        "name": "NS 2/6 - Eb sales",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 104,
+        "numNotes": 6,
+        "closedate": "2026-05-22T17:06:42.696Z"
+      },
+      {
+        "id": 55454976591,
+        "name": "NS 2/24 - immersion luxury llc",
+        "source": "AF Free Trial",
+        "daysInPipe": 107,
+        "numNotes": 4,
+        "closedate": "2026-05-22T17:06:24.235Z"
+      },
+      {
+        "id": 55636969570,
+        "name": "NS 2/5 - Indian Camp Auction Company",
+        "source": "Prospecting",
+        "daysInPipe": 105,
+        "numNotes": 7,
+        "closedate": "2026-05-22T17:05:42.713Z"
+      },
+      {
+        "id": 55769677196,
+        "name": "NS 2/9 - Main Street Antiques",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 102,
+        "numNotes": 5,
+        "closedate": "2026-05-22T17:05:25.768Z"
+      },
+      {
+        "id": 55475656054,
+        "name": "NS 2/28 - Basham Family Ventures",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 107,
+        "numNotes": 10,
+        "closedate": "2026-05-22T17:05:03.576Z"
+      },
+      {
+        "id": 55433812063,
+        "name": "NS 2/3 - Monument Auction",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 107,
+        "numNotes": 4,
+        "closedate": "2026-05-22T17:04:38.295Z"
+      },
+      {
+        "id": 55454967432,
+        "name": "NS 1/31 - The Eclectic Cottage",
+        "source": "AF Free Trial",
+        "daysInPipe": 108,
+        "numNotes": 7,
+        "closedate": "2026-05-22T17:04:22.771Z"
+      },
+      {
+        "id": 55035073408,
+        "name": "NS 1/30 - Skys The Limit Auction & Appraisals",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 111,
+        "numNotes": 4,
+        "closedate": "2026-05-22T17:04:03.846Z"
+      },
+      {
+        "id": 54735736701,
+        "name": "NS 1/27 - Columbia Auction Products LLC",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 114,
+        "numNotes": 5,
+        "closedate": "2026-05-22T17:03:47.814Z"
+      },
+      {
+        "id": 54729384228,
+        "name": "Utah Auctioneers, LLC - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 115,
+        "numNotes": 9,
+        "closedate": "2026-05-22T17:03:27.190Z"
+      },
+      {
+        "id": 54615996851,
+        "name": "NS 1/26 - kevserartwork",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 115,
+        "numNotes": 0,
+        "closedate": "2026-05-22T17:03:12.163Z"
+      },
+      {
+        "id": 54616120334,
+        "name": "NS 1/26 - ThinkOnyx",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 115,
+        "numNotes": 7,
+        "closedate": "2026-05-22T17:02:35.416Z"
+      },
+      {
+        "id": 56091137849,
+        "name": "NS 2/10 - Stony Creek Uniques, LLC",
+        "source": "AF Free Trial",
+        "daysInPipe": 100,
+        "numNotes": 14,
+        "closedate": "2026-05-22T17:02:02.348Z"
+      },
+      {
+        "id": 54105501501,
+        "name": "NS 1/19 - Cell King Inc",
+        "source": "AF Free Trial",
+        "daysInPipe": 122,
+        "numNotes": 15,
+        "closedate": "2026-05-22T17:01:56.485Z"
+      },
+      {
+        "id": 54350820971,
+        "name": "NS 1/22 - PM Auctions",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 119,
+        "numNotes": 8,
+        "closedate": "2026-05-22T17:01:17.764Z"
+      },
+      {
+        "id": 53999166839,
+        "name": "Matt Wise - New Deal",
+        "source": "Prospecting",
+        "daysInPipe": 126,
+        "numNotes": 7,
+        "closedate": "2026-05-22T17:01:00.904Z"
+      },
+      {
+        "id": 54010473321,
+        "name": "NS 1/15 - The Rummage Barn",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 126,
+        "numNotes": 8,
+        "closedate": "2026-05-22T16:44:22.367Z"
+      },
+      {
+        "id": 53754275352,
+        "name": "NS 1/13 - thisoldattic48",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 129,
+        "numNotes": 15,
+        "closedate": "2026-05-22T16:43:43.217Z"
+      },
+      {
+        "id": 53696866091,
+        "name": "FT 1/13 - Pablo Hirth",
+        "source": "AF Free Trial",
+        "daysInPipe": 129,
+        "numNotes": 14,
+        "closedate": "2026-05-22T16:42:31.941Z"
+      },
+      {
+        "id": 53451127296,
+        "name": "Rust Farmer - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 133,
+        "numNotes": 21,
+        "closedate": "2026-05-22T16:42:16.009Z"
+      },
+      {
+        "id": 53393752849,
+        "name": "KD Auctions - New Deal",
+        "source": "Call In",
+        "daysInPipe": 133,
+        "numNotes": 9,
+        "closedate": "2026-05-22T16:41:30.356Z"
+      },
+      {
+        "id": 53272306524,
+        "name": "B and S Collectibles - New Deal",
+        "source": "AF Free Trial",
+        "daysInPipe": 142,
+        "numNotes": 24,
+        "closedate": "2026-05-22T16:41:02.965Z"
+      },
+      {
+        "id": 53696547584,
+        "name": "CLOIE'S CLOSET - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 129,
+        "numNotes": 14,
+        "closedate": "2026-05-22T16:40:44.976Z"
+      },
+      {
+        "id": 52918979230,
+        "name": "Jaiden Hales - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 142,
+        "numNotes": 0,
+        "closedate": "2026-05-22T16:38:24.773Z"
+      },
+      {
+        "id": 52711904565,
+        "name": "Christopher Wayne McCartney - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 142,
+        "numNotes": 5,
+        "closedate": "2026-05-22T16:36:46.308Z"
+      },
+      {
+        "id": 51633548551,
+        "name": "TAMS - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 161,
+        "numNotes": 0,
+        "closedate": "2026-05-22T16:35:24.623Z"
+      }
+    ],
+    "createdQTDTotal": 170
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_comment": "Frozen prior-quarter workbooks for the HTML Year/Quarter filter. Live Q3 2026 is data/q3-2026.json.",
+  "liveQuarter": "2026Q3",
+  "quarters": [
+    {
+      "id": "2025Q1",
+      "file": "2025Q1_Pipeline.xlsx",
+      "week1": "2024-12-29",
+      "softwareBudget": 42285,
+      "customerBudget": 370,
+      "paymentsBudget": 287028,
+      "adsBudget": 1678
+    },
+    {
+      "id": "2025Q2",
+      "file": "2025Q2_Pipeline.xlsx",
+      "week1": "2025-03-30",
+      "softwareBudget": 42285,
+      "customerBudget": 375,
+      "paymentsBudget": 287028,
+      "adsBudget": 1828
+    },
+    {
+      "id": "2025Q3",
+      "file": "2025Q3_Pipeline.xlsx",
+      "week1": "2025-06-29",
+      "softwareBudget": 42285,
+      "customerBudget": 375,
+      "paymentsBudget": 287028,
+      "adsBudget": 1843
+    },
+    {
+      "id": "2025Q4",
+      "file": "2025Q4_Pipeline.xlsx",
+      "week1": "2025-09-28",
+      "softwareBudget": 42285,
+      "customerBudget": 375,
+      "paymentsBudget": 287028,
+      "adsBudget": 2172
+    },
+    {
+      "id": "2026Q1",
+      "file": "2026Q1_Pipeline.xlsx",
+      "week1": "2025-12-28",
+      "softwareBudget": 40950,
+      "customerBudget": 315,
+      "paymentsBudget": 336600,
+      "adsBudget": 1627.4
+    },
+    {
+      "id": "2026Q2",
+      "file": "2026Q2_Pipeline.xlsx",
+      "week1": "2026-03-29",
+      "softwareBudget": 42900,
+      "customerBudget": 330,
+      "paymentsBudget": 336600,
+      "adsBudget": 1724.7
+    }
+  ]
+}

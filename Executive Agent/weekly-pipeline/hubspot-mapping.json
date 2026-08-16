@@ -1,0 +1,65 @@
+{
+  "_comment": "HubSpot pipeline + stage + property IDs for the investor weekly pipeline workbook. Discovered 2026-05-14 from HubSpot account 48456079 (hibid.com). See .cursor/rules/investor-pipeline-mapping.mdc for usage.",
+  "pipelines": {
+    "globalPayments": {
+      "id": "721766976",
+      "label": "Global Payments Pipeline",
+      "stages": {
+        "engagement": "1052383395",
+        "statements": "1052383396",
+        "rateAnalysis": "1052383397",
+        "onboarding": "1052383398",
+        "installation": "1052383399",
+        "closedWon": "1052383400",
+        "closedLost": "1052383401"
+      },
+      "openStages": ["1052383395", "1052383396", "1052383397", "1052383398", "1052383399"]
+    },
+    "newSeller": {
+      "id": "default",
+      "label": "New Seller Pipeline",
+      "stages": {
+        "discovery": "qualifiedtobuy",
+        "freeTrial": "presentationscheduled",
+        "proposal": "decisionmakerboughtin",
+        "onboarding": "1052383553",
+        "closedWon": "closedwon",
+        "closedLost": "closedlost"
+      },
+      "openStages": ["qualifiedtobuy", "presentationscheduled", "decisionmakerboughtin", "1052383553"]
+    },
+    "restarts": {
+      "id": "720603561",
+      "label": "Restarts Pipeline",
+      "stages": {
+        "closedWon": "1052367984"
+      }
+    },
+    "ads": {
+      "id": "721662475",
+      "label": "Ads Pipeline",
+      "_comment": "Not used for revenue actuals (sourced from weekly-comparisons.xlsx). Will drive 4c when activated.",
+      "stages": {
+        "closedWon": "1052365936"
+      }
+    }
+  },
+  "properties": {
+    "_comment": "Flat property name map — values are HubSpot API property names",
+    "dealStage": "dealstage",
+    "closeDate": "closedate",
+    "createDate": "createdate",
+    "amount": "amount",
+    "monthlyProcessingVolume": "estimated_monthly_credit_card_volume",
+    "monthlyGmvPotential": "expected_revenue",
+    "pipeline": "pipeline",
+    "dealname": "dealname"
+  },
+  "conversion": {
+    "paymentsArrFromMpv": {
+      "_formula": "ARR = MPV * monthsPerYear * takeRate",
+      "monthsPerYear": 12,
+      "takeRate": 0.0085
+    }
+  }
+}

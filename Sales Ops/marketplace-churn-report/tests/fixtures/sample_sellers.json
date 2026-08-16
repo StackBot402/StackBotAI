@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-04-20",
+  "sellers": [
+    {
+      "seller_id": "acct_weekly_001",
+      "seller_name": "Weekly Consignor",
+      "sold_by_rep": "Alex",
+      "category": "General",
+      "tenure_months": 36,
+      "marketplace_mrr": 299.0,
+      "auction_dates": [
+        "2026-04-18",
+        "2026-04-11",
+        "2026-04-04",
+        "2026-03-28",
+        "2026-03-21",
+        "2026-03-14",
+        "2026-03-07",
+        "2026-02-28"
+      ],
+      "gmv_t90": 120000,
+      "gmv_p90": 115000,
+      "ad_spend_t180": 1200,
+      "ad_spend_t30": 200
+    },
+    {
+      "seller_id": "acct_atrisk_002",
+      "seller_name": "Quiet Monthly Seller",
+      "sold_by_rep": "Jordan",
+      "category": "Estate",
+      "tenure_months": 18,
+      "marketplace_mrr": 199.0,
+      "auction_dates": [
+        "2026-01-10",
+        "2025-12-05",
+        "2025-11-01"
+      ],
+      "gmv_t90": 20000,
+      "gmv_p90": 45000,
+      "ad_spend_t180": 0,
+      "ad_spend_t30": 0,
+      "payment_failure_t60": true,
+      "negative_csat_t60": 1
+    },
+    {
+      "seller_id": "acct_churned_003",
+      "seller_name": "Canceled Marketplace",
+      "sold_by_rep": "Taylor",
+      "category": "Industrial",
+      "tenure_months": 8,
+      "marketplace_mrr": 0,
+      "marketplace_line_canceled": true,
+      "marketplace_mrr_zero_streak_days": 45,
+      "auction_dates": ["2025-10-01"],
+      "gmv_t90": 0,
+      "gmv_p90": 5000,
+      "ad_spend_t180": 0,
+      "ad_spend_t30": 0
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "_comment": "Frozen H1 2026 + full-year 2025 customer counts from the 3b Customers YTD sheet (captured 2026-08-14). Weekly refresh must not overwrite these; Q3+ months come from HubSpot.",
+  "source": "3b. Customers YTD sheet",
+  "unit": "count",
+  "year2026Frozen": {
+    "netNew": [149, 134, 117, 165, 110, 114, null, null, null, null, null, null],
+    "restarts": [62, 77, 36, 60, 65, 64, null, null, null, null, null, null]
+  },
+  "year2025NetNew": [118, 102, 108, 131, 88, 97, 107, 112, 101, 146, 99, 96]
+}

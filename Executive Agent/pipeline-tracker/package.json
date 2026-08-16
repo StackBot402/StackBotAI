@@ -1,0 +1,20 @@
+{
+  "name": "pipeline-tracker",
+  "private": true,
+  "type": "module",
+  "description": "Q3 pipeline summary — JSON snapshot to HTML + Excel + ELT slides",
+  "scripts": {
+    "snapshot": "node compute-snapshot.mjs",
+    "build": "node build.mjs",
+    "historical": "node parse-historical.mjs",
+    "due": "node due.mjs",
+    "archive": "node archive-week.mjs",
+    "send": "node send-pack.mjs",
+    "refresh": "node compute-snapshot.mjs && node build.mjs",
+    "deploy": "npx --yes vercel@latest --prod --yes"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "pptxgenjs": "^4.0.1"
+  }
+}

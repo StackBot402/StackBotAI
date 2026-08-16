@@ -1,0 +1,33 @@
+---
+description: Weekly per-rep sales coaching report — AE / Senior AE only
+globs: ["Sales Ops/coaching-weekly/**"]
+alwaysApply: false
+---
+
+# Sales Coaching Weekly
+
+Use this rule whenever the user asks for a coaching report, per-rep pipeline health, AE goal progress, or anything inside `Sales Ops/coaching-weekly/`.
+
+**Full spec:** `Sales Ops/coaching-weekly/README.md` — reps, targets, pipelines, stages, properties, and the three report sections (Goal Progress, Pipeline Health, Activity & Coaching Signals) are all defined there. Read the README before building a report; don't infer rep IDs, pipeline values, or stage caps from memory.
+
+## Scope
+- AEs and Senior AEs only. Exclude Mark Beacom and Ben Taylor (sales management).
+- All rep IDs and the canonical rep list live in the README. Don't add reps without updating the README.
+
+## Data source
+- HubSpot via the HubSpot MCP server (`user-hubspot` in Cursor).
+- For warehouse cross-checks, see `.cursor/rules/00-warehouse.mdc`.
+
+## Trigger phrases
+- "build this week's coaching report"
+- "coaching snapshot for <rep>"
+- "how is <rep> pacing this quarter"
+- "stale deals / pipeline health for <rep>"
+
+## Output
+- One report per rep, with the three sections in the order defined in the README.
+- Use `notes_last_contacted` (not `notes_last_updated`) for any "no contact in N days" flag — this is the most common mistake.
+- Quarter/week math follows [sales-weekly-snapshot.mdc](sales-weekly-snapshot.mdc) (13-week quarters, week 1 contains Jan 1).
+
+## When the spec needs changes
+If the user changes targets, rep roster, pipeline IDs, or stage caps, edit `Sales Ops/coaching-weekly/README.md` — not this rule. This rule stays short and behavioral.

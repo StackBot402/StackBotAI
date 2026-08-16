@@ -1,0 +1,69 @@
+---
+description: Sub-column account ID mappings for the detailed revenue breakdown
+globs: ["Executive Agent/revenue/**"]
+---
+
+# Revenue Detail Sub-Column Mappings
+
+Granular account-ID mappings used for the detailed revenue breakdown columns. **This is the file you'll most often update when pricing or account structures change.**
+
+## Auction Flex Family
+| Sub-column | Rule |
+|---|---|
+| AFL $ Billed | `ca.id IN (32, 135, 136)` |
+| AFCloud | `ca.id IN (24, 90, 91, 137) OR (ca.parent_account_id = 2 AND ca.id != 199)` **EXCEPT** items where `ca.id = 137 AND description ~* 'MAGNETIC STRIPE READER\|MA20 CABLE\|MAGNETIC ANTENNA MOUNT\|RF MODEM\|HMA6'` (those go to Hardware) |
+| Cloud Data Storage | `ca.id = 199` |
+| AF360 $ Billed | `ca.parent_account_id = 1 AND ca.id NOT IN (24, 32, 90, 91, 134, 135, 136, 137, 199)` |
+| **Onboarding Success Pkg** | `ca.id = 331` ($500 flat fee; v1_mapping `"Onboarding Success Package"`. Warehouse `category='Payments'`, business logic = **Advertising** — own daily col Z; weekly rollup = **Fixed Advertising** bucket. Launched 6/1/2026.) |
+
+## HiBid Marketplace
+| Sub-column | Rule |
+|---|---|
+| HB GMV | `ca.parent_account_id = 5` |
+| HB CC Auth | `ca.parent_account_id = 8` |
+| HB Bidder Fees | `ca.parent_account_id = 7` |
+| HB Setup Fees | `ca.parent_account_id = 6` **PLUS** `ca.id = 61` (AudioVideo $25 fee) |
+| Insertion Fees | `ca.id = 167 AND description ILIKE 'Insertion Fee%'` |
+| Premium Fee | `ca.id = 167 AND description ILIKE 'Premium Fee%'` |
+| Listing Only Fee | `ca.id = 166` |
+| Re-List Premium | _no current data_ |
+| HB Browser | `ca.id IN (67, 68, 79)` (incl. Private Label Push Notification) |
+
+## Featured / Advertising
+| Sub-column | Rule |
+|---|---|
+| HB Featured | `ca.id IN (169, 73, 70, 168, 232)` |
+| FB Social | `ca.id = 78` |
+| Category Banners | `ca.id = 69` |
+| Home Page Banner | `ca.id = 76` |
+| Custom Email | `ca.id = 100` |
+| Category Email | `ca.id = 265` |
+| Customer Spotlight | `ca.id = 298` (a.k.a. "Seller Spotlight"; warehouse dim says `category = 'Marketplace'` but business logic = Advertising — see `00-account-overrides.mdc`) |
+| Email Banners | `ca.id IN (74, 75)` |
+
+## Other
+| Sub-column | Rule |
+|---|---|
+| Hardware | `ca.id = 35` **OR** `ca.id = 137 AND description ~* 'MAGNETIC STRIPE READER\|MA20 CABLE\|MAGNETIC ANTENNA MOUNT\|RF MODEM\|HMA6'` |
+
+## Credits & Reversals (separate table)
+| Sub-column | Rule |
+|---|---|
+| Credits & Reversals | `SUM(amount_cents)/100.0 FROM fact.charge_credit WHERE created_dt = <YYYYMMDD>` |
+
+**Notes:**
+- `fact.charge_credit` is a **separate** table from `fact.charge_item` — credits are NOT included in any of the gross billing columns above.
+- `amount_cents` is stored as a positive number representing the credit amount; subtract from gross to get net.
+- Categories in `fact.charge_credit`:
+  - `description LIKE 'Auction % Gross Merchandise Refund'` → HiBid GMV refunds (~80% of credit volume by row count, only `auction_id` populated)
+  - `description LIKE 'CreditNote Subscription %'` → Auction Flex / AF360 subscription changes & cancellations
+  - `description LIKE 'CreditNote Bidder Credit'` → bidder fee refunds (HiBid)
+  - `description LIKE 'CreditNote Other'` → general credit notes (uncategorized)
+  - `description LIKE '% ATX Discount'` → payment processing discounts (HiBid)
+  - For credits with `item_id` populated (~13% of rows), join to `fact.charge_item.id` → `account_id` → `dim.charge_account` for exact category attribution.
+- Current reporting policy is **total-only credit attribution** (single line at the total level). Per-category attribution is documented above for future use.
+
+## Maintenance Notes
+- When a new product/SKU launches, add the new `ca.id` here AND update the parent category in `revenue-categories.mdc` if needed.
+- Keep the AF / AF360 exclusion lists in sync with the inclusion lists.
+- If credit-attribution policy changes from total-only to per-category, update the description-pattern mapping above.

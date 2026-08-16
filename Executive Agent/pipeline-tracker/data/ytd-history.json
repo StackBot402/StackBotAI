@@ -1,0 +1,10 @@
+{
+  "_comment": "Frozen H1 2026 + full-year 2025 from the Software YTD sheet (2b), captured 2026-08-14. Unit is $k MRR, one decimal as displayed. Weekly refresh must not overwrite these; Q3+ months come from HubSpot.",
+  "source": "2b. Software YTD sheet",
+  "unit": "$k MRR",
+  "year2026FrozenK": {
+    "netNew": [15.9, 14.6, 12.9, 17.2, 12.2, 12.5, null, null, null, null, null, null],
+    "restarts": [5.4, 11.8, 3.4, 7.3, 7.3, 7.3, null, null, null, null, null, null]
+  },
+  "year2025NetNewK": [12.0, 10.5, 11.1, 13.7, 8.9, 10.0, 11.0, 12.4, 11.2, 16.1, 10.4, 10.0]
+}

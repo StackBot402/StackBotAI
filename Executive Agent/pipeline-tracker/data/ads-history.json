@@ -1,0 +1,10 @@
+{
+  "_comment": "Ads plan + frozen H1 2026 / full-year 2025 from the 4b Ads YTD sheet (2026-08-14). Unit is $k. Weekly refresh must not overwrite frozen months; Q3+ months come from warehouse weeks (Thu-anchor).",
+  "source": "4b. Ads YTD sheet",
+  "unit": "$k",
+  "q3BudgetK": 1775.8,
+  "weeklyBudgetK": [119.0, 119.0, 119.0, 119.0, 119.0, 149.6, 149.6, 149.6, 149.6, 145.5, 145.5, 145.5, 145.5],
+  "monthlyBudgetK": [527.0, 520.8, 579.7, 565.5, 587.5, 571.5, 595.2, 598.3, 582.0, 606.1, 589.5, 547.2],
+  "year2026FrozenK": [551.0, 485.9, 527.3, 655.0, 533.2, 543.4, null, null, null, null, null, null],
+  "year2025K": [585.9, 521.6, 508.2, 688.3, 519.6, 478.2, 637.2, 471.1, 531.3, 563.5, 590.5, 523.8]
+}

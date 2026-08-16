@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Weekly Seller Enforcement Report — {{ as_of }}</title>
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #5c5c5c;
+      --line: #d9d9d9;
+      --bg: #fafafa;
+      --warn: #7a1f1f;
+      --warn-bg: #f8e8e8;
+      --vip: #1f4f7a;
+      --vip-bg: #e8f0f8;
+    }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background: #fff;
+      margin: 24px;
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    h1 { font-size: 22px; margin: 0 0 8px; font-weight: 600; }
+    .meta { color: var(--muted); margin: 0 0 16px; }
+    .banner {
+      border: 1px solid var(--warn);
+      background: var(--warn-bg);
+      color: var(--warn);
+      padding: 10px 12px;
+      margin: 0 0 16px;
+    }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 28px;
+      margin: 0 0 18px;
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .stat .k { display: block; color: var(--muted); font-size: 12px; }
+    .stat .v { font-size: 16px; font-variant-numeric: tabular-nums; }
+    table { border-collapse: collapse; width: 100%; font-size: 12px; }
+    th, td {
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      padding: 7px 8px;
+    }
+    th { background: var(--bg); font-weight: 600; position: sticky; top: 0; }
+    tr.vip td:first-child { border-left: 3px solid var(--vip); }
+    tr.vip td.seller { font-weight: 600; }
+    .vip-tag {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 10px;
+      letter-spacing: 0.04em;
+      color: var(--vip);
+      border: 1px solid var(--vip);
+      padding: 0 4px;
+    }
+    tr.unresolved { background: #fff6e8; }
+    .empty { color: var(--muted); padding: 24px 0; }
+    .foot { margin-top: 18px; color: var(--muted); font-size: 12px; }
+    code { font-family: Consolas, Menlo, monospace; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Weekly Seller Enforcement Report</h1>
+  <p class="meta">
+    Complaints: 90 days ending {{ complaints_end }}
+    ({{ complaints_start }}–{{ complaints_end }})
+    · VIP tier: TTM ending {{ ttm_end }}
+    ({{ ttm_start }}–{{ ttm_end }})
+    · Run as-of {{ as_of }}
+  </p>
+
+  {% if warn_unresolved %}
+  <div class="banner">
+    <strong>Warehouse ID coverage warning:</strong>
+    {{ unresolved_n }} of {{ total_ids }} Auctioneer Customer IDs
+    ({{ (unresolved_pct * 100)|round(1) }}%) did not resolve in
+    <code>dim.company</code> (threshold 10%). Sample:
+    {{ unresolved_sample | join(", ") }}{% if unresolved_n > unresolved_sample|length %}…{% endif %}
+  </div>
+  {% endif %}
+
+  <div class="stats">
+    <div class="stat">
+      <span class="k">Sellers to review</span>
+      <span class="v">{{ n_flagged }}</span>
+    </div>
+    <div class="stat">
+      <span class="k">VIP</span>
+      <span class="v">{{ n_vip }}</span>
+    </div>
+    {% for key in trigger_order %}
+      {% if counts.get(key, 0) %}
+      <div class="stat">
+        <span class="k">{{ action_labels.get(key, trigger_labels.get(key, key)) }}</span>
+        <span class="v">{{ counts[key] }}</span>
+      </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  {% if n_flagged == 0 %}
+    <p class="empty">No sellers tripped an enforcement trigger this week.</p>
+  {% else %}
+    <table>
+      <thead>
+        <tr>
+          {% for col in columns %}
+          <th>{{ col }}</th>
+          {% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in table_rows %}
+        <tr class="{% if row.vip %}vip{% endif %} {% if row.unresolved %}unresolved{% endif %}">
+          {% for cell in row.cells %}
+          <td{% if loop.index0 == 1 %} class="seller"{% endif %}>
+            {{ cell }}
+            {% if loop.index0 == 1 and row.vip %}<span class="vip-tag">VIP</span>{% endif %}
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% endif %}
+
+  <p class="foot">
+    Work top to bottom. Get approval, send the Intercom template (or hold for
+    management review), then mark Status as Sent. VIP rows are marked.
+    Put the ChargeBee ID in the email subject so next week can confirm the send.
+  </p>
+</body>
+</html>

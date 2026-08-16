@@ -1,0 +1,22 @@
+yearMonth,year,month,totalVolumeWithHiBidMid,hibidMidVolume,totalVolumeWithoutHiBidMid,sourceFile,sourceSheet,parseReason
+2024-08,2024,August,27574314.799999997,0,27574314.799999997,August Combined Volume.xlsx,Sheet1,sum-column:1938-rows
+2024-09,2024,September,25424079.850000016,3362781.16,22061298.690000016,September Combined Volume.xlsx,Sheet1,sum-column:1996-rows
+2024-10,2024,October,30905445.60000002,3684352.69,27221092.91000002,October Combined.xlsx,Sheet1,sum-column:2079-rows
+2024-11,2024,November,28202605.200000003,3432751.53,24769853.67,November Combined Volume.xlsx,Sheet1,sum-column:2127-rows
+2024-12,2024,December,28249352.999999974,3233489.77,25015863.229999974,December Combined Volume.xlsx,Sheet1,sum-column:2183-rows
+2025-01,2025,January,26374266.33000002,2731638.16,23642628.17000002,202501_GP Combined.xlsx,Sheet1,sum-column:2234-rows
+2025-02,2025,February,30188091.23999998,2870884.13,27317207.10999998,Combined.xlsx,Monthly Processing Volume,sum-column:2309-rows
+2025-03,2025,March,33562413.44000004,3093402.39,30469011.05000004,March 2025 Combined.xlsx,Sheet1,sum-column:2416-rows
+2025-04,2025,April,35518001.249999955,3627004.11,31890997.139999956,April 2025 Combined.xlsx,Sheet1,sum-column:2492-rows
+2025-05,2025,May,35498222.650000006,3971862.75,31526359.900000006,May Combined Volume.xlsx,Sheet1,sum-column:2539-rows
+2025-06,2025,June,34032715.14999996,3578636.26,30454078.889999963,June Combined Volume.xlsx,Sheet1,sum-column:2612-rows
+2025-07,2025,July,32184584.35999999,3634402.86,28550181.49999999,July Combined Volume.xlsx,Sheet1,sum-column:2696-rows
+2025-08,2025,August,35421553.62000002,3483168.18,31938385.44000002,August Combined.xlsx,Sheet1,sum-column:2751-rows
+2025-09,2025,September,36014296.92000015,3588784.58,32425512.340000153,September Combined.xlsx,Sheet1,sum-column:2819-rows
+2025-10,2025,October,38882936.92,3665770.65,35217166.27,October Combined.xlsx,Sheet1,sum-column:2880-rows
+2025-11,2025,November,36888574.81999998,3793600.48,33094974.339999977,November Combined.xlsx,Sheet1,sum-column:2946-rows
+2025-12,2025,December,36593282.669999935,3430065.14,33163217.529999934,December Combined.xlsx,Sheet1,sum-column:2990-rows
+2026-01,2026,January,34075359.55000005,3072873.22,31002486.33000005,January Combined.xlsx,Sheet1,sum-column:3075-rows
+2026-02,2026,February,36022668.750000045,3134566.41,32888102.340000045,February Combined.xlsx,Sheet1,sum-column:3147-rows
+2026-04,2026,April,40858675.10000007,3751643.62,37107031.48000007,April Combined.xlsx,Sheet1,sum-column:3316-rows
+2026-05,2026,May,43866347.110000014,4066005.08,39800342.030000016,May Combined.xlsx,Sheet1,sum-column:3371-rows

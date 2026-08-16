@@ -1,0 +1,237 @@
+---
+description: Cell-by-cell source mapping for the investor weekly pipeline workbook — authoritative for "what data goes in this exact cell." Supersedes any cell-level info in investor-pipeline-mapping.mdc when they conflict.
+globs: ["Executive Agent/weekly-pipeline/**"]
+---
+
+# Investor Pipeline — Cell-by-Cell Source Reference
+
+This file is the **authoritative cell-by-cell source** for every data write to `Executive Agent/weekly-pipeline/<YYYY>Q<N>_Weekly Pipeline.xlsx`. The existing `investor-pipeline-mapping.mdc` covers cross-cutting concepts (week math, ARR formula, MPV→ARR conversion, Thu-anchor bucketing); **this file overrides it at the cell level whenever they disagree.**
+
+## Conventions
+
+- **Type** column values:
+  - `data` — written by the weekly sync (HubSpot, warehouse, or dashboard pull)
+  - `formula` — Excel formula; **never overwrite** during sync
+  - `manual` — user-entered once (quarterly targets, narrative); leave alone
+  - `static` — historical data entered once and frozen (prior-year actuals)
+- **Source** column: be explicit. Include HubSpot pipeline + stage IDs, exact warehouse SQL fragments, dashboard URL, or "_TBD - user to fill_" for cells you haven't documented yet.
+- Stage IDs and pipeline IDs live in `Executive Agent/weekly-pipeline/hubspot-mapping.json`.
+- Conversions: $ARR = MPV × 12 × 0.0085 (= MPV × 0.102). Apply to **1a row 10 AND rows 13–16**.
+
+---
+
+## `Summary` tab
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| E2 | formula | `=TODAY()` | |
+| E3 | formula | `=MOD(WEEKNUM(TODAY(),1)-1, 13) + 1` | quarter-week 1..13 |
+| E4 | formula | _TBD - user to fill_ | % of quarter complete |
+| **E10** | data | `'3a. Customer Pipeline'!<current-week-col>11` | Net New Closed Won count, cumulative through current week |
+| **E11** | data | `'2a. Software Pipeline'!<current-week-col>10 / 1000` | $k Net New MRR cumulative |
+| **E12** | data | **Read from Nathan's HubSpot dashboard "<YYYY>Q<N> Monthly HiBid GMV Potential Won"** — take the cumulative-through-current-week bar value, divide by 1000 for $k. **DO NOT compute from `expected_revenue` or MPV — see [feedback-gmv-vs-mpv](C:\Users\NathanStack\.claude\projects\c--StackAI\memory\feedback_gmv_vs_mpv.md).** | GMV ≠ MPV. Ask Nathan to share the dashboard value at the start of each run. |
+| **E13** | data | `'1a. Payments Pipeline'!<current-week-col>10 / 1000` | $k Payments $ARR cumulative |
+| **E14** | data | `'4a. Ads Results'!R12` (Q2 total cell on 4a) | $k Ads Q-to-date |
+| **E15** | data | `SUM('4a'!D10:<current-week-col>10)` | $k Featured cumulative |
+| **E16** | data | `SUM('4a'!D11:<current-week-col>11)` | $k Fixed Ad Sales cumulative |
+| F10:F16 | data / manual | Quarterly targets from each section's D5/D4 | Auto-pull from section tabs |
+| G10:I16 | formula | `=E/F`, `=E/$E$3*13`, `=H/F` | Auto-computed |
+| J10:J16 | manual | Status text ("On Track", "Watch", etc.) | _TBD - user to fill_ |
+| **L10** | data | `SUM('3a'!<current-week-col>16:<current-week-col>19)` | NS open Total Pipeline count |
+| **L11** | data | `SUM('2a'!<current-week-col>15:<current-week-col>18) / 1000` | $k NS open Total Pipeline MRR |
+| **L12** | data | Same as E12 (read from Nathan's HubSpot dashboard) | |
+| **L13** | data | `SUM('1a'!<current-week-col>13:<current-week-col>16) / 1000` | $k Payments open Total Pipeline $ARR (after × 0.102 conversion on each cell) |
+| L14:L16 | manual | "-" (Ads has no pipeline) | Leave for Nathan |
+| M10:M16 | formula | `=F-E` | |
+| N10:N16 | formula | `=L/M` | |
+| P10:R16 | manual / formula | Monthly Coverage text + cross-tab formulas | _TBD - user to fill_ |
+| U10:W16 | data / manual | Monthly Pipeline snapshots | _TBD - user to fill_ |
+
+---
+
+## `1a. Payments Pipeline` ($ARR, 13-week)
+
+Source pipeline: **Global Payments (`721766976`)** — `Executive Agent/weekly-pipeline/hubspot-mapping.json`.
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| D5 | manual | Quarterly $ARR budget | Set once per quarter |
+| D8 | manual | Week 1 Sunday (e.g. 3/29/2026 for Q2) | |
+| E8:P8 | formula | `=prev+7` | |
+| **D10:P10** | data cumulative | HubSpot search: `pipeline=721766976 AND dealstage=1052383400 AND closedate BETWEEN <Q-start> AND <weekN-Sat>`. For each deal sum `estimated_monthly_credit_card_volume × 12 × 0.0085`. Write cumulative-through-week-N to col N. | **× 0.102 conversion required** |
+| **D13:P13** | data snapshot | HubSpot search: `pipeline=721766976 AND dealstage=1052383395 (Engagement)`. Sum `estimated_monthly_credit_card_volume × 12 × 0.0085`. **Write current-week column ONLY** (no back-fill). | × 0.102 conversion |
+| **D14:P14** | data snapshot | dealstage=1052383396 (Statements). Same × 0.102 conversion. Current week only. | |
+| **D15:P15** | data snapshot | dealstage=1052383397 (Rate Analysis). Same × 0.102 conversion. Current week only. | |
+| **D16:P16** | data snapshot | dealstage IN (1052383398 Onboarding, 1052383399 Installation). Same × 0.102 conversion. Current week only. **Fold Installation into Onboarding.** | |
+| D17:P17 | formula | `=IF(SUM(D13:D16)=0,"",SUM(D13:D16))` | Sum of stages; auto-computed |
+| D20:P20 | formula | `=<col>10/<weekNum>*13` | Implied Forecast |
+| **D21:P21** | formula | `=<col>20/$D$5` | % to target — **must write explicitly for each new week column**; `apply-writes.mjs` won't add it |
+| D25:P25 | formula | `=$D$5` | Q Plan constant |
+| D26:P26 | formula | `=IF(D10="","",D10)` | Booked mirror |
+| D27:P27 | formula | `=IF(SUM(D26)=0,"",SUM(D25-D26))` | To-Go |
+| D31:P31 | formula | `=IF(D17="","",D17)` | CQ Pipeline |
+| D32:P32 | formula | `=IF(D27="","",D27)` | |
+| D33:P33 | formula | `=IFERROR(D31/D32,"")` | Coverage |
+| D36 | formula | `=D17` | CQ Pipeline summary |
+
+---
+
+## `1b. Payments YTD` ($k ARR, monthly)
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| D7:O7 | manual | Monthly budget ($k) | _TBD - user to fill_ |
+| **D8:O8** | data monthly | Derived from `1a!D10:P10` weekly cumulatives. Convert to weekly deltas (`cum[w] - cum[w-1]`), bucket by **Thursday-anchor** week-to-month (Sun + 4 = Thu), sum per calendar month, divide by 1000. Only update months whose Thursday falls in the current quarter. | $k |
+| D9:O9 | formula | `=IF((D8/D7)=0,"",D8/D7)` | |
+| D12:O12 | formula | `=D8` | mirror |
+| **D13:O13** | static | 2025 monthly bookings, $k ARR | _TBD - user to fill once; rolls forward annually_ |
+| D14:O14 | formula | `=D12/D13` | YoY |
+| D17:O17 | formula | Cumulative budget | _TBD - user to confirm exact formula_ |
+| D18:O18 | formula | `=IF(X8="","",SUM($D$8:X8))` | Cumulative bookings |
+| D19:O19 | formula | `=X18/X17` | Cumulative % |
+
+---
+
+## `2a. Software Pipeline` ($MRR, 13-week)
+
+Source pipelines: **New Seller (`default`)** for Net New, **Restarts (`720603561`)** for Restarts.
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| D5 | manual | Quarterly $MRR budget | |
+| D8 | manual | Week 1 Sunday | |
+| E8:P8 | formula | `=prev+7` | |
+| **D10:P10** | data cumulative | HubSpot: `pipeline=default AND dealstage=closedwon AND closedate ≤ weekN-Sat`. Sum `amount` (raw $MRR). Cumulative through week N. | No conversion |
+| **D11:P11** | data cumulative | HubSpot: `pipeline=720603561 AND dealstage=1052367984 AND closedate ≤ weekN-Sat`. Sum `amount`. Cumulative. | Restarts |
+| D12:P12 | formula | `=SUM(D10:D11)` | |
+| **D15:P15** | data snapshot | New Seller open: `dealstage=qualifiedtobuy` (Discovery). Sum `amount`. Current week ONLY. | |
+| **D16:P16** | data snapshot | `dealstage=presentationscheduled` (Free Trial). Sum `amount`. Current week ONLY. | |
+| **D17:P17** | data snapshot | `dealstage=decisionmakerboughtin` (Proposal). Sum `amount`. Current week ONLY. | |
+| **D18:P18** | data snapshot | `dealstage=1052383553` (NS Onboarding). Sum `amount`. Current week ONLY. | |
+| D19:P19 | formula | `=IF(SUM(D15:D18)=0,"",SUM(D15:D18))` | |
+| D22:P22 | formula | `=D10/<weekNum>*13` | Implied Forecast (Net New only — not Total) |
+| D27:P27 | formula | `=$D$5` | Q Plan |
+| _other formula rows_ | formula | parallel to 1a | _TBD - confirm exact pattern_ |
+
+---
+
+## `2b. Software YTD` ($k MRR, monthly)
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| **D7:O7** | manual | Monthly targets (varies by month) | _TBD - user to fill_ |
+| **D8:O8** | data monthly | Derived from `2a!D10:P10`. Weekly deltas → Thu-anchor month bucket → sum → $k. Net New only. | |
+| **D9:O9** | data monthly | Derived from `2a!D11:P11`. Same logic. Restarts only. | |
+| D10:O10 | formula | `=SUM(D8)` | "2026 Bookings - Net New Total" — Net New only |
+| Rows 14, 19, 20, 21 | formula | Cumulative + YoY | _TBD - confirm_ |
+| **D15:O15** | static | 2025 monthly Net New, $k MRR | _TBD - user to fill once_ |
+
+---
+
+## `3a. Customer Pipeline` (integer counts, 13-week)
+
+Same skeleton as 2a but **counts** instead of $.
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| D4 | manual | Quarterly customer count target | |
+| **D11:P11** | data cumulative | HubSpot: `pipeline=default AND dealstage=closedwon AND closedate ≤ weekN-Sat`. **COUNT** of deals. Cumulative. | NS Net New count |
+| **D12:P12** | data cumulative | `pipeline=720603561 AND dealstage=1052367984 AND closedate ≤ weekN-Sat`. **COUNT** of deals. Cumulative. | Restarts count |
+| D13:P13 | formula | `=SUM(D11:D12)` | |
+| **D16:P16** | data snapshot | NS open Discovery (`qualifiedtobuy`). Count. Current week ONLY. | |
+| **D17:P17** | data snapshot | Free Trial (`presentationscheduled`). Count. Current week ONLY. | |
+| **D18:P18** | data snapshot | Proposal (`decisionmakerboughtin`). Count. Current week ONLY. | |
+| **D19:P19** | data snapshot | NS Onboarding (`1052383553`). Count. Current week ONLY. | |
+| D20:P20 | formula | `=IF(SUM(D16:D19)=0,"",SUM(D16:D19))` | |
+| D23:P23 | formula | `=D11/<weekNum>*13` | Implied Forecast (Net New count only) |
+| D28:P28 | formula | `=$D$4` | |
+
+---
+
+## `3b. Customers - YTD` (counts, monthly)
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| **D7:O7** | manual | Monthly count targets | _TBD - user to fill_ |
+| **D8:O8** | data monthly | Derived from `3a!D11:P11`. Weekly count deltas → Thu-anchor bucket → sum. Net New only. | |
+| **D9:O9** | data monthly | Derived from `3a!D12:P12`. Same. Restarts. | |
+| D10:O10 | formula | `=SUM(D8)` | Net New only |
+| **D15:O15** | static | 2025 monthly Net New counts | _TBD - user to fill once_ |
+
+---
+
+## `4a. Ads Results` ($k weekly revenue — NOT cumulative)
+
+**Source is NOT HubSpot.** Pull directly from the warehouse.
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| D9:P9 | manual | Weekly targets | _TBD - user to fill_ |
+| **D10:P10** | data weekly | Warehouse query: `SUM(ci.net_cents WHERE ca.id IN (169,73,70,168,232))` per Q-week, ÷ 100, ÷ 1000 for $k. **Featured Auctions only.** | Pull warehouse-direct each run |
+| **D11:P11** | data weekly | Warehouse: `SUM(ci.net_cents WHERE (ca.category='Advertising' OR ca.id=298) AND ca.id NOT IN (169,73,70,168,232))` per Q-week ÷ 100 ÷ 1000. **Fixed Ad Sales.** | **Pull warehouse-direct — do NOT read from `weekly-comparisons.xlsx` row 86, which can be stale by $5k+** |
+| D12:P12 | formula | `=SUM(D10:D11)` | |
+| **D17:P17** | static | Q-prior-year weekly | _TBD - user to fill once per quarter_ |
+| R17 | formula | `='4b. Ads YTD Results'!Q13` | cross-tab |
+| D22:P24 | formula | Cumulative sums | _TBD - confirm exact formulas_ |
+
+**Warehouse SQL template for D10:P10 + D11:P11 (one query per Q):**
+```sql
+SELECT
+  -- bucket by Q-week
+  CASE WHEN inv.created_dt BETWEEN <W1-start> AND <W1-end> THEN 'W1' ... END AS wk,
+  ROUND(SUM(CASE WHEN ca.id IN (169,73,70,168,232) THEN ci.net_cents ELSE 0 END)::numeric/100.0, 2) AS featured,
+  ROUND(SUM(CASE WHEN ((ca.category='Advertising' OR ca.id=298) AND ca.id NOT IN (169,73,70,168,232)) THEN ci.net_cents ELSE 0 END)::numeric/100.0, 2) AS fixed_adv
+FROM fact.charge_item ci
+JOIN fact.charge_invoice inv ON ci.invoice_id = inv.id
+JOIN dim.charge_account ca ON ci.account_id = ca.id
+WHERE inv.created_dt BETWEEN <Q-start> AND <weekN-end>
+  AND ci.voided_flag=false AND ci.deleted_flag=false AND inv.deleted_flag=false
+GROUP BY 1 ORDER BY 1
+```
+Then divide by 1000 for $k before writing to 4a.
+
+---
+
+## `4b. Ads YTD Results` ($k, monthly)
+
+| Cell | Type | Source | Notes |
+|---|---|---|---|
+| D7:O7 | manual | Monthly targets | _TBD - user to fill_ |
+| **D8:O8** | data monthly | Derived from `4a!D12:P12` weekly totals → Thu-anchor month bucket → sum per month. | |
+| D9:O9 | formula | `=IF((D8/D7)=0,"",D8/D7)` | |
+| D12:O12 | formula | `=D8` | mirror |
+| **D13:O13** | static | 2025 monthly Ads | _TBD - user to fill once_ |
+| D14:O14 | formula | `=D8/D13-1` | YoY |
+
+---
+
+## `1c. Payments Pipeline Created` (hidden, $k ARR)
+
+_TBD - user to confirm cell layout + sources for 2026 columns once 1c restructure is complete. Per the existing `investor-pipeline-mapping.mdc`, this tab is paused until restructured._
+
+---
+
+## `2c. Software Pipeline Created` (hidden, $k MRR)
+
+_TBD - paused per existing rule._
+
+---
+
+## `3c. Customers Pipeline Created` (hidden, counts)
+
+_TBD - paused per existing rule._
+
+---
+
+## `4c. Ads Pipeline Created`
+
+_TBD - empty scaffold; activate when ads pipeline tracking begins._
+
+---
+
+## How to maintain this file
+
+- When a write surprises Nathan, update the affected row here with the **correct** source before next week's run.
+- Mark `_TBD - user to fill_` cells as they get clarified.
+- If a cell's logic changes (e.g., new acct ID added to a bucket), update here AND `revenue-categories.mdc` / `revenue-detail-mappings.mdc` if applicable.
+- The weekly sync agent should treat this file as authoritative; if a cell isn't documented here, ask Nathan before writing.

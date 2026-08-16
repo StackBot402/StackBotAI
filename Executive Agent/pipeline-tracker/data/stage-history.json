@@ -1,0 +1,89 @@
+{
+  "_comment": "Frozen weekly New Seller open-pipeline. $MRR from 2a Software sheet; counts from 3a Customers sheet (W1–W6, 2026-08-14). Later complete weeks are stamped from the prior live pull. Never overwrite a week that already has values. Current in-progress week always comes from HubSpot.",
+  "source": "2a Software + 3a Customers sheets, W1–W6 stage rows",
+  "weeks": [
+    {
+      "week": 1,
+      "discovery": 5220,
+      "freeTrial": 10745,
+      "proposal": 1535,
+      "onboarding": 285,
+      "discoveryCount": 56,
+      "freeTrialCount": 140,
+      "proposalCount": 14,
+      "onboardingCount": 4
+    },
+    {
+      "week": 2,
+      "discovery": 5460,
+      "freeTrial": 12420,
+      "proposal": 1725,
+      "onboarding": 380,
+      "discoveryCount": 59,
+      "freeTrialCount": 166,
+      "proposalCount": 16,
+      "onboardingCount": 5
+    },
+    {
+      "week": 3,
+      "discovery": 9950,
+      "freeTrial": 12305,
+      "proposal": 1985,
+      "onboarding": 430,
+      "discoveryCount": 105,
+      "freeTrialCount": 166,
+      "proposalCount": 19,
+      "onboardingCount": 5
+    },
+    {
+      "week": 4,
+      "discovery": 9880,
+      "freeTrial": 13395,
+      "proposal": 1740,
+      "onboarding": 1090,
+      "discoveryCount": 104,
+      "freeTrialCount": 158,
+      "proposalCount": 15,
+      "onboardingCount": 11
+    },
+    {
+      "week": 5,
+      "discovery": 8855,
+      "freeTrial": 12685,
+      "proposal": 1390,
+      "onboarding": 1005,
+      "discoveryCount": 93,
+      "freeTrialCount": 156,
+      "proposalCount": 12,
+      "onboardingCount": 10
+    },
+    {
+      "week": 6,
+      "discovery": 9905,
+      "freeTrial": 9060,
+      "proposal": 1005,
+      "onboarding": 190,
+      "discoveryCount": 103,
+      "freeTrialCount": 117,
+      "proposalCount": 9,
+      "onboardingCount": 3
+    },
+    {
+      "week": 7,
+      "discovery": 9355,
+      "freeTrial": 9705,
+      "proposal": 1055,
+      "onboarding": 760,
+      "discoveryCount": 97,
+      "freeTrialCount": 127,
+      "proposalCount": 9,
+      "onboardingCount": 8
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ]
+}

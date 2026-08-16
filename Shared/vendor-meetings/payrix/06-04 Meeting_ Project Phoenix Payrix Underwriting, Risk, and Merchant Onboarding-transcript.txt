@@ -1,0 +1,268 @@
+00:00:01 Speaker 1
+Somebody selling a toy gun. My team would know the difference between a toy gun and an actual weapon. I'd like to think that nobody makes mistakes. My team is pretty well versed in how to look at auctions and what they're looking for. I'll let Brandon talk about himself and go with that.
+00:00:24 Nate
+Looking forward to picking your brain on all that good stuff.
+00:00:28 Speaker 3
+I love it. Let's get it going.
+00:00:40 Speaker 4
+So I'll just keep it brief. Brandon Derringer, nice to meet you guys. I am head of the partner due diligence role over here. Engage with bringing on all our partners, getting to know them as intimately as possible to understand the business model. This way, we can ensure a very smooth transition when they move their business over to us, and also engage with the partners throughout the life cycle. Really just there to assist in any way I can on this call. But really great to meet you guys and look forward to delving deeper.
+00:01:14 Speaker 5
+I am going to be friendly. Brad, if you want to introduce yourself to Nate, I report.
+00:01:19 Nate
+I think Brad, I met you on one other call, but it's good to see you again as well.
+00:01:23 Speaker 6
+I thought so as well, but I wanted to double check with Nate. Good to see you again, Chris. And then Sarah
+00:01:31 Speaker 5
+Have we met before? Maybe.
+00:01:34 Speaker 1
+I've no, I don't think so.
+00:01:38 Speaker 5
+Well Sarah it's good to meet you. Are you on the underwriting side?
+00:01:46 Speaker 1
+So I'm both. My team, both teams roll up to me through underwriting rolls up through me. And so does transaction slash margin monitoring. My team encompasses a good portion of who your merchants and you guys want to interact with on a regular basis. So if you guys want to jump in, do you want to go through your questions? How would you guys like to do this?
+00:02:08 Speaker 5
+Well first off appreciate the time guys. We, we sent over that agenda. I think it's this conversation really like I want to be very collaborative. And just figure out like, how do you guys generally do underwriting? The monitoring all that like and then from a communication standpoint, How do you guys tend to engage with partners so that then we can properly message over to our customers? And I know every you know parent provider you know has different approaches. And, so we just love to learn more about like how you guys handle risk, how you handle underwriting You have all that stuff. And so
+00:02:50 Speaker 5
+Send over that list of questions so we can run through each one of those topics. But I don't know if that's a good jumping point, Sarah, for you to start riffing on the process that you guys have to roll out.
+00:03:04 Speaker 1
+As far as I know, there were some questions about what the back book would look like. When those would be brought over, it's my understanding we'll probably handle it more like a bulk upload. All of those will come onum. They will still go through KYC, KYB background checks. The only thing I can say with that is if everything's up to date, there really shouldn't be that much that falls out as far as validating information. Making sure all of the merchant information is up to date on your guys' end should really help facilitate that. I can't stress that enough. Honestly, most of the time with a lot of our partners, the biggest gap with underwriting is just not entering in the correct information.
+00:03:46 Speaker 1
+We ask for merchant information, but we also ask for personal information from those merchants. That would be their social security number, their personal phone number, their personal home address. We are doing validation as well. If that information is input correctly, we see not a lot of friction on our side because we're able to run all of our backend systems through that to verify the validity. Obviously for KYB, depending on the business model and what they're operating within, that would be the point at which we would ask for questions. For the most part, I think it's pretty standard. We will ask for what website, what's the link to their auctions, their primary landing page for their auction listings. Some of that kind of information again, their merchant site, their merchant information, like where the actual physical location of the business is and their personal information both being accurate.
+00:04:45 Speaker 1
+And making sure any website links or anything that they have that pertains to that is up to date. It's pretty seamless, honestly. We have a good portion of our book of business as far as overall on the pay rec side that auto boards. So those are ones we would never my team. My underwriting team won't even look at because they go through all of our back end system checks, and they board. Now on the transactional side. Obviously, it's going to be a little bit different, because we're going to be looking at the actual transactions that are coming through. From the underwriting standpoint, if for some reason, our system catches something or we have questions about something that they provided for information, I have a team of underwriters. They will look at that. It creates a case. We call it case management. It creates a case, and we will then reach out to whatever partner contact information you guys provide. So whoever or whatever distribution list or whatever email address, you want us to send those requests through, it'll come through and it'll say, "Hey partner, we need some information about XYZ merchant and this is what we need."
+00:05:44 Speaker 1
+Please upload or complete the following. There will be a link where you can upload information, or links to do different steps. One of the steps we do electronically is called Plaid ID. It's an identification process. I don't know if you're familiar with it at all. Basically, it's a biometric screening to validate their identities. They will upload a driver's license or a passport picture, and then Plaid will scan their face to determine if they're a real human person. Then, they will validate the validity of the information they have provided using their tools in the background. It will do some checks. If we ask for that, my team will check the Plaid link, see if it looks good, if it looks like them, and whether it passes or not. They will also look for any warning signs that Plaid provides to us.
+00:06:37 Speaker 1
+We have people fail that sometimes, so sometimes we'll reach back out and provide a new link for them to complete it. Sometimes they'll be like they sent their office manager to do it instead of themselves. That can be problematic, right? Because that's the same person, right? So as long as they're doing that and they're providing accurate information, there really isn't a ton of friction. That's the front side, and we'll correspond back and forth through that case, and it comes through a system called Zendesk. That is also where we have a whole system that we use as far as asking questions and all that. Different dropdowns that you can correspond either with us or our support teams or technical teams. That's primarily the location of that stuff.
+00:07:22 Speaker 5
+And so Sarah, we're going to be receiving the different messages inside of Zendesk, and then we will be communicating directly with our customers. Or will any of that communication go directly to our customers?
+00:07:32 Speaker 1
+It'll be through you guys.
+00:07:34 Speaker 5
+It'll all be through us.
+00:07:35 Speaker 1
+Correct. So that's kind of how our model works. Usually, when on our end, we're dealing with whoever on your team has identified to manage all of these merchants. Most companies have one or two points of contact that manage their book of business. That is as far as communicating back and forth with us. I leave it to you guys to decide how you would want that model to work. That is currently how our model operates.
+00:08:03 Nate
+Sarah, what can you want to chime in?
+00:08:06 Speaker 4
+Sorry, go ahead.
+00:08:07 Nate
+Go ahead, Brandon.
+00:08:08 Speaker 4
+So I just wanted to chime in with that. We intend to take a light touch approach for the back book. There are regulatory required checks that Sarah touched on. Those we have to run, of course. However, certain checks like fraud checks, we can eliminate those for the back book for existing merchants being migrated. That's going to make it a much more seamless process and reduce a ton of friction because we're not going to have to deal with false positive flags for false fraud flags and such. Also, I just wanted to make clear client IDV is an incidental. It's not something that we're necessarily requiring across the board. This is only if they drop out of KYC checks for some reason, which again highlights the importance of making sure there's
+00:09:00 Speaker 4
+Good info coming in off the bat, so we can avoid that step if needed.
+00:09:04 Nate
+I am curious if a variety of things could come up in this process that triggers you needing to notify us to get more information or relay something to the customer. What level of detail do we get visibility into when something gets flagged or arises? Is it like do we get to see the specific information that triggered it, or is it more of a generic request? Do you have an example, just to help me understand what we'd be looking at?
+00:09:35 Speaker 1
+Obviously, we can't go through all of our models. But a lot of times if we're asking for information on the underwriting side, it'll be pretty specific. We'll be like, It's failing something here. We need some additional information. And honestly, from my end, it's eighty percent of the time. They didn't put in the right information. That is usually it. My team will try to figure some of that out on their own and make modifications if they can. Somebody fat fingered something and we can validate it through a different source. We will try to make some updates as we can. As we feel at liberty, we should. But we also have to do our due diligence to make sure that we're not dealing with that person, and it's not a situation of stolen identity or there's some sort of other things going on there.
+00:10:26 Speaker 1
+And those are the kinds of things that do pop up when somebody's onboarding. There could be issues with matches like that, where identity theft was claimed a year ago at a different processor. OFAC checks and AML type checks, those things are also being done in the background. But again, if everything is current, we're going to just basically reach out and say, hey, this information isn't matching. Can you provide this information or can you update it? Those are the most common ones. Now as far as on the transaction side, if we want to go into that area.
+00:11:00 Speaker 5
+Sorry, not yet. Go ahead. Still on the onboarding side or what I said? What's the typical timeline if we were to get our customers to provide stuff immediately from there? What's the turnaround?
+00:11:14 Speaker 1
+It's fast. My team's turnaround time is usually around a couple of hours. Our service levels get us two days, but we work stuff relatively fast during the week. Now we don't have a team on the weekends, so it's a little slower then. During the week, you could plan to see if it's during traditional business hours. Somebody's going to reach out to you within a couple of hours. It's pretty fast, and you will see a lot of correspondence going back and forth throughout the day.
+00:11:44 Nate
+So assuming the merchant is responsive and has their information in order, that could be very twenty four, forty eight hours sounds like easily.
+00:11:53 Speaker 1
+For sure. And it's as long as they want it to take because sometimes we'll send in stuff, and we'll ask for stuff, and then it'll just sit there waiting for somebody to reply or provide information. We have tools available that you can see which ones are still sitting out there, ones that you need information on. Your support team will be able to help you get all that stuff reporting set up for that.
+00:12:17 Speaker 5
+Sweet That's helpful All right Sorry about that No.
+00:12:20 Speaker 1
+That's great. Good questions. I would want to know that too. And obviously, there's always going to be fluctuations in time and time of year. And if we have a ton of clients trying to board a bunch of clients at one time, that might be a little bit longer. But traditionally, as far as I've been here, it's usually very fast. Do we want to head into the transaction awareness merchant monitoring side now? Do we feel like we have any more questions about the underwriting side?
+00:12:52 Nate
+I think we can move into that side of it, and that the risk transaction side would also apply to rerunning the back book of business through it when we bring them over. So it covers a little bit of both.
+00:13:09 Speaker 1
+It will. Obviously our models learn, so when they're looking at new merchants on our platform, it's going to try to figure out what's going on. When it does that, even if it queues up for one of my transaction risk analysts to look at, they're going to look at all of that same information. So for example, if we have a whole bunch of the back book basically on my side, I would say it kind of auto boards like we put them all on, they're ready to go. And everything checks out when they start transacting. Some of those accounts will come to my team and they'll start to look right. They're going to look to see if this auction looks right. Does this, what are they selling? Do they have a history of selling this stuff?
+00:13:50 Speaker 1
+They'll go to your website, take a look. Have they been up for how long? And obviously, my team is going to look for stuff that you are going to typically look for auctions. So there'll be times where we might ask for some authenticity information, especially for those like super high dollar, super high risk items that are up for sale.
+00:14:12 Nate
+I would love to hear more about that, especially with your background at PayPal and in the auction world, because I have seen in the past that auctions aren't always as consistent. Someone may have an auction every other month, once a quarter, every week. It varies. They may fill out their onboarding form and say they estimate they're going to transact fifty thousand dollars a month, but they land a big consignment and it's one hundred and fifty thousand a month, and that sets off some sort of a risk indicator. So I'd love as much information as you can share on what that looks like.
+00:14:45 Speaker 1
+I think as much information you can provide about each merchant is great. Because if we know we're going to have a merchant, we usually have certain daily transaction limits that we automatically set up on account. If you know that you have a merchant that's going to blow up, they're going to have a whole bunch of stuff all of a sudden. It's always great if you do that because then we can adjust some of those rules on the back end for that. Part of the reason those rules are in there is to make sure that something crazy doesn't happen. Like if it goes outside of their normal behavior, and that would be instead of transacting normally like twenty five thousand dollars a day, they're going to have a week where they're transacting at four hundred thousand dollars a day. Then we can adjust some of those rules or even temporarily adjust them just so that we know that we can expect that.
+00:15:31 Nate
+Is that something that we discuss and set up or build prior to this partnership? What is that like industry profile? Because an auction profile is different than a hotel.
+00:15:45 Speaker 1
+For sure. I think obviously, we usually set it up for your whole book of business, right? Like, so all of yours, but we do it. We can also do it at a merchant level as well. So if you have specific merchants that do a ton of volume, then we will need to make those adjustments for those merchants, right?
+00:16:06 Nate
+So the conversation is something we can collaborate on leading up to this. We can look at that industry profile together.
+00:16:11 Speaker 5
+Absolutely. What are some of those criteria that would be valuable to send over to you guys in advance of boarding a new merchant? Like volume seasonality category type like
+00:16:23 Speaker 1
+What are you as much information as you can provide some of those fields will have to be manually adjusted for each merchant right but as we get that information we'll be able to adjust it for each one especially if you're bringing over some of your bigger ones you might you guys might decide when you start to just move some of those over you might start with a certain group of ones that you want to see how it works and then we make the modifications we see kind of like make the adjustments that's needed and then it better prepares us for when you bring those really big ones but usually when you're bringing a really big one
+00:16:57 Speaker 1
+Part of the application process is how much volume you expect to process. So what is your annual transaction volume? That gives us an idea of what we can expect. I also want to highlight that depending on the volume and I don't know how big some of your individual merchants are, if you have any that are really huge, there's a potential that we would pull credit on them. We don't traditionally do that unless it's over a certain volume processing.
+00:17:28 Speaker 1
+And that would probably be your very largest ones. That's not too different than industry standards on that.
+00:17:36 Speaker 6
+And Kristen, we'll try to because we have access to some of the data, we'll try to offer you guys that. We'll go pull all the data we have, you guys that we can go pull. And so we can do some of that. But if there is a historical part on your side that the numbers don't tell us, then that's probably where it'd be helpful.
+00:17:57 Nate
+That's a follow up question on that. If I think this is great, we set up this profile, we understand the customers and that helps us identify these when they come through. So if something sets off the risk meter and there's a flag, what do we expect there? Is there a notice to us first? Does it go directly to the customer? There are different scenarios. I know depending on the risk type, but how does the partnership look between us there?
+00:18:28 Speaker 1
+I can tell you if you've had when you're talking about activity. So say for example, we notice our system dictates indicates all of a sudden, they usually only do twenty five hundred dollars a day, and then all of a sudden, they're doing fifty. We get a report every day that says hey this volume is increasing. We probably need to up their transaction limits. We will go in, and we'll take a look to see what's going on. We might reach out most of the time, we'll just go in and adjust the limits ourselves and some a lot of times on those cases. We'll see a note that has come in that says, "Hey guys, they've got a huge selling something off. They're going to this huge whatever it is, and they're going to be selling a bunch of things." That's usually we try to predict as much as we can on the front end and make the adjustments before you have to reach out to us. But if it comes out of nowhere, I'll use an example. We have a partner that does campsites.
+00:19:24 Speaker 1
+And they decided to have a one day booking sell off where they were going to do it. They went from five thousand dollars a day to five hundred thousand dollars in one day. We weren't prepared for that and they didn't tell us.
+00:19:39 Nate
+Soum So what happens then? That's what I'm really curious.
+00:19:44 Speaker 1
+Give me something like hey, they're not having trouble transacting. It looks like they might have hit their limit, and they hit it by noon. There's some responsibility on your end to let us know if some behavior is going to be changing with your merchants, as much as you know. And when we get those, we go in and we make the adjustments. It's a hiccup. It's where the communication comes in.
+00:20:13 Speaker 5
+I guess Sarah in that example, did you guys go to the campsite first? Or did you go to your partner first, or do you go directly to the customer and then shut off access entirely?
+00:20:28 Speaker 1
+On our particular thing, they reached out to us because we didn't know at first, we weren't aware. I mean because they, yeah, because we have those transacting volumes that we have established for them. So then yeah, it was just, it was probably not the greatest experience because all of a sudden, some of those people were trying to pay, and they were getting failures because the limit had been reached. But they were so far outside of what we could have. When somebody does five hundred times of what their traditional volume is, there are thresholds set in place to just prevent catastrophic things from happening from a financial perspective. So once we figured that out, then obviously we adjusted as we could. It was a good lesson and a good reminder to that camping partner, hey.
+00:21:16 Speaker 1
+You guys are seasonal, so you probably need to go and figure out within your merchant book who's going to have a big sell-off. It's probably a good time to rebook at what they're set up to do.
+00:21:27 Speaker 6
+Sarah, I was jumping in Nate because you guys have asked a few times. We unless there is something severe we're never going to your merchants. Like you've got Sarah I can't even think of an example of that. We are always going to come to you.
+00:21:44 Speaker 1
+Everything's going to be through you. So the discussion and the back and forth, our relationship is with the partner, which is you guys, right? So we'll go to you with the questions like what's going on here? Do you know what's happening here? My team will, a lot of times, especially on the transaction side, we're going to look at everything, and we're going to try to figure out for ourselves. So we'll look at all their past history. We will do deep dives on all the backend systems that we have access to. If we can piece it together, we'll look at their past business information. Like we have access to a lot of stuff, and so my team is expected to go and do some of that digging to figure out what's going on with that particular merchant. But if they normally sell
+00:22:36 Speaker 1
+Historic tractor parts, and then all of a sudden, they're selling a hundred thousand dollar Ty Cobb baseball. We're probably going to ask a few questions about what has changed with their business and are they going to continue to do that? Is there some if they could provide some sort of appraisal or authenticity agreement so that we understand that. I think my team's pretty good at figuring out when somebody is in the business of selling certain types of stuff. When somebody's selling a hundred Louis Vuitton bags for half of what they cost online, we might ask, hey, we can't find your website or where you sell from or any of that. So tell us a little bit about your business model? How are you acquiring these? That kind of stuff.
+00:23:21 Nate
+And when those happen, this is from an example we had. Someone expected volume was here, and they had a week where they were way up here, and it froze their account. I think they suspended their account. I think they weren't able to pull the funds after the sale because it set off flags. So we had a hard time communicating with our payment provider at the time. What happened? What was the information? What do we do? How do we get that unlocked? It was painful for the customer.
+00:23:57 Nate
+Just trying to minimize that is the goal.
+00:24:03 Speaker 3
+So we have a government, in fact, Curtis and I. We had a government pay, I think, a three or four hundred thousand dollar tax bill and something happened. The money got held. They called us because they were going to be late. You can imagine the penalties on the tax bill that didn't get paid. We got hold of Jess from Sarah's team.
+00:24:26 Speaker 6
+And within a couple of hours, we were able to release it. We had to do our work, but we had a release before the end of the day. It was a good example of partner to us, us to risk. The partner actually called us, Curtis and I, and then risk got involved super quick. We had a release; it took a couple of hours, but we had a release before it hit an issue. We knew the priority of it, so that's a good example of what you just described in real life for us.
+00:24:52 Nate
+So our team would get some sort of notification that says this was suspended, frozen, whatever the risk flag was. So we can reach out to the customer, communicate that and what is needed to get it back.
+00:25:07 Speaker 1
+Our process is a little different. So I always laugh, because using past experience, like the PayPal side, they would just shut you down. You are not transacting, you are not doing anything. That's not how we were. We would ask questions about it, but we're not going. Traditionally, we don't do disbursement blocks or a lot of that kind of stuff unless we really feel like something really bad is happening here and it's gone off the rails. Most of the time, we're going to ask questions about the transaction. Hey, we see this transaction happening. Can you tell us a little bit more? I see you are doing this. Tell us a little bit more. Even if we were to put a disbursement block, that would be with usually they have set up withdrawal schedules. It's usually like.
+00:25:54 Speaker 1
+Once we get the information back, we just release the disbursement block. It's not a situation where we're going to prevent you from continuing to receive funds. It's more like we're just going to prevent you from withdrawing it while we're asking questions. Does that make sense?
+00:26:08 Speaker 6
+That's what happened in the example I gave Sarah. And so you, we didn't block anything. It's just they said oh, we didn't see the money hit and so they were expecting and they didn't. In this case, we didn't see it that they called us like the partner called us right away and then we jumped on it. In a lot of cases
+00:26:24 Speaker 4
+We see it first. And I would just add, for our scale, I think any partner would consider us exceptionally nimble to deal with these types of situations because they do come up. And I think that's one of our strong points. They come up, and we get to the heart of the matter and often will resolve these things without having a payment disbursement schedule affected. Depending on how quick the merchant gets back to you and you get back to us with the information that we're looking for, we look to avoid having any disruption to business whenever possible.
+00:27:02 Speaker 1
+And we're, I would say as far as our operating model, we really don't want to get involved. I've got, ideally, and we work very closely with our data science team. So we're constantly looking at individual partners and asking, hey, I don't know why this keeps triggering. There's no issues here. Why do we keep seeing these ones? We shouldn't be looking at these. And they say, okay, let me adjust that for this particular partner. You're right. We're not seeing a lot of loss here. I mean, obviously for auction stuff, some of our bigger concerns are more like chargebacks and some of that for authenticity and those kinds of things. If we start to see an influx of chargebacks, we'll reach back out to you and be like, hey, we're seeing a ton of chargebacks here.
+00:27:50 Speaker 1
+Everything going cool here, like what's going on? Is there, But we're not gonna turn you off. You know what I mean? It's like, Like it usually it's like if they hit like above, like I would say five percent. That's usually we start going like, oh so weird, but you know, we're not turning you off. If you're getting fifty percent chargeback rate now we're having a whole other conversation right? Soum and you're gonna be aware of that at that point, too. So Do
+00:28:14 Speaker 5
+You guys really have a cure period?
+00:28:17 Speaker 1
+As far as how long it takes to settle?
+00:28:20 Speaker 5
+Or, in the event that the chargeback ratio is a little too high and you are like, 'We are going to shut down your account unless you fix it in X number of days.'
+00:28:30 Speaker 1
+We just send out a warning and we're like, hey guys, stop having so many chargebacks and then we'll look. We have a run report and then we just look at it. The expectation is that you'll start to get better. I was talking about this the other day because we were just looking at our chargeback stuff in general. We don't run into that a ton. It's usually more one-off accounts than partner-related. It doesn't happen very often where we turn them off for chargebacks. I don't even honestly know. There's no one other than ones that I knew were fraud that we've had that.
+00:29:12 Nate
+One example I came across was a customer that sold a high quantity of low dollar items. But one of the items in that sale was a higher dollar item, which got a chargeback. So it looked like it was a larger percentage of the total sale, but it was really one item. From my perspective.
+00:29:44 Speaker 1
+And sometimes, even if the percentage is higher, we'll see that it's that one item that caused that one thing. But the velocity of the volume of payments that come through.
+00:29:59 Speaker 3
+Is what we're really concerned about. There were some indicators on this particular account.
+00:30:17 Speaker 3
+One half of the left side proves the superior over.
+00:30:47 Speaker 3
+In-depth teams are that kind of thing.
+00:30:49 Speaker 1
+And then, with the more advanced things, we'll be interested to have them come on as we learn more about how they turn off and how the stuff is following up on learning.
+00:30:59 Speaker 3
+I think it's going to have to be a really sort of policy position for all of our students. They're all driven by teaching needs. We'll take account of what else you need from us in terms of support and resources.
+00:31:18 Speaker 3
+Hopefully that causes some good feelings there to know that at least there's eyes on things. Our team is full of technical people who are not necessarily modelers, but see the bigger picture.
+00:31:39 Nate
+I think what would help the most for us along the way is understanding as much of the details as possible. What triggers risk and what doesn't, you can share. I know you can't share all of that, but letting us understand what that is so we know it when we see it and then working with us to make sure those are the things we're looking at and which something to do.
+00:32:01 Speaker 3
+Great. And so it's not going to be easy for me to provide what I think you're asking for. It's usually a good idea to go through what the house calls already, in case there's something that you know is going to be a problem. That will probably trigger for review. What we're not going to do is actually go through and look at every single thing that's on the list.
+00:32:56 Speaker 3
+But again, we don't want to sell it like something that's so out of the business. And then all of a sudden, they're selling something that's completely different.
+00:33:27 Speaker 1
+Can't tell the difference between somebody selling off a storage unit versus someone.
+00:33:36 Speaker 3
+I don't like when someone's selling five signs, that's probably gonna cause a little bit of concern, but if they have one.
+00:33:57 Speaker 3
+Someone with ten Jordan rookie cards isn't in comments.
+00:34:44 Speaker 3
+Might have multiple.
+00:34:46 Speaker 1
+Things that's the business of what they sell. If they sell used parts of things, they might have ten different types of carburetors that they sell. That's fine. That's what they do. We're able to distinguish between the things.
+00:35:05 Speaker 1
+Anything else? What else? Let me look at the list. Make sure we're not missing anything.
+00:35:09 Speaker 5
+And that was the bulk of what I wanted to chat through. I think it's really encouraging to hear that you are not just going to freeze an account asap. There is some consultation that will be done before anything would happen. And you guys seem very quick to respond as well. What's really nice to hear is that we can help provide you guys with more context about this customer up front as we're boarding them. It would be great to partner with you guys and figure out what may trigger risk over time so that we can become proactive. Customer, if you are going to have a huge volume, please let us know in advance or if you are going to be selling.
+00:36:04 Speaker 5
+Very expensive items and typically your ASP was very low. Let us know or if you're gonna be shifting categories, that's gonna be flagged by risk. So let us know so we can let Payrex know. Some and I think we'll be able to figure out what those items are over time. But I think you gave us a good start and a good feel for how we can better partner with you guys. Sorry, go ahead.
+00:36:27 Speaker 6
+Sorry Chris, sir, we could probably do a top five. Your average tickets are way out of bounds. Your average sales are way out of bounds. There's a product issue. Sarah, is that possible? The thousand UCA is not possible. Can we give the out of bounds ones that give us heartache at least a kind of monitoring status instead of not monitoring status? I'm saying that wrong. Things to look out for.
+00:36:53 Speaker 4
+High level flags. I would also add to that long periods of inactivity, merchants not active for 11 months, and then all of a sudden they start transacting. Something like that, traditionally from our perspective across all organizations, would be a yellow flag that we want to look into more. But I think you'll see as I think you guys are understanding from our discussion, it's really more of a white glove situation. It's not in terms of the initial onboarding. We don't do what's called progressive onboarding, where we onboard everyone and then just slam on the brakes once they hit a thousand dollars. We don't do that at all.
+00:37:29 Speaker 4
+It's not our M O. And same with transaction risk, we don't take like a hey, let's just freeze the whole portfolio or freeze this merchant. We take a very light touch as much as possible and reduce friction. And part of that is because many of our partners have a higher touch sales cycle. They have interaction with these users before they are submitted to us, especially with a back book. So that provides comfort. But on the flip side, we do have tools to accommodate more of a product led sales strategy. Instant sign up. We are going to have something to solve for that. Let's say for the front book, depending on how you or other partners are submitting, I'm not sure if you're planning to submit new merchants via direct API integration or our white label submission form. But we have what we're currently calling zero touch underwriting.
+00:38:27 Speaker 4
+It's something we're rolling out now, but right now it's limited to our white label form. So partners who are submitting merchants via our form. Eventually it's going to be rolled out to all partners, so even partners who are submitting via their own direct API form. What that's going to do is it's going to eliminate a lot of friction on the front end, a lot of back and forth because it's going to put the checks in the form itself rather than have them submit the form, have it go through a human and have us request certain documents. Everything's going to be automated into the form. We're going to have a tighter series of automated checks in that actual submission process. That's something to think about for NetNu. If you end up pivoting to a more product led strategy.
+00:39:11 Speaker 1
+We're betaing that right now with a couple of current partners. So Brenda said, it's a lot more upfront verification process. It's layering that plan in there and a few other checks. The goal is that they go through that process with as minimal touching as possible, and that they're just boarded.
+00:39:37 Nate
+One more question, and it may be the same answer here. But if you're reviewing an account, how do you handle prohibited items? Is it the same way that you handle these other risk flags?
+00:39:51 Speaker 1
+For sure. It's a little bit different, because obviously prohibited items you are starting to move into things. So firearm stuff, we're always going to request a license for those. I saw a list of some of the ones that might come through. Those ones will definitely want to look at a little bit differently on your back book. Yeah, we're going to look at all of that kind of stuff. Are you expecting a lot of items like.
+00:40:20 Nate
+Occasionally an auctioneer takes a consignment sale, a retirement sale, somebody you know dies and they sell all the contents of the home. There's a World War Two item in there that shouldn't be. Or the other day we had a Bitcoin actual coin, not the Bitcoin itself. That was flagged by the risk team as someone selling actual Bitcoin, and they got a termination notice for a novelty coin. And so making sure we don't have that type of situation is.
+00:40:53 Speaker 1
+I don't want to say never, but it would be pretty rare on our side of the house for that to happen. Because again, we're looking at a lot of stuff in real time on our site. So I would like to think that my team would be able to distinguish if, for some reason they were to ask, that would be a simple like hey guys, that's not a real let's we're not selling, selling crypto over here, that's just a physical coin. Like it's literally, and usually like on those listings too, you look at least they take a picture of the coin. Like it's so it's like it's usually pretty clear. So I like to think we will do that. But I mean, if there is something that comes down the wire where you are like you, you accidentally held this, it'll literally be we'll send a message because we're gonna. We're gonna reach out anytime we hold a payment or we have a question about a payment.
+00:41:44 Nate
+In that instance, even if a mistake were to happen, that notice would come to us. Even if it were as drastic as a termination. We would know because in this instance we had no idea. The customer came to us and said, 'We got a termination notice' and we're like, 'What happened?'
+00:41:59 Speaker 1
+Oh no, everything will go through you guys. We don't communicate with the merchants. We communicate with you. So that's where the dialogue goes back and forth. We would say, 'Hey, I'm not sure what's going on here, but your merchant listed this and it's weird. This is going on or we see some sort of violation here.' That's really helpful for us.
+00:42:19 Nate
+So we could be like, hey Sarah, we got your notice but Bitcoin isn't an actual piece of currency. Can we review this and you would work with us?
+00:42:31 Speaker 1
+So then we would go back and review it and we'd be like, okay, sounds good. And again, my team works up really fast. We would send out the request for information about it, and then we would get it back. Usually that's all resolved within the same day. Unless you are struggling to get information from your merchant about what's actually going on. A couple of times one of the care partners would say, hey, I don't know what's going on over there. Let me reach out to them. I've got a message out to them. I'll let you guys know later. And so we're like okay sounds good. Yeah, there is very heavy back and forth.
+00:43:07 Speaker 1
+That happens, and you'll have escalation channels that are outside of that as well. For example, somebody does something and you're like, 'Whoa, what happened here?' You'll have somebody assigned to your account at a partner level that you can reach out to your partner manager and be like, 'I don't know what's going on with risk, but something happened here. Can you just this is some information,' and then they will reach out to me. They'll say, 'Hey Sarah, but if you guys have concerns with that, when you guys kick off, we can definitely have a more regular cadence at the beginning until we feel good about everything, so that if anything comes up, we address it at a senior level more quickly.' If that makes sense, soum.
+00:43:50 Nate
+That would make me feel better knowing that we have the ability to come to you and discuss some of these or build that in. And if you have major risk policy changes behind the scenes, if that gets communicated, we can just be in the know as we work through these with the customer.
+00:44:13 Speaker 1
+And it's because usually what'll happen is you'll be assigned a partner manager, and they'll have like usually a weekly meeting with you. One of us can join that meeting. Or if we need to add additional meetings, just to tell you guys to feel good about everything that's happening as you board. And if you have any questions that come up, you'll feel like no matter what, you're going to have a chance to meet with somebody at a certain time every week to get some of those things addressed and have a conversation. But obviously we'll be available outside of that as well. At least from this kind of perspective.
+00:44:44 Speaker 5
+Makes sense. I did have one last question. You jogged my memory on one. If we were to migrate a merchant over from a different PSP, let's say PayPal as an example that maybe had fewer prohibited items, and they had all these items listed on their site that they've been selling historically, but now they're going over to PayRigs where you guys do prohibit several of these items. And if they sign an affidavit saying, 'we are not going to be selling these prohibited items,' and they do not sell the prohibited items, my concern is they might not pass underwriting in the first place because you would look at their.
+00:45:29 Speaker 5
+Previous, sold auctions and whatnot, and perhaps you'll see a bunch of prohibited items. Is that fair?
+00:45:35 Speaker 1
+I guess it. I am just trying to think if I've had any instances of that. It's Edge Casey.
+00:45:44 Speaker 5
+It's Edge Casey. And even if they are a current merchant with Payrix, and you guys aren't often looking at previous historical transactions of when they were with a different PSP.
+00:46:01 Speaker 1
+Mean we might if we're looking at their history, with you guys, we might see some stuff on there. But if it's not anything that they're currently selling or that they have listed recently, I don't really know what I'd see. One example:
+00:46:14 Nate
+I have an example. We had a customer, a licensed auctioneer with a good business and valid, above water everything. He got denied in underwriting because a sale he had run several months back had a World War Two Nazi item in it, which is prohibited. Going forward, I think they should have allowed him. They denied him, and he was never able to get onboarded from a historical event. He would have signed an attestation that he wasn't going to sell that going forward, but he didn't get to.
+00:46:44 Speaker 1
+And I would say every once in a while, we have an attestation that we'll have them sign. For example, sometimes we'll bring on vet spot type places. Sometimes they will do things that aren't allowed on the platform. They'll be selling prescription drugs, and we don't allow them to sell prescription drugs through our service. So we would say, hey, you can't sell this. You can't list this and sell this through us. Or if you want to do that, you have to have proof of another processor that you are selling through. We would basically ask for some sort of association.
+00:47:20 Speaker 1
+That's more what we would deal with as far as that goes, but that's usually the only activity we see. I'm trying to think which ones have come up recently where we've done a little bit of that.
+00:47:35 Speaker 5
+It'd be great just to be known or notified that this is why we might be denying the customers. So then we can let you guys know, hey, they're not supported here.
+00:47:49 Speaker 1
+As far as how we do underwriting, we're looking at them from a QSTQA B perspective, but we're just looking to see that the business is a business. We're looking to see if everything matches up. We're not going into the depths of things they sold twenty years ago. As far as our underwriting procedure goes, that's just not how we do it. We don't go that granular.
+00:48:19 Speaker 1
+That's interesting though. We would not deny them for something that they did doubt in the past. That's something on there. Now if they had forty of them and that's what they were currently selling, that would be another story.
+00:48:34 Speaker 4
+Sarah, let's say we flagged a merchant and they had one prohibited item among a hundred non-prohibited items. We wouldn't necessarily shut them down. I think we would send them a warning.
+00:48:45 Speaker 1
+We would send them a warning and say, 'Hey, you can't sell this. Don't sell this.' And we would say, 'You understand, right?' And they would respond back, 'Oh yeah, sorry about that. We've removed it, or whatever it was, or we refunded it, or we've whatever the situation might be.' But no, we're not going to shut them down for one item out of thirty. It would just be because a lot of times when we see that, we know it was an accident or something they didn't realize at the time. We don't assume ill intent upfront.
+00:49:18 Speaker 1
+That I would say that is probably the thing that is quite a bit more different over here than I have dealt with in the past from others.
+00:49:26 Speaker 4
+Do you know if it's fair to say that if there's any prohibited activity that the merchant is found to be processing, that is included in the prohibited activity schedule in our sub-merchant terms of service? I don't think they would necessarily need a standalone attestation. I think it would be covered in our sub-merchant terms of service.
+00:49:41 Speaker 1
+That's right. Brandon, the things that we do with asset acquisition agreements are more like rent to own. We're doing a lot of that right now.
+00:49:48 Speaker 4
+Like real estate.
+00:49:50 Speaker 1
+Real estate. I'm gonna be honest, sometimes we have. I'm gonna give you an example that's gonna make you giggle. We have. Sometimes it's just. That's why I love us. We will have, like, we'll board gentlemen's clubs, right? They are allowed to take payments for food and drink and an entrance fee. They are not allowed to use that account for other services that might be provided at a gentleman's club. If we see those that have been provided, we would then go back to them and say, 'We need to have you sign this and agree that you will do that in the future.' And usually for those ones, it's usually they're on our platform for a while. And then all of a sudden, they're like, 'Oh,' It's been so smooth so far. Let's go. Let's try this. But those are, like I said, so few and far between. Like it's pretty rare but a lot of times.
+00:50:40 Speaker 1
+Probably the ones we see the most are usually pharmaceutical sales. So far, you've seen a lot of sales.
+00:50:52 Nate
+I really appreciate talking through this. I've done this for many years. I haven't had great visibility into all of it, so with a new partnership, I think this makes me feel better going into it. I really appreciate all the info you gave today.
+00:51:11 Speaker 1
+Absolutely. And we want your business, and we want you to keep it. It definitely sounds like our process is probably a little bit different than what Global was doing. But that might make it the better choice for you guys. So anything else that we can do? I definitely understand. One thing, if you think of anything else, let me know. We'll be glad to reach back out.
+00:51:32 Speaker 5
+No good to go. I can madeum. I'm excited about this partnership.
+00:51:42 Speaker 3
+Alright. Thanks, guys. For the Russian postcards. Thank.
+00:51:55 Nate
+You all.

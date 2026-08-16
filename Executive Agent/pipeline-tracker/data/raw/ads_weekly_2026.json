@@ -1,0 +1,14 @@
+{
+  "source": "warehouse fact.charge_item via user-hibid-mcp run_query",
+  "pulledAt": "2026-08-16",
+  "unit": "USD (ci.net_cents/100)",
+  "weeks": [
+    { "week": 1, "featured": 59090, "fixed": 30335 },
+    { "week": 2, "featured": 66065, "fixed": 46935 },
+    { "week": 3, "featured": 71690, "fixed": 42310 },
+    { "week": 4, "featured": 72660, "fixed": 46670 },
+    { "week": 5, "featured": 89650, "fixed": 37845 },
+    { "week": 6, "featured": 77755, "fixed": 65435 },
+    { "week": 7, "featured": 62220, "fixed": 55970 }
+  ]
+}

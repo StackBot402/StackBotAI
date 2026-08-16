@@ -1,0 +1,220 @@
+---
+description: Standalone Executive Summary workbook — weekly snapshot workflow
+globs: ["Executive Agent/revenue/**", "Executive Agent/scripts/**"]
+---
+
+# Executive Summary Workbook — Weekly Snapshot Workflow
+
+## File
+`Executive Agent/revenue/spreadsheets/executive-summary.xlsx`
+
+## Purpose
+A standalone, exec-facing workbook that:
+- Always shows the most recent Saturday's view (the **`Latest`** tab)
+- Archives a frozen snapshot of every week as its own tab (named `<YYYYMMDD>_Week <N>` — same date format as the sales weekly snapshot)
+- Tracks week-over-week trajectory in a single **`Trends`** tab
+- Is **self-contained** — embeds mirror copies of the source data so it doesn't break if other workbooks move and doesn't trigger Excel's "Update Links?" prompt on open
+
+## Tab Layout (left → right)
+| Tab | Visibility | Purpose | Data behavior |
+|---|---|---|---|
+| `Latest` | visible | Always-live view of most recent Saturday | All formulas; `C5` editable to rewind |
+| `Trends` | visible | One row per archived weekly snapshot, sparkline column | Net Revenue is live; Pipeline + Coverage are pasted at snapshot time |
+| `<YYYYMMDD>_Week <N>` | visible | Frozen snapshot per week (e.g. `20260418_Week 16`) | Hybrid: revenue is live SUMIFS (auto-corrects last 2 wks per `revenue-weekly-workflow.mdc`); pipeline + top movers are pasted values |
+| `_data_2026` | **hidden** | Mirror of `daily-revenue-detail.xlsx` 2026 sheet | Refreshed every weekly run |
+| `_data_2025` | **hidden** | Mirror of `daily-revenue-detail.xlsx` 2025 sheet | Refreshed every weekly run |
+| `_data_2024` | **hidden** | Mirror of `daily-revenue-detail.xlsx` 2024 sheet | Refreshed every weekly run (TTM category SUMIFS) |
+| `_data_pipe_summary` | **hidden** | Mirror of `2026Q2-sales-pipeline.xlsx` Summary sheet | Refreshed every weekly run |
+| `_data_pipe_payments_pipeline` | **hidden** | Mirror of `1a. Payments Pipeline` — pipeline **F17**, To-Go Coverage **F33** | Refreshed every weekly run |
+| `_data_pipe_software_pipeline` | **hidden** | Mirror of `2a. Software Pipeline` — pipeline **F19**, To-Go Coverage **F35** (same week col as Summary) | Refreshed every weekly run |
+| `_data_pipe_customer_pipeline` | **hidden** | Mirror of `3a. Customer Pipeline` — pipeline **F20**, To-Go Coverage **F36** | Refreshed every weekly run |
+
+## Weekly Run
+
+### Trigger
+Run alongside the existing weekly revenue/sales workflows on **Sunday 7:00 AM Central**.
+
+### Steps
+1. Ensure `daily-revenue-detail.xlsx` and `weekly-comparisons.xlsx` are already updated for the week (see `revenue-weekly-workflow.mdc`).
+2. Refresh the warehouse-sourced data files used by the build script:
+   - `Executive Agent/scripts/data/credits-daily.json` — daily credits via `SELECT created_dt, SUM(amount_cents)/100.0 FROM fact.charge_credit GROUP BY 1` for 2025 and YTD current year
+   - `Executive Agent/scripts/data/top-movers.json` — **established** customer movers (TTM net vs prior TTM), plus **`new_sellers`** (onboarded during this TTM, ranked by net). Regenerate via `Executive Agent/scripts/data/_build-ttm-top-movers.js` after warehouse pulls (update arrays in that script).
+3. Run the build script:
+   ```bash
+   cd "Executive Agent/scripts" && node build-exec-workbook.js
+   ```
+4. The script will:
+   - Re-mirror `_data_*` sheets from the live source workbooks
+   - Refresh the `Latest` tab (live formulas, no value pasting)
+   - Add a new `<YYYYMMDD>_Week <N>` tab if one doesn't exist for the just-ended week (creates a frozen snapshot of pipeline + top movers)
+   - Refresh the `Trends` tab with one new row
+
+### Snapshot Freeze Policy
+- **Revenue rows** in past weekly tabs use live SUMIFS against `_data_2026` / `_data_2025`. Per the 2-week refresh rule in `revenue-weekly-workflow.mdc`, only the most recent 2 weeks ever change. Older weeks are de-facto frozen.
+- **Pipeline + Top Movers** in past weekly tabs are pasted values, captured at snapshot time. They never change.
+- **Latest** tab always reflects the last script run (mirror data is only as fresh as the last run).
+
+## Top Movers — TTM YoY (category + customers)
+
+**Why TTM:** Short windows (week or month) misread subscription renewals as volatility. **By category** uses rolling **365 days** ending reporting Saturday `C5` vs the prior **365 days**, via live SUMIFS on `_data_2024` / `_data_2025` / `_data_2026` (gross billed). **Established customer movers** use the same windows for **net** (billed − credits), from a weekly **warehouse snapshot** in `top-movers.json`.
+
+| Tab section | Window |
+|---|---|
+| By Category | `C5-364` → `C5` vs `C5-729` → `C5-365` (gross) |
+| Established customers (snapshot) | `<_ttm_start_ymd>`–`<_ttm_end_ymd>` vs `<_prior_ttm_start_ymd>`–`<_prior_ttm_end_ymd>` (net) |
+| **New sellers** (snapshot) | Cohort: `first_evt` in **trailing 90 days** ending reporting Saturday (`<_new_sellers_start_ymd>`–`<_new_sellers_end_ymd>`); metric: net in that **same 90-day** window (ranked high → low) |
+
+**Established customers only** (gainers/decliners): `first invoice or credit date <= day before current TTM start` (e.g. TTM starts 20250419 → cutoff `20250418`) so YoY compares real prior-year history.
+
+**New sellers** (onboarding spotlight): `first_evt` **within the last 90 days** ending the reporting Saturday, with net summed over that **same** 90-day window — answers “who is truly new and growing right now?” Emit as `new_sellers` in `top-movers.json` (`first_activity_ymd`, `net_90`, `name`, plus `_new_sellers_*` window metadata).
+
+### Customer movers SQL (refresh aggregates, then update `_build-ttm-top-movers.js` or paste into `top-movers.json`)
+
+Net per period = `SUM(charge_item.net_cents)/100 − SUM(charge_credit.amount_cents)/100` (by `invoice.created_dt` / `charge_credit.created_dt`). Use two passes: top **positive** deltas and top **negative** deltas by `ABS(delta)`, or one ordered list.
+
+Pattern (replace YYYYMMDD bounds with your reporting Saturday’s TTM / prior TTM):
+
+- **This TTM:** `invoice.created_dt` / credits `created_dt` from `<ttm_start>` through `<reporting_sat>` (365-day inclusive window ending on reporting Saturday).
+- **Prior TTM:** same length ending the day before this TTM starts.
+
+```sql
+-- Example bounds for Sat 2026-04-18: TTM 20250419–20260418; prior 20240419–20250418; established first_evt <= 20250418
+SELECT t.customer_id,
+       COALESCE(t.ttm_net, 0) AS ttm_net,
+       COALESCE(p.py_net, 0) AS py_net,
+       COALESCE(t.ttm_net, 0) - COALESCE(p.py_net, 0) AS delta
+FROM (
+  SELECT customer_id, SUM(amt) AS ttm_net
+  FROM (
+    SELECT ci.customer_id, SUM(ci.net_cents) / 100.0 AS amt
+    FROM fact.charge_item ci
+    JOIN fact.charge_invoice inv ON ci.invoice_id = inv.id
+    WHERE inv.created_dt BETWEEN 20250419 AND 20260418
+      AND ci.voided_flag = false AND ci.deleted_flag = false AND inv.deleted_flag = false
+    GROUP BY 1
+    UNION ALL
+    SELECT customer_id, -SUM(amount_cents) / 100.0
+    FROM fact.charge_credit
+    WHERE created_dt BETWEEN 20250419 AND 20260418
+    GROUP BY 1
+  ) u GROUP BY 1
+) t
+FULL OUTER JOIN (
+  SELECT customer_id, SUM(amt) AS py_net
+  FROM (
+    SELECT ci.customer_id, SUM(ci.net_cents) / 100.0 AS amt
+    FROM fact.charge_item ci
+    JOIN fact.charge_invoice inv ON ci.invoice_id = inv.id
+    WHERE inv.created_dt BETWEEN 20240419 AND 20250418
+      AND ci.voided_flag = false AND ci.deleted_flag = false AND inv.deleted_flag = false
+    GROUP BY 1
+    UNION ALL
+    SELECT customer_id, -SUM(amount_cents) / 100.0
+    FROM fact.charge_credit
+    WHERE created_dt BETWEEN 20240419 AND 20250418
+    GROUP BY 1
+  ) u GROUP BY 1
+) p ON t.customer_id = p.customer_id
+JOIN (
+  SELECT customer_id, MIN(d) AS first_evt
+  FROM (
+    SELECT ci.customer_id, MIN(inv.created_dt) AS d
+    FROM fact.charge_item ci
+    JOIN fact.charge_invoice inv ON ci.invoice_id = inv.id
+    WHERE ci.voided_flag = false AND ci.deleted_flag = false AND inv.deleted_flag = false
+    GROUP BY 1
+    UNION ALL
+    SELECT customer_id, MIN(created_dt) AS d
+    FROM fact.charge_credit
+    GROUP BY 1
+  ) x
+  GROUP BY 1
+) fs ON fs.customer_id = COALESCE(t.customer_id, p.customer_id)
+WHERE fs.first_evt <= 20250418
+  AND (COALESCE(t.ttm_net, 0) <> 0 OR COALESCE(p.py_net, 0) <> 0)
+  AND COALESCE(t.customer_id, p.customer_id) IS NOT NULL
+ORDER BY ABS(COALESCE(t.ttm_net, 0) - COALESCE(p.py_net, 0)) DESC
+LIMIT 40;
+```
+
+Join `dim.charge_customer` for display names; emit JSON rows with `ttm_net`, `prior_ttm_net`, `delta`.
+
+### New sellers SQL (trailing 90 days ending reporting Saturday)
+
+Use **90 calendar days inclusive** ending on `<reporting_sat_ymd>` (i.e. start = `reporting_sat - 89 days` when both bounds are inclusive). Example for Sat **2026-04-18**: `20260119`–`20260418`.
+
+```sql
+SELECT f.customer_id, f.first_evt, COALESCE(n.net_90, 0) AS net_90
+FROM (
+  SELECT customer_id, MIN(d) AS first_evt
+  FROM (
+    SELECT ci.customer_id, MIN(inv.created_dt) AS d
+    FROM fact.charge_item ci
+    JOIN fact.charge_invoice inv ON ci.invoice_id = inv.id
+    WHERE ci.voided_flag = false AND ci.deleted_flag = false AND inv.deleted_flag = false
+    GROUP BY 1
+    UNION ALL
+    SELECT customer_id, MIN(created_dt) AS d
+    FROM fact.charge_credit
+    GROUP BY 1
+  ) x
+  GROUP BY 1
+) f
+JOIN (
+  SELECT customer_id, SUM(amt) AS net_90
+  FROM (
+    SELECT ci.customer_id, SUM(ci.net_cents) / 100.0 AS amt
+    FROM fact.charge_item ci
+    JOIN fact.charge_invoice inv ON ci.invoice_id = inv.id
+    WHERE inv.created_dt BETWEEN 20260119 AND 20260418
+      AND ci.voided_flag = false AND ci.deleted_flag = false AND inv.deleted_flag = false
+    GROUP BY 1
+    UNION ALL
+    SELECT customer_id, -SUM(amount_cents) / 100.0
+    FROM fact.charge_credit
+    WHERE created_dt BETWEEN 20260119 AND 20260418
+    GROUP BY 1
+  ) u
+  GROUP BY 1
+) n ON n.customer_id = f.customer_id
+WHERE f.first_evt BETWEEN 20260119 AND 20260418
+  AND COALESCE(n.net_90, 0) > 0
+ORDER BY n.net_90 DESC
+LIMIT 15;
+```
+
+Paste results into `newSellerTuples` in `Executive Agent/scripts/data/_build-ttm-top-movers.js`; set `_new_sellers_start_ymd`, `_new_sellers_end_ymd`, `_new_sellers_window_days: 90` in the emitted JSON.
+
+## Tab Naming Convention
+```
+<YYYYMMDD>_Week <N>
+```
+- `YYYYMMDD` = the just-ended Saturday (e.g., `20260418` for week ending 4/18/2026)
+- `N` = week number per `sales-weekly-snapshot.mdc` convention (week 1 starts Sun on/before Jan 1)
+
+This matches the sales-snapshot file naming convention so an exec can correlate exec-summary tabs ↔ sales weekly reports by date.
+
+## Quarter Rollover
+The pipeline mirror reads from `Sales Ops/pipeline-weekly/<YYYY>Q<N>-sales-pipeline.xlsx`. When the quarter changes:
+1. Update `SALES_TEMPLATE` constant at the top of `Executive Agent/scripts/build-exec-workbook.js` to point at the new quarter's template (e.g., `2026Q3-sales-pipeline.xlsx`).
+2. Future enhancement: auto-detect current quarter's template based on `weekNumberOf(today)` → `quarterNumberOf(...)`.
+
+## Year Rollover
+On the first run after Jan 1 of a new year:
+1. Add a new entry to `YEAR_LAYOUT` at the top of `Executive Agent/scripts/build-exec-workbook.js` for the new year, mirroring whatever new column structure the 2027 daily sheet uses
+2. Update `CUR_YEAR` / `PRIOR_YEAR` references in the script
+3. Re-run
+
+## File Maintenance
+- The hidden `_data_*` sheets accumulate the entire history of the source sheets each run. Workbook size grows ~50–100 KB per year.
+- If the workbook exceeds 5 MB or has >52 weekly tabs, consider archiving older weekly tabs to a `<year>-archive.xlsx` file (manual step for now).
+
+## What Lives Where (Quick Reference)
+| Question | Answer |
+|---|---|
+| "What's our revenue this week?" | `executive-summary.xlsx` → `Latest` tab |
+| "What did we report for Week 14?" | `executive-summary.xlsx` → `20260404_Week 14` tab |
+| "How is Net Revenue trending over the quarter?" | `executive-summary.xlsx` → `Trends` tab |
+| "What's the underlying daily breakdown?" | `Executive Agent/revenue/spreadsheets/daily-revenue-detail.xlsx` → year sheet |
+| "What did the weekly comparison KPIs (GMV, THV, ASP) look like?" | `Executive Agent/revenue/spreadsheets/weekly-comparisons.xlsx` |
+| "What does the live pipeline look like right now?" | `Sales Ops/pipeline-weekly/2026Q2-sales-pipeline.xlsx` |

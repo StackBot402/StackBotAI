@@ -1,0 +1,199 @@
+{
+  "chunk": "auctioneer_06",
+  "category": "auctioneer",
+  "total_records": 1500,
+  "themes": [
+    {
+      "label": "Auction Flex installation, workstation setup and computer-to-computer mapping",
+      "description": "Auctioneers needing help installing Auction Flex on new/secondary computers, mapping primary-to-secondary workstations, fixing OLE/network drive errors, increasing workstation counts, or transferring the program from an old PC to a new one.",
+      "count": 145,
+      "sample_ids": ["16536668-1766972330289", "25552606-1770481864416", "21053572-1766989202494", "29765480-1774557081839", "29696169-1774485081509", "26736677-1771633877291", "29108515-1773937876550", "29576171-1774398680026"],
+      "common_resolutions": [
+        "Start a TeamViewer remote session via auctionflex.com/remote to inspect both primary and secondary machines",
+        "Re-map the network drive between primary and secondary, ensuring both are on the same network/router and sharing settings are enabled",
+        "Confirm version on each workstation and email a fresh installer link, instructing 'no' to primary prompt and 'yes' to secondary when installing on additional PCs",
+        "Submit a billing request to increase the workstation/user count on the activation key, then issue and apply the new key"
+      ]
+    },
+    {
+      "label": "Cloud / AFM mobile server reset and connectivity issues",
+      "description": "Cloud users reporting that Auction Flex Mobile server, app controller, or cloud login is hanging, kicking them offline, failing to connect, or images aren't visible — typically needing a backend reboot from the cloud team.",
+      "count": 130,
+      "sample_ids": ["16932163-1766972643261", "20915655-1766989102033", "19811962-1766988439784", "30422684-1775147477186", "26110548-1771014669600", "27322417-1772224271461", "25480202-1770409875069", "23351947-1768336281864"],
+      "common_resolutions": [
+        "Submit a cloud-team ticket to reboot/reset the AFM mobile server and advise the auctioneer to retry in 10-15 minutes",
+        "Confirm correct cloud host URL (cloud##.auctionflex.com) and re-launch the app controller / go global client",
+        "Verify the auctioneer is hitting the AFM server (HTTPS link) with the correct nickname and credentials",
+        "Escalate to engineering when the issue is a known cluster-wide image upload or login outage"
+      ]
+    },
+    {
+      "label": "Uploading auctions to HiBid and post-upload edits",
+      "description": "Auctioneers uploading their first or repeat auctions to HiBid, troubleshooting 'username/password not valid' errors, uploads stuck in 'currently being processed', or changes in Auction Flex not reflecting on HiBid.",
+      "count": 110,
+      "sample_ids": ["19687329-1766988340756", "26165259-1771029087598", "24376164-1769459472978", "24043633-1769200260000", "29770136-1774557088005", "20392991-1766988773794", "24046335-1769027497508", "21168682-1766989289430"],
+      "common_resolutions": [
+        "Verify the my.hybid.com username/password matches what's stored in Auction Flex miscellaneous > company information and re-enter it",
+        "Clear/unstick the previous upload queue on the backend and have the auctioneer re-upload the auction",
+        "Walk them to Upload Auction > HiBid in Auction Flex/360 and confirm the upload after settings changes",
+        "Remote in via TeamViewer to identify mismatched start/end dates or upload settings causing the discrepancy"
+      ]
+    },
+    {
+      "label": "Image / photo upload and drag-and-drop problems",
+      "description": "Photos uploading slowly, stuck at a percentage, showing grey/blurred strips, missing thumbnails in AFM, drag-and-drop not working in cloud, or images getting corrupted on import.",
+      "count": 95,
+      "sample_ids": ["22838738-1767817881963", "24576124-1769617872324", "30750946-1775521876671", "30499130-1775176277374", "24406003-1769459496546", "30681673-1775493077382", "26896419-1771893070897", "28664547-1773448278230"],
+      "common_resolutions": [
+        "Acknowledge known cloud image-uploader issue, request screenshots/file sizes, and forward to engineering at support@auctionflex.com",
+        "Reset the AFM mobile server so thumbnails refresh and reupload functions properly",
+        "Recommend using the Auction Flex Mobile user/link for drag-and-drop since cloud Legacy doesn't support direct drag-and-drop",
+        "Remote in to verify image folder location and re-import or reupload from the lots > preview images screen"
+      ]
+    },
+    {
+      "label": "Batch clerking, invoice generation and post-auction closeout",
+      "description": "Auctioneers ending an auction and needing help running batch clerk, fixing 'bidder not registered' errors, undoing accidental clerks, removing items from invoices, or moving on to settlements after the sale closes.",
+      "count": 105,
+      "sample_ids": ["19140116-1766974249064", "24467150-1769531471062", "28833172-1773707483632", "25880989-1770856272772", "17489388-1766973068847", "28119451-1773073881020", "28120327-1773073882402", "17478918-1766973060997"],
+      "common_resolutions": [
+        "Navigate to settlements/clerking grid, identify the unregistered bidder or unsold lot blocking the batch, and clerk it as not-sold or register the bidder",
+        "Instruct user to delete the receipt or invoice in view-settlement, then re-add corrected receipt/clerk entry",
+        "Tell the auctioneer to wait — batch clerk queue is currently slow and not to re-queue or it will go to back of line",
+        "Remote in via TeamViewer and walk through batch clerk > settlements > email invoices step-by-step"
+      ]
+    },
+    {
+      "label": "Global Payments / credit card processing setup and failures",
+      "description": "Setup of Global Payments integration, invalid-auction errors when running cards, declined cards, charging late-payers, refunds for double charges, and processing-status questions.",
+      "count": 90,
+      "sample_ids": ["16740549-1766972484701", "26847317-1771864284495", "30170745-1774974691053", "26057227-1770942706757", "23651637-1768581078564", "28396109-1773261088230", "31536704-1776198669007", "16722517-1766972457354"],
+      "common_resolutions": [
+        "Verify Global Payments onboarding agreement is executed and integration keys are present in Auction Flex miscellaneous settings",
+        "Submit a request to initiate the Global Payments rep contact for onboarding, noting integration takes ~3 weeks",
+        "Transfer to or warm-handoff to the internal payment specialist or Global Payments tech support for declines",
+        "Walk auctioneer to View Settlement > Add Receipt > Global Payments to process cards on file"
+      ]
+    },
+    {
+      "label": "Bidder routing - wrong line, fraud, disputes and purchase concerns",
+      "description": "Calls from bidders or auctioneers about bidders who reached the wrong support line, fraudulent emails, bad reviews/scores, double charges, items not received, or disputes that need to go to escalation/auctioneer.",
+      "count": 100,
+      "sample_ids": ["20967152-1766989142233", "25524353-1770424279641", "23670974-1768595474088", "20264384-1766988679429", "30728589-1775507495460", "27675443-1772584289871", "30679841-1775493075113", "26534115-1771461091107"],
+      "common_resolutions": [
+        "Transfer the caller to bidder-support line or read out 833-217-5519 for future reference",
+        "Direct bidder to fill out a Purchase Concern ticket via the chat icon at hybid.com so escalation contacts the auctioneer",
+        "Explain HiBid is just the platform — refer them to contact the auction house directly for shipping/charges/reviews",
+        "Look up auctioneer phone number from the lot details and provide it to the bidder"
+      ]
+    },
+    {
+      "label": "Commission, buyer's premium, tax and quick-charge configuration",
+      "description": "Setting up or fixing commissions on consigners, configuring sliding-scale BP, removing BP from a single lot, tiered taxes by inventory type, tax-exempt buyers, federal excise tax, and quick-charges.",
+      "count": 85,
+      "sample_ids": ["30939673-1775665871280", "17059680-1766972759690", "28392856-1773261081227", "25514083-1770424270909", "28933884-1773779502798", "23468346-1768422678493", "18828113-1766974042836", "25015499-1770064294977"],
+      "common_resolutions": [
+        "Update consignment order commission via Auction Flex (remote in if needed) and recalc the settlement",
+        "Configure inventory types so taxable items use a buyer-determined tax category while exempt items use no tax",
+        "Open a development request for tiered/sliding-scale BP that isn't supported in the current UI",
+        "Walk user to miscellaneous > settings & options > quick charges to add or edit charge per item"
+      ]
+    },
+    {
+      "label": "Activation keys, license restarts and account reactivation",
+      "description": "Activation key expired, not received, name change requiring new key, reactivating a paused/cancelled subscription, or tying activation key to renamed company.",
+      "count": 80,
+      "sample_ids": ["18419782-1766973751987", "30425674-1775147479671", "25458343-1770395474134", "21725468-1766989631702", "27507169-1772483489353", "22489272-1767400283932", "25158318-1770165076820", "26753035-1771633893376"],
+      "common_resolutions": [
+        "Verify payment status, then re-issue or email the activation key and instruct user to enter it under miscellaneous > company information",
+        "Submit billing ticket for name change and have a new activation key issued tied to the new company name",
+        "Reactivate the dormant subscription in billing, set the desired number of workstations, and process new charge",
+        "Send the auctioneer the document/signing link so payment info can be added separately from the agreement"
+      ]
+    },
+    {
+      "label": "Billing inquiries, monthly charges, pauses and cancellations",
+      "description": "Questions about monthly bills, unexpected charges (insertion fee, real-estate listing fee), pausing the account for a season, cancelling subscription, or updating credit card on file.",
+      "count": 90,
+      "sample_ids": ["17377085-1766972974201", "30681673-1775493077382", "17551767-1766973114045", "20576182-1766988891282", "22280675-1767126677836", "16975246-1766972676844", "18359700-1766973724728", "19406207-1766988165400"],
+      "common_resolutions": [
+        "Pull up account in billing system, explain insertion/real-estate listing fees on the invoice, and adjust if applied in error",
+        "Email a secure link to update payment method (do not take card numbers over the phone)",
+        "Submit pause or cancellation request via billing@auctionflex.com and confirm next billing date",
+        "Walk auctioneer to my.hybid.com to manage subscription/account info themselves"
+      ]
+    },
+    {
+      "label": "Printer and printing/format issues from Auction Flex",
+      "description": "Cloud printer won't print, default printer not detected, invoices/labels printing offset or cut off, drivers missing, or label format changes needed.",
+      "count": 55,
+      "sample_ids": ["24168326-1769128302448", "23801400-1768840281597", "21051092-1766989200076", "27851965-1772757075162", "24990563-1770064277020", "20510274-1766988848088", "17847433-1766973349121", "27780548-1772670675706"],
+      "common_resolutions": [
+        "Remote in via TeamViewer to confirm the printer is set as default and the latest driver is installed on the local machine",
+        "Re-install or update the print driver before adjusting Auction Flex print settings, especially on cloud",
+        "Test printing from a single invoice/label and adjust margins or report formatting in miscellaneous > settings",
+        "Escalate offset/format problems with screenshots to engineering when multiple printers exhibit the same issue"
+      ]
+    },
+    {
+      "label": "Bidder management - approving/declining, permanent bid permissions, bidder scores",
+      "description": "Auctioneers needing to approve pending bidders, ban/decline bidders, set permanent bid permissions, raise bid caps for high-value items, or leave/view bidder feedback scores.",
+      "count": 70,
+      "sample_ids": ["16469366-1766972291021", "21287622-1766989348330", "29643181-1774470677434", "31578938-1776213075578", "24278877-1769214682020", "21168459-1766989288939", "20264384-1766988679429", "16939020-1766972653707"],
+      "common_resolutions": [
+        "Direct auctioneer to my.hybid.com > click username dropdown > Permanent Bid Permissions to manage banned/approved bidders",
+        "Explain how bidder scores work, that auctioneer reviews are managed by auctioneers, and how to leave feedback",
+        "Walk auctioneer through upload-auction > hybid bidding section to raise approval cap for high-value lots",
+        "Configure pending-bidder thresholds in auction set up so low-score bidders auto-go-pending for manual review"
+      ]
+    },
+    {
+      "label": "Bid increments, soft close, stagger times and auction settings",
+      "description": "Auctioneers asking how to set or change bid increments mid-auction, what stagger time vs soft close means, why increments aren't applying to existing bids, and other auction-set-up tuning.",
+      "count": 60,
+      "sample_ids": ["20119736-1766988562210", "30938917-1775665870624", "29888053-1774643482913", "17973633-1766973448282", "16302079-1766972175473", "17316458-1766972936687", "24003961-1769013078193", "21168682-1766989289430"],
+      "common_resolutions": [
+        "Walk auctioneer to pre-auction > upload settings to adjust increment schedule, force-minimum-bid, and stagger/soft close seconds",
+        "Explain stagger time (delay after close start) vs soft close (extension when bids continue) using a concrete example",
+        "Note that existing bids must be removed from my.hybid and bidders must re-bid for new increment schedule to take effect",
+        "Configure the increment schedule tiers in the auction's increment field and reupload the auction"
+      ]
+    },
+    {
+      "label": "Consigner reports, settlements and CSV/Excel exports",
+      "description": "Running consigner settlement reports, exporting customer/mailing lists, exporting an auction CSV to Excel, generating annual or date-range consigner totals, or fixing consigner totals that print wrong.",
+      "count": 65,
+      "sample_ids": ["25109193-1770150674163", "24513727-1769545903719", "27073058-1772037100827", "26622151-1771533106281", "23452052-1768408000000", "27891055-1772700000000", "17572788-1766973135797", "30303636-1775061093335"],
+      "common_resolutions": [
+        "Walk user to Customer Center > Mailing List or Auction Lots > Export Lots to generate the CSV with chosen columns and images",
+        "Show the consigner summary settlement / not-sold-by-consigner reports in the Reports menu in Auction Flex",
+        "Remote in to verify the consigner is allocated to the auction so the print report pulls all their lots",
+        "Run data utilities or restore from backup to recover when consigner totals print incorrectly"
+      ]
+    },
+    {
+      "label": "Email/SMTP send failures and auctioneer mailing lists",
+      "description": "SMTP authentication failures (Gmail app password issue) when sending invoices/consignment reports, troubleshooting email blasts, or sending mass emails to bidders about upcoming auctions.",
+      "count": 45,
+      "sample_ids": ["18465324-1766973785795", "29592559-1774413065565", "20190000-1766988000000", "16394406-1766972244139", "24007243-1769041877568", "30418079-1775147471918", "16920511-1766972631854", "20264605-1766988679965"],
+      "common_resolutions": [
+        "Have user regenerate a Google App Password and re-enter it in Auction Flex SMTP settings",
+        "Walk user to my.hybid registrations > email all per sale, or use Mail List Center > bulk email in Auction Flex",
+        "Remote in via TeamViewer to reset SMTP app-password configuration",
+        "Refer auctioneer to security team / IT for repeated SMTP 535 authentication failures"
+      ]
+    },
+    {
+      "label": "Auction setup, listing taken down, dates wrong, lots missing or hidden",
+      "description": "First-time auction setup, why lots got pulled by HiBid for guideline violations, dates showing wrong on HiBid vs Auction Flex, missing lots after upload, or hiding/deleting an auction that shouldn't have run.",
+      "count": 60,
+      "sample_ids": ["16398177-1766972249145", "17655459-1766973187681", "18135719-1766973550710", "30102179-1774917075249", "23814204-1768854678163", "26895100-1771879000000", "23888208-1768926679387", "26739944-1771634000000"],
+      "common_resolutions": [
+        "Investigate why lots were removed (guideline review) and email the auctioneer the specific reason from support",
+        "Correct the close/start date in pre-auction > upload settings (not auction details) and reupload to HiBid",
+        "Hide auction on HiBid via my.hybid and email accounting@auctionflex.com so it isn't billed",
+        "Verify that lots weren't accidentally moved to another auction (via lot stats) before reuploading"
+      ]
+    }
+  ]
+}

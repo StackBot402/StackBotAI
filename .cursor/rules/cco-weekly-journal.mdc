@@ -1,0 +1,32 @@
+---
+description: CCO weekly journal — read-only Confluence, local docx output, revenue + supervisor context
+globs: ["Executive Agent/journal/**"]
+---
+
+# Office of the CCO — Weekly Journal
+
+## Confluence (read-only)
+
+- Space: **Office of the CCO** (e.g. key `CCO`). Use the user-provided **page URL** for **the current week** and resolve **`pageId`** from `.../pages/<pageId>/...`.
+- **This week’s page** is the source for **Sales Manager** and **Client Support Supervisor** content. Their sections are filled **before** the CCO narrative; **do not** use last week’s page for supervisor text.
+- **Never edit Confluence** for this workflow: do **not** call create/update/replace/panel tools or change supervisor (or any) content on the wiki. **`confluence_get_page`** (and search if needed) are OK for reading only.
+- **Never rewrite or “fix”** **Sales Manager** or **Client Support Supervisor** text (same protection as any other supervisor copy). Use it as read-only context for the CCO’s sections, or **paste verbatim** into the `.docx` if their full sections belong in the file — do **not** edit, polish, or paraphrase their wording unless the CCO asks for a specific change line-by-line.
+
+## Local output
+
+- Build or update a **`.docx`** under **`Executive Agent/journal/`** (or a subfolder the user names). Default filename: **`<weekEndYMD>-CCO-Week <N>.docx`** (e.g. `20260418-CCO-Week 16.docx`).
+- Generator: from repo root (**`StackAI`**), run `cd "Executive Agent/scripts" && node build-cco-journal-docx.js` (optional: `--tab 20260418_Week 16`). Uses the latest `YYYYMMDD_Week N` snapshot in `executive-summary.xlsx` plus `_data_2026` / `_data_2025` for last-week revenue and YoY.
+
+## Data sources (read spreadsheets; do not invent numbers)
+
+- **`Executive Agent/revenue/spreadsheets/`** (`daily-revenue-detail.xlsx`, `weekly-comparisons.xlsx`, `executive-summary.xlsx`) — per `Executive Agent/revenue/AGENTS.md` and `executive-snapshot-workflow.mdc`.
+- **Q2 pipeline summary**: **`Sales Ops/pipeline-weekly/<YYYY>Q<N>-sales-pipeline.xlsx`** **`Summary`** sheet (mirrored in exec workbook as **`_data_pipe_summary`**); pipeline narrative on **`executive-summary.xlsx`** **`Latest`** tab aligns with `Executive Agent/scripts/build-exec-workbook.js`. Point at the active quarter file when the quarter rolls.
+
+## Structure (match historical CCO pages)
+
+1. Short paragraphs: **Sales**, **Support**, **Operations** (CCO voice).
+2. **Highlights**, **Lowlights**, **Customer Pulse** — can be informed by exec summary + comps + **this week’s** supervisor sections; CCO still owns final wording in the docx.
+
+## Cadence
+
+- User runs this on their **Sunday** schedule when they say to; no unattended Confluence or Cursor runs implied.

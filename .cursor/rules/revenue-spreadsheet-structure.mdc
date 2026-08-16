@@ -1,0 +1,143 @@
+---
+description: Layout of Executive Agent/revenue/spreadsheets/daily-revenue-detail.xlsx and weekly-comparisons.xlsx
+globs: ["Executive Agent/revenue/**"]
+---
+
+# Spreadsheet Structure
+
+## `Executive Agent/revenue/spreadsheets/daily-revenue-detail.xlsx`
+
+**One sheet per calendar year** (2017, 2018, …, 2026, …). Column layouts evolve year-over-year as products launch. **Current year = 2026**, 28 columns (OSP added 6/7/2026 — see below).
+
+### 2026 Sheet Layout
+
+- Row 1 = headers
+- Rows 2–366 = one row per day (Jan 1 → Dec 31), dates & DOW pre-populated for entire year
+
+| Col | Letter | Header | Source (warehouse SQL fragment) |
+|---|---|---|---|
+| 1 | A | Auction Date | Pre-filled (Excel serial date, formatted m/d/yyyy) |
+| 2 | B | DOW | Pre-filled (Thursday, Friday, …) |
+| 3 | C | AFL $ Billed (CB) | `ca.id IN (32,135,136)` |
+| 4 | D | AFCloud | `ca.id IN (24,90,91,137) OR (ca.parent_account_id=2 AND ca.id<>199)` |
+| 5 | E | Cloud Data Storage | `ca.id = 199` |
+| 6 | F | **HB $ Billed (CB)** | **FORMULA `=SUM(G:M)` — NEVER OVERWRITE** |
+| 7 | G | HB GMV | `ca.parent_account_id = 5` |
+| 8 | H | HB CC Auth | `ca.parent_account_id = 8` |
+| 9 | I | HB Bidder Fees | `ca.parent_account_id = 7` |
+| 10 | J | HB Setup Fees | `ca.parent_account_id = 6 OR ca.id = 61` |
+| 11 | K | Insertion Fees | `ca.id = 167 AND ci.description ILIKE 'Insertion Fee%'` |
+| 12 | L | Premium Fee | `ca.id = 167 AND ci.description ILIKE 'Premium Fee%'` |
+| 13 | M | Listing Only Fee | `ca.id = 166` |
+| 14 | N | Re-List Premium | _no current data_ |
+| 15 | O | HB Browser (CB) | `ca.id IN (67,68,79)` |
+| 16 | P | HB Featured (CB) | `ca.id IN (169,73,70,168,232)` |
+| 17 | Q | FB Social (CB) | `ca.id = 78` |
+| 18 | R | Category Banners | `ca.id = 69` |
+| 19 | S | Home Page Banner | `ca.id = 76` |
+| 20 | T | Custom Email | `ca.id = 100` |
+| 21 | U | Category Email | `ca.id = 265` |
+| 22 | V | Customer Spotlight | `ca.id = 298` |
+| 23 | W | Email Banners (CB) | `ca.id IN (74,75)` |
+| 24 | X | Hardware (CB) | `ca.id = 35` |
+| 25 | Y | AF360 $ Billed (CB) | `ca.parent_account_id = 1 AND ca.id NOT IN (24,32,90,91,134,135,136,137,199)` |
+| 26 | **Z** | **Onboarding Success Pkg (CB)** | `ca.id = 331` ($500 flat fee; first appearance 6/1/2026 — see `revenue-detail-mappings.mdc`) |
+| 27 | **AA** | **Credits & Reversals** | `SUM(amount_cents)/100.0 FROM fact.charge_credit WHERE created_dt = <YYYYMMDD>` (positive number; subtracted from net) |
+| 28 | **AB** | **Net Billed Revenue** | **FORMULA `=C+D+E+F+O+P+Q+R+S+T+U+V+W+X+Y+Z-AA` — NEVER OVERWRITE** |
+
+> **6/7/2026 structural change:** Onboarding Success Pkg (OSP) was inserted at col Z, pushing Credits Z→AA and Net Billed Revenue AA→AB. The Net Billed formula now includes `+Z` (OSP) and references `-AA` (Credits). Years 2025 and earlier are unaffected.
+
+### 2025 Sheet Layout (for reference)
+
+Same as 2026 but **without** cols 21 (Category Email) and 22 (Customer Spotlight). Net result:
+- Cols 1-20 mirror 2026 (A-T)
+- Col 21 (U) = Email Banners (CB) — `ca.id IN (74,75)`
+- Col 22 (V) = Hardware (CB) — `ca.id = 35`
+- Col 23 (W) = AF360 $ Billed (CB)
+- Col 24 (**X**) = **Credits & Reversals** (same source as 2026 col Z)
+- Col 25 (**Y**) = **Net Billed Revenue** — FORMULA `=C+D+E+F+O+P+Q+R+S+T+U+V+W-X`
+
+### Known Manual Overrides
+
+**1st-of-month James G Murphy Co. overrides** (status: warehouse has caught up — overrides are now redundant but preserved for audit trail):
+| Cell | Formula | Original reason | Current status |
+|---|---|---|---|
+| 2026!G2 | `=9250+244024.51` | $9,250 GMV fee added manually 1/1/2026 | Warehouse now includes — formula = warehouse |
+| 2026!G33 | `=9250+219724.92` | $9,250 GMV fee added manually 2/1/2026 | Warehouse now includes — formula = warehouse |
+| 2026!G61 | `=9250+233462.26` | $9,250 GMV fee added manually 3/1/2026 | Warehouse now includes — formula = warehouse |
+| 2026!G92 | `=9250+254855.41` | $9,250 GMV fee added manually 4/1/2026 | Warehouse now includes — formula = warehouse |
+
+See `recurring-checks.mdc` for the full James G Murphy Co. recurring check (account IDs 43 & 137, $9,250 + $750/month).
+
+---
+
+## `Executive Agent/revenue/spreadsheets/weekly-comparisons.xlsx`
+
+**Single sheet**, transposed layout: weeks across columns (B–BA = 52 weeks), metrics down rows. Year blocks of **22 rows each** separated by 2 blank rows.
+
+### Year Block Locations
+- 2023 → rows 1–22
+- 2024 → rows 23–44
+- 2025 → rows 47–66
+- **2026 → rows 69–90** (current)
+- Next year blocks should be appended in the same pattern (2 blank rows above each new block).
+
+### Per-Block Layout (using 2026 as reference, offset = +68)
+
+| Row (2026) | Column A label | Columns B–BA |
+|---|---|---|
+| 69 | `2026` (year label) | 52 week-START dates (Sundays), **hardcoded** |
+| 70 | _(blank)_ | 52 week-END dates (Saturdays), **formula `=B70+7` etc.** — only col B is hardcoded |
+| 71 | `Key Metrics` | Week numbers 1–52, hardcoded |
+| 72 | `GMV` | $ literal |
+| 73 | `THV` | $ literal |
+| 74 | `GMV (excl. r/e)` | $ literal |
+| 75 | `THV (excl. r/e)` | $ literal |
+| 76 | `Lots Sold` | count literal |
+| 77 | `Total Lots` | count literal |
+| 78 | `Close Rate` | **FORMULA `=B76/B77`** — NEVER OVERWRITE |
+| 79 | `ASP` | **FORMULA `=B72/B76`** — NEVER OVERWRITE |
+| 80 | `GMV/THV Ratio` | **FORMULA `=B74/B75`** — NEVER OVERWRITE |
+| 81 | `Take Rate (all hibid fees, not 1:1)` | **LEAVE EMPTY** (unresolved definition) |
+| 82 | `Revenue` _(header)_ | _(empty)_ |
+| 83 | `HiBid` | $ literal |
+| 84 | `Auction Flex` | $ literal |
+| 85 | `AF360` | $ literal |
+| 86 | `Advertising` | $ literal |
+| 87 | `Featured Auctions` | $ literal |
+| 88 | `Total` | **FORMULA `=SUM(B83:B87)`** — NEVER OVERWRITE |
+| 89 | **`Credits & Reversals`** | $ literal (weekly sum from `fact.charge_credit`; positive number) |
+| 90 | **`Net Revenue`** | **FORMULA `=B88-B89`** — NEVER OVERWRITE |
+
+### Writing Rules
+- Find target week column by matching week-start date in row 69 (e.g., for week Sun 4/12/2026 → look for cell in row 69 containing `46023 + (day of year - 1)` style serial; simpler: match formatted date `4/12/2026`).
+- Write to rows: **72–77, 83–87** (key metrics + revenue, 14 cells per week) **and row 89** (Credits & Reversals, weekly sum from `fact.charge_credit`).
+- Row 90 (Net Revenue) is `=B88-B89` and recomputes automatically — never overwrite.
+- Verify no cell being written contains a formula first; if it does, skip and flag.
+
+### Number Formats (apply explicitly on every write)
+Empty target-week columns inherit `0.00%` from neighboring cells, and exceljs shares XF style entries — so newly-written cells will display as percentages unless `cell.numFmt` is set explicitly. **Always set numFmt per cell**, ideally via a deep-copied style (`cell.style = { ...JSON.parse(JSON.stringify(cell.style)), numFmt: ... }`) to avoid mutating shared XFs.
+
+| Row | Label | numFmt string |
+|---|---|---|
+| 72 | GMV | `"$"#,##0_);[Red]("$"#,##0)` |
+| 73 | THV | `"$"#,##0_);[Red]("$"#,##0)` |
+| 74 | GMV (excl. r/e) | `"$"#,##0_);[Red]("$"#,##0)` |
+| 75 | THV (excl. r/e) | `"$"#,##0_);[Red]("$"#,##0)` |
+| 76 | Lots Sold | `#,##0` |
+| 77 | Total Lots | `#,##0` |
+| 78 | Close Rate | `0.00%` |
+| 79 | ASP | `"$"#,##0.00;[Red]-"$"#,##0.00;""` |
+| 80 | GMV/THV Ratio | `0.00%` |
+| 81 | Take Rate | `0.00%` |
+| 83–88 | HiBid / AF / AF360 / Adv / Featured / Total | `"$"#,##0.00;[Red]-"$"#,##0.00;""` |
+| 89 | Credits & Reversals | `"$"#,##0.00;[Red]-"$"#,##0.00;""` |
+| 90 | Net Revenue | `"$"#,##0.00;[Red]-"$"#,##0.00;""` |
+
+### Target-Week Formula Rows (add when missing)
+A fresh weekly column may not have the formula rows pre-populated. Verify and add if missing (and apply the numFmts above):
+- Row 78 (Close Rate): `=<col>76/<col>77`
+- Row 79 (ASP): `=<col>72/<col>76`
+- Row 80 (GMV/THV Ratio): `=<col>74/<col>75`
+- Row 88 (Total): `=SUM(<col>83:<col>87)`
+- Row 90 (Net Revenue): `=<col>88-<col>89`

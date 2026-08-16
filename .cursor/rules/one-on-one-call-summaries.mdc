@@ -1,0 +1,96 @@
+---
+description: How to file, summarize, and index 1-on-1 transcripts under 1-on-1/
+globs: 1-on-1/**
+alwaysApply: false
+---
+
+# 1-on-1 Call Summaries
+
+Use this rule whenever the user mentions a 1-on-1, transcript, or recording inside `1-on-1/`, or asks to summarize a manager/direct (or peer) 1-on-1.
+
+## Folder layout (enforce this)
+
+```
+1-on-1/
+├── action-items/                     # Nate-only + merged view
+│   ├── INDEX.md                      # links to action-items-nate + each <slug>/action-items-<slug>.md
+│   ├── README.md                     # conventions (optional if missing)
+│   ├── consolidated.md               # single merged report (rebuilt from rollups)
+│   └── action-items-nate.md
+└── <person-slug>/                    # lowercase, hyphen-separated (e.g. lisa-rosenbaum)
+    ├── INDEX.md
+    ├── action-items-<person-slug>.md # that person’s checklist (NOT inside action-items/)
+    ├── transcripts/
+    │   └── YYYY-MM-DD_HH-MM_<person-slug>.txt   # canonical transcript extension
+    └── summaries/
+        └── YYYY-MM-DD_HH-MM_<person-slug>.md
+```
+
+- If a transcript lands at the person-folder root or has a messy name, move/rename it into `transcripts/` using the naming convention. Derive `YYYY-MM-DD_HH-MM` from the filename or the file’s mtime if it isn’t in the name.
+- The meeting **summary** filename must match the **canonical transcript** basename (same stem; summary is `.md`, transcript is `.txt`).
+- If `transcripts/` / `summaries/` / `INDEX.md` are missing, create them.
+
+## WebVTT / `.vtt` → standardized `.txt`
+
+**Canonical transcripts are always `.txt`** under `transcripts/`.
+
+When the user (or you) adds a **`.webvtt` or `.vtt`** file under `1-on-1/<person-slug>/transcripts/`:
+
+1. Parse cues and extract dialogue from tags like `<v Speaker Name>…</v>` (regex or equivalent); collapse whitespace; emit **one line per cue** as `Speaker: text`.
+2. Write **`transcripts/YYYY-MM-DD_HH-MM_<person-slug>.txt`** (same basename you would use for a native `.txt` import). If a `.txt` with that name already exists, **replace** it with the newly extracted content when re-importing.
+3. **Delete** the source **`.vtt`** in that `transcripts/` folder after a successful write so there is only one transcript artifact going forward (history stays in git if needed).
+4. Use that **`.txt`** as the transcript for summarization, `INDEX.md` links, and the meeting summary metadata.
+
+If `.vtt` parsing fails, do not delete the `.vtt`; tell the user what broke.
+
+## When asked to summarize a 1-on-1
+
+1. If needed, run **WebVTT → `.txt`** normalization above first. Then read the **`.txt`** transcript end-to-end.
+2. Write the summary to `1-on-1/<person-slug>/summaries/<same-base-name>.md` using the template below.
+3. Append a row to `1-on-1/<person-slug>/INDEX.md` (create if missing) with: date, link to summary, link to transcript **`.txt`**, one-liner. Keep the table sorted most-recent-first. Remove stale placeholder rows like “No meetings logged yet” when real rows exist.
+4. Do **not** hand-edit transcript wording in `.txt`. The only transcript mutation allowed is the **`.vtt` → `.txt`** pipeline above (then remove `.vtt`).
+5. **Roll up action items:**
+   - Ensure `1-on-1/action-items/` exists.
+   - **`1-on-1/action-items/action-items-nate.md`:** Add or replace the subsection for this **`<person-slug>` + meeting date** with Nate-owned items from the new summary (split long combined lines into several `- [ ]` bullets when helpful). Link back to the meeting summary file under `../<person-slug>/summaries/…`.
+   - **`1-on-1/<person-slug>/action-items-<person-slug>.md`:** Add or replace the subsection for **this meeting date** with the report’s owned items. Create the file if it is the first 1-on-1 for that slug (mirror an existing person’s rollup file).
+   - **`1-on-1/action-items/INDEX.md`:** If that person has no row yet linking to `../<person-slug>/action-items-<person-slug>.md`, add one.
+   - If the user is **re-summarizing** the same meeting (same date + slug), **replace** that dated subsection in both rollups instead of duplicating.
+6. **Rebuild `consolidated.md`:** Replace `1-on-1/action-items/consolidated.md` with one merged document: brief intro (**Last rebuilt** = meeting date or today; note that checkboxes live in **`action-items-nate.md`** and each **`../<slug>/action-items-<slug>.md`**), then `## Nate` + body from `action-items-nate.md` **minus** the “Template for future meetings” section and everything after it, then **each** `1-on-1/<slug>/action-items-<slug>.md` for every `<slug>` that has such a file, **alphabetically by `<slug>`**, using each file’s H1 as the `##` title and omitting optional “Done” archive sections. Preserve relative links into `../<slug>/summaries/`.
+
+## When asked to refresh all rollups
+
+If the user asks to refresh rollups without a new transcript, scan `1-on-1/*/summaries/*.md`, extract `## Action items` (and obvious Nate vs report split), and reconcile **`1-on-1/action-items/action-items-nate.md`** and each **`1-on-1/*/action-items-*.md`** (per-person files live next to their `summaries/`). Prefer replacing whole dated sections over stale duplicates. Then **rebuild `consolidated.md`** as in step 6.
+
+## Summary template
+
+```markdown
+# 1-on-1 — <Name> — <YYYY-MM-DD>
+
+- **Transcript:** `1-on-1/<slug>/transcripts/<file>.txt`
+- **Tags:** <short, comma-separated topical tags>
+
+## Context
+1–3 sentences on purpose of the sync.
+
+## Themes discussed
+Bulleted, grouped by theme. Capture concrete examples, ticket names, product areas, and numbers when spoken.
+
+## Decisions / alignment
+What was agreed or clarified.
+
+## Action items
+- [ ] Owner — action — due date (if mentioned)
+
+## Follow-ups / risks
+Blockers, dependencies, or things to watch.
+
+## Notes
+Optional: tone, energy, anything useful for the next 1-on-1.
+```
+
+## Style
+
+- Be concrete; prefer their words over generic paraphrase.
+- No filler. Lead with substance.
+- Distinguish **Nate** vs **direct** when the transcript labels speakers ambiguously (e.g. "Speaker 1") — infer from content; if unsure, say so briefly.
+- If the transcript is ambiguous, note it rather than guessing.

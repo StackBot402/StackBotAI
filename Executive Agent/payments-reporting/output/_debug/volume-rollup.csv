@@ -1,0 +1,64 @@
+yearMonth,year,month,provider,volume,sourceFile,sourceSheet,parseReason
+2024-02,2024,February,activemids,18847143.590000015,402Ventures_FebActiveMIDs_20240306.xlsx,February2024,sum-column:1480-rows
+2024-02,2024,February,translink,3743290.04,Sandhills -  402 Venture - Translink Processing Volume for February 2024.xlsx,February - Processing Volume,sum-column:28-rows
+2024-03,2024,March,openedge,22658715.799999967,2024_03_OpenEdge-Wells.xlsx,March2024,sum-column:1546-rows
+2024-03,2024,March,transfirst,3105917.6199999996,2024_03_TransFirst.xlsx,March - Processing Volume,sum-column:50-rows
+2024-04,2024,April,activemids,18306534.749999944,402Ventures_AprActiveMIDs_20240507.xlsx,April2024,sum-column:1605-rows
+2024-04,2024,April,translink,6022590.689999999,Sandhills -  402 Venture - Translink Processing Volume for April  2024 (1).xlsx,402 Ventures Commission - April,sum-column:55-rows
+2024-05,2024,May,activemids,23131320.84,402Ventures_MayActiveMIDs_20240607.xlsx,May2024,sum-column:1684-rows
+2024-05,2024,May,translink,6661598.620000003,Sandhills -  402 Venture - Translink Processing Volume for May  20242 (1)3.xlsx,402 Ventures Commission - May,sum-column:59-rows
+2024-06,2024,June,activemids,20581376.49000002,402Ventures_JuneActiveMIDs_20240709.xlsx,June2024,sum-column:1725-rows
+2024-06,2024,June,translink,5481361.369999999,Sandhills -  402 Venture - Translink Processing Volume for June 2024.xlsx,402 Ventures Commission - May,sum-column:59-rows
+2024-07,2024,July,activemids,20678134.919999972,402Ventures_JulyActiveMIDs_20240805.xlsx,July2024,sum-column:1805-rows
+2024-07,2024,July,translink,2297836.1299999994,Sandhills -  402 Venture - Translink Processing Volume for July 2024 (1).xlsx,402 Ventures Commission - May,sum-column:61-rows
+2024-08,2024,August,activemids,21900311.559999995,402Ventures_AugActiveMIDs_20240905.xlsx,August2024,sum-column:1872-rows
+2024-08,2024,August,translink,5674003.240000001,Sandhills -  402 Venture - Translink Processing Volume for August 20242.xlsx,Monthly Processing Volume,sum-column:66-rows
+2024-09,2024,September,activemids,22019354.450000003,402Ventures_SeptActiveMIDs_20241008.xlsx,September2024,sum-column:1927-rows
+2024-09,2024,September,translink,3404725.400000001,Sandhills -  402 Venture - Translink Processing Volume for September 20242 (1).xlsx,Monthly Processing Volume,sum-column:69-rows
+2024-10,2024,October,unknown,7378488.820000001,402 Ventures- October 2024 Volume3.xlsx,Monthly Processing Volume,sum-column:74-rows
+2024-10,2024,October,activemids,23526956.779999986,402Ventures_OctActiveMIDs_20241107.xlsx,October2024,sum-column:2005-rows
+2024-10,2024,October,unknown,56329525.45000001,GP Monthly Comps October.xlsx,Sheet1,sum-column:4075-rows
+2024-11,2024,November,translink,4815207.86,402 Venture - Translink Processing Volume for November 2024.xlsx,Monthly Processing Volume,sum-column:75-rows
+2024-11,2024,November,activemids,23387397.340000026,402Ventures_NovActiveMIDs_20241209.xlsx,November2024,sum-column:2052-rows
+2024-12,2024,December,unknown,29168671.819999985,202412_GP Revenue.xlsx,SearchResult_2_14_2025,sum-column:2302-rows
+2024-12,2024,December,activemids,23131724.499999996,402Ventures_DecActiveMIDs_20250107.xlsx,December2024,sum-column:2105-rows
+2024-12,2024,December,translink,5117628.5,Sandhills -  402 Venture - Translink Processing Volume for December 2024.xlsx,Monthly Processing Volume,sum-column:78-rows
+2025-01,2025,January,activemids,24154058.069999985,402Ventures_JanActiveMIDs_20250207.xlsx,January2025,sum-column:2154-rows
+2025-01,2025,January,translink,2220208.26,Sandhills -  402 Venture - Translink Processing Volume for January 2025 (1).xlsx,Monthly Processing Volume,sum-column:80-rows
+2025-02,2025,February,activemids,25228987.399999987,402Ventures_FebActiveMIDs_20250307.xlsx,February2025,sum-column:2217-rows
+2025-02,2025,February,translink,4959103.84,HiBid (402 Ventures)- Translink Processing Volume for February 2025- New.xlsx,Monthly Processing Volume,sum-column:92-rows
+2025-03,2025,March,activemids,30072002.259999994,402Ventures_MarActiveMIDs_20250408.xlsx,March2025,sum-column:2317-rows
+2025-03,2025,March,translink,3490411.1799999997,HiBid (402 Ventures)- Translink Processing Volume for March 2025 (2).xlsx,Monthly Processing Volume,sum-column:99-rows
+2025-03,2025,March,unknown,33545426.89,SearchResult_5_4_2025.xlsx,SearchResult_5_4_2025,sum-column:2323-rows
+2025-04,2025,April,translink,5520854.279999998,HiBid - Translink Processing Volume for April 2025.xlsx,Monthly Processing Volume,sum-column:103-rows
+2025-04,2025,April,activemids,29997146.96999999,HiBid AprilActiveMIDs_20250506.xlsx,April2025,sum-column:2389-rows
+2025-05,2025,May,translink,4504897.17,HiBid - Translink Processing Volume for May 2025 (1).xlsx,Monthly Processing Volume,sum-column:109-rows
+2025-05,2025,May,activemids,30993325.47999999,HiBid_MayActiveMIDs_20250606.xlsx,May2025,sum-column:2430-rows
+2025-06,2025,June,translink,5350015.239999999,HiBid - Translink Processing Volume for June 2025 (1).xlsx,Monthly Processing Volume,sum-column:114-rows
+2025-06,2025,June,activemids,28682699.909999993,HiBid_JuneActiveMIDs_20250708.xlsx,June2025,sum-column:2498-rows
+2025-07,2025,July,translink,3464898.599999999,HiBid - Translink Processing Volume for July 2025 w city and sales volume.xlsx,Monthly Processing Volume,sum-column:119-rows
+2025-07,2025,July,activemids,28719685.759999983,HiBid_JulyActiveMIDs_20250807.xlsx,July2025,sum-column:2577-rows
+2025-08,2025,August,translink,5546250.810000001,HiBid - Translink Processing Volume for August 2025-1 (1).xlsx,Monthly Processing Volume,sum-column:123-rows
+2025-08,2025,August,activemids,29875302.81000001,HiBid_AugActiveMIDs_20250905.xlsx,August2025,sum-column:2628-rows
+2025-09,2025,September,translink,3641014.3,HiBid - Translink Processing Volume for September 2025 (2).xlsx,Monthly Processing Volume,sum-column:124-rows
+2025-09,2025,September,activemids,32373282.62,HiBid_SeptActiveMIDs_20251007.xlsx,September2025,sum-column:2695-rows
+2025-10,2025,October,translink,6213255.780000002,HiBid - Translink Processing Volume for October 2025.xlsx,Monthly Processing Volume,sum-column:124-rows
+2025-10,2025,October,activemids,32669681.140000023,HiBid_OctActiveMIDs_20251104.xlsx,October 2025,sum-column:2756-rows
+2025-11,2025,November,translink,5202071.490000002,HiBid - Translink Processing Volume for November 2025 (003).xlsx,Sheet1,sum-column:126-rows
+2025-11,2025,November,activemids,31686503.32999997,HiBid_NovActiveMIDs_20251205.xlsx,November 2025,sum-column:2820-rows
+2025-12,2025,December,translink,5898851.51,HiBid - Translink Processing Volume for December 2025 (1).xlsx,Monthly Processing Volume,sum-column:126-rows
+2025-12,2025,December,activemids,30694431.159999978,HiBid_DecActiveMIDs_20260106.xlsx,December 2025,sum-column:2864-rows
+2026-01,2026,January,translink,3079557.589999999,HiBid - Translink Processing Volume for January 2026 (1).xlsx,Monthly Processing Volume,sum-column:127-rows
+2026-01,2026,January,activemids,30995801.960000012,HiBid_JanActiveMIDs_20260204.xlsx,January 2026,sum-column:2948-rows
+2026-02,2026,February,translink,5246592.160000002,HiBid - Translink Processing Volume for February 2026 (1).xlsx,Monthly Processing Volume,sum-column:127-rows
+2026-02,2026,February,activemids,30776076.58999999,HiBid_FebActiveMIDs_20260306.xlsx,February 2026,sum-column:3020-rows
+2026-03,2026,March,translink,4586391.29,HiBid - Translink Processing Volume for March 2026 (1).xlsx,Monthly Processing Volume,sum-column:126-rows
+2026-03,2026,March,activemids,38090216.03,HiBid_MarActiveMIDs_20260406.xlsx,March 2026,sum-column:3112-rows
+2026-04,2026,April,translink,6033092.4399999995,HiBid - Translink Processing Volume for April 2026 -New.xlsx,Monthly Processing Volume,sum-column:127-rows
+2026-04,2026,April,activemids,34825582.66,HiBid_AprActiveMIDs_20260506.xlsx,April 2026,sum-column:3190-rows
+2026-05,2026,May,translink,5771290.630000001,HiBid - Translink Processing Volume for May 2026- New.xlsx,Monthly Processing Volume,sum-column:126-rows
+2026-05,2026,May,activemids,38095056.48000005,HiBid_MayActiveMIDs_20260604.xlsx,May 2026,sum-column:3245-rows
+2026-06,2026,June,translink,5682143.230000003,HiBid - Translink Processing Volume for June 2026 (1).xlsx,Monthly Processing Volume,sum-column:125-rows
+2026-06,2026,June,activemids,36176935.240000024,HiBid_JuneActiveMIDs_20260707 (2).xlsx,June 2026,sum-column:3298-rows
+2026-07,2026,July,translink,3743780.149999999,HiBid - Translink Processing Volume for July 2026 (1).xlsx,Monthly Processing Volume,sum-column:125-rows
+2026-07,2026,July,activemids,36065237.87999999,HiBid_JulyActiveMIDs_20260806.xlsx,July 2026,sum-column:3351-rows

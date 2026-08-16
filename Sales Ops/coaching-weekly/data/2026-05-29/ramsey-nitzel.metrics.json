@@ -1,0 +1,1344 @@
+{
+  "rep": {
+    "name": "Ramsey Nitzel",
+    "ownerId": "81039403",
+    "slug": "ramsey-nitzel"
+  },
+  "today": "2026-05-29T00:00:00.000Z",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 22,
+    "weekOfQuarter": 9,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 62,
+    "totalDays": 91,
+    "elapsedPct": 0.6813186813186813
+  },
+  "goals": {
+    "newSellers": {
+      "actual": 36,
+      "target": 65,
+      "attainmentPct": 0.5538461538461539,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "36 of 65 deals"
+    },
+    "softwareMRR": {
+      "actual": 3584.99,
+      "target": 5590,
+      "attainmentPct": 0.6413220035778175,
+      "elapsedPct": 0.6813186813186813,
+      "status": "onpace"
+    },
+    "monthlyGMV": {
+      "actual": 962000,
+      "target": 1250000,
+      "attainmentPct": 0.7696,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead"
+    },
+    "payments": {
+      "actual": 805000,
+      "target": 600000,
+      "attainmentPct": 1.3416666666666666,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead",
+      "note": "24 deals closed-won"
+    },
+    "advertising": {
+      "actual": 68870,
+      "target": 65000,
+      "attainmentPct": 1.0595384615384615,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead",
+      "note": "79 deals closed-won"
+    }
+  },
+  "pipelineHealth": {
+    "winRate30": {
+      "won": 13,
+      "lost": 31,
+      "rate": 0.29545454545454547
+    },
+    "winRate90": {
+      "won": 45,
+      "lost": 70,
+      "rate": 0.391304347826087
+    },
+    "winRateTrend": "decelerating",
+    "coverage": {
+      "newSellers": {
+        "openValue": 24,
+        "remaining": 29,
+        "ratio": 0.8275862068965517,
+        "status": "low"
+      },
+      "softwareMRR": {
+        "openValue": 2395,
+        "remaining": 2005.0100000000002,
+        "ratio": 1.1945077580660444,
+        "status": "low"
+      },
+      "monthlyGMV": {
+        "openValue": 842000,
+        "remaining": 288000,
+        "ratio": 2.923611111111111,
+        "status": "warning"
+      }
+    },
+    "stale": [
+      {
+        "id": 55624028050,
+        "name": "Bruce Hill LLC - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 112,
+        "cap": 21,
+        "motion": "outbound",
+        "source": "Prospecting",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57177743800,
+        "name": "Brandon Taylor Auction Services - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 79,
+        "cap": 21,
+        "motion": "outbound",
+        "source": "Prospecting",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53818917525,
+        "name": "Bargain Liquidation - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 48,
+        "cap": 21,
+        "motion": "outbound",
+        "source": "RLA",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59609740984,
+        "name": "heirlooms estate solutions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 34,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59812522890,
+        "name": "Triple B Ranch - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 28,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59963611004,
+        "name": "Buffalo Springs Auction - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 24,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 60076940179,
+        "name": "First Serve - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 21,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED"
+      },
+      {
+        "id": 60083612312,
+        "name": "Morgan's House of Guns - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 20,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED"
+      },
+      {
+        "id": 60177825050,
+        "name": "Texas Coin & Currency - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 16,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED"
+      },
+      {
+        "id": 59963508565,
+        "name": "Dean Baker Wholesale USA - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 16,
+        "cap": 21,
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "isStalled": true,
+        "flag": "STALLED"
+      },
+      {
+        "id": 60236760377,
+        "name": "ACME Auction - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 15,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED"
+      },
+      {
+        "id": 60234063903,
+        "name": "Lewistown Liquidators - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 15,
+        "cap": 60,
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "isStalled": true,
+        "flag": "STALLED"
+      }
+    ],
+    "staleCount": 12,
+    "trialExpiring": [
+      {
+        "id": 55624028050,
+        "name": "Bruce Hill LLC - New Deal",
+        "daysInStage": 112
+      },
+      {
+        "id": 57177743800,
+        "name": "Brandon Taylor Auction Services - New Deal",
+        "daysInStage": 79
+      },
+      {
+        "id": 53818917525,
+        "name": "Bargain Liquidation - New Deal",
+        "daysInStage": 48
+      },
+      {
+        "id": 59609740984,
+        "name": "heirlooms estate solutions - New Deal",
+        "daysInStage": 34
+      },
+      {
+        "id": 59812522890,
+        "name": "Triple B Ranch - New Deal",
+        "daysInStage": 28
+      }
+    ],
+    "openCount": 24,
+    "openAmountSum": 2395,
+    "openExpectedSum": 842000,
+    "openByMotion": {
+      "inbound": 19,
+      "outbound": 5
+    },
+    "stageCounts": {
+      "discovery": 2,
+      "freeTrial": 22,
+      "proposal": 0,
+      "onboarding": 0
+    }
+  },
+  "activity": {
+    "touchedThisWeek": 11,
+    "touchedPct": 0.4583333333333333,
+    "noContact7": 14,
+    "noContact14": 11,
+    "noContactList": [
+      {
+        "id": 60715095101,
+        "name": "Watsons World of Cars - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60695014672,
+        "name": "Live Deals - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60675681309,
+        "name": "Captina Produce Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60644377453,
+        "name": "ACES Asset Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60423942214,
+        "name": "Leamington Music - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60257774407,
+        "name": "Down Under Equipment - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60076940179,
+        "name": "First Serve - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59812522890,
+        "name": "Triple B Ranch - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59609740984,
+        "name": "heirlooms estate solutions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 34
+      },
+      {
+        "id": 55624028050,
+        "name": "Bruce Hill LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "Prospecting",
+        "daysSinceContact": 28
+      },
+      {
+        "id": 59963508565,
+        "name": "Dean Baker Wholesale USA - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "daysSinceContact": 16
+      },
+      {
+        "id": 53818917525,
+        "name": "Bargain Liquidation - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "RLA",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 60355602504,
+        "name": "Black Friday - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 60234063903,
+        "name": "Lewistown Liquidators - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 59963611004,
+        "name": "Buffalo Springs Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 1
+      },
+      {
+        "id": 57177743800,
+        "name": "Brandon Taylor Auction Services - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "Prospecting",
+        "daysSinceContact": 1
+      },
+      {
+        "id": 60694960971,
+        "name": "Quick Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60250455867,
+        "name": "My favourite store - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60236760377,
+        "name": "ACME Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60177825050,
+        "name": "Texas Coin & Currency - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60083612312,
+        "name": "Morgan's House of Guns - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60667738479,
+        "name": "Your Estate ssales Solutions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": -1
+      },
+      {
+        "id": 60332771903,
+        "name": "Double Crossed Auctions LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": -1
+      },
+      {
+        "id": 60254181463,
+        "name": "Delta Mike Resale, LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": -1
+      }
+    ],
+    "zeroActivityWins": [
+      {
+        "id": 60694837006,
+        "name": "Appliance Reliance, LLC - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 7000
+      },
+      {
+        "id": 60653694575,
+        "name": "Acano's Finds - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 60647504262,
+        "name": "Alpha Auctioneers - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60644251315,
+        "name": "Flying The Coop - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 85,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60644304788,
+        "name": "United Country Blue Ridge Land & Auction Co., Inc - CBA A & C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60627913338,
+        "name": "Affordable Creations - National Browser Notification",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60486796704,
+        "name": "Live Auction Outlet - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 2500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60524946101,
+        "name": "6and6 Auctions - SMB",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60525006617,
+        "name": "All Star Sports Memorabilia Inc - CBA A & C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60347148557,
+        "name": "All Star Sports Memorabilia Inc - CBA A & C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60332797770,
+        "name": "Affordable Creations - National Browser Notification",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60332766856,
+        "name": "Orbital Asset Group LLC - CBE + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60331556001,
+        "name": "Diamond K Armory - CBE + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60331553697,
+        "name": "Utah Valley Clearance Auctions - NSP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60275582136,
+        "name": "Diamond K Armory - CBA Sporting Goods",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60273525835,
+        "name": "Jason Simpson Auction Group - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60257803693,
+        "name": "TNT Auctions Inc - GP",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 60256645128,
+        "name": "Saro & Co. Collectibles LLC - NSP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60239685394,
+        "name": "Ultimate Auctions - NSP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 2500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60177868291,
+        "name": "All Star Sports Memorabilia Inc - A & C CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60177502378,
+        "name": "Jason Simpson Auction Group - TX BN",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60177723047,
+        "name": "Diamond K Armory - CNL Standard Placement",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60142194738,
+        "name": "MSF Equipment Liquidators LLC - SMB",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60177385594,
+        "name": "Valley Auctions - CBA Sporting Goods",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60083590972,
+        "name": "Valley Auctions - CNL Standard",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60142161288,
+        "name": "Valley Auctions - National Browser Notification",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60108205493,
+        "name": "Lazy Daisy Auctions - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 60081591913,
+        "name": "ANDREWS ESTATE SERVICE - CBA HG & D",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60058966094,
+        "name": "JF Marketing Ltd - CBE ",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60036773745,
+        "name": "Besthorsegear.com - Restart",
+        "pipeline": "720603561",
+        "source": "Restart",
+        "amount": 95,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 59915243556,
+        "name": "Valley Auctions - Firearm CNL",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60019819776,
+        "name": "Affordable Creations - National Browser",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59915108369,
+        "name": "Valley Auctions - CBE #2 + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59915353623,
+        "name": "Valley Auctions - CBE #1 + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59915107081,
+        "name": "Valley Auctions - CBA Sporting Goods",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59915290147,
+        "name": "Valley Auctions - CBA Cars & Vehicles",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59915165838,
+        "name": "All Star Sports Memorabilia Inc - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59963614221,
+        "name": "Back Porch Auctions - CBA A&C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59963166731,
+        "name": "Trash 2 Treasures - CBA A & C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59814896776,
+        "name": "Jason Simpson Auction Group - TX BN 2",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59814834960,
+        "name": "Jason Simpson Auction Group - TX BN 1",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59814883722,
+        "name": "MSF Equipment Liquidators LLC - SMB",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59809234088,
+        "name": "Del Valle Auctioneers RGV - GP",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 7500
+      },
+      {
+        "id": 59728329381,
+        "name": "All Star Sports Memorabilia Inc - CBA A & C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59729770407,
+        "name": "Affordable Creations - National Browser Notification",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59728161900,
+        "name": "Haus of Goods - TX BN",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59729560839,
+        "name": "Nameless Collectibles - GP",
+        "pipeline": "Global Payments",
+        "source": "Prospecting",
+        "amount": 0,
+        "expectedRevenue": 7500
+      },
+      {
+        "id": 59610223794,
+        "name": "Lock Stock & Barrel Auctions - Cat NL Firearms",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59477245569,
+        "name": "Big Medical Auction House LLC - SMB",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59477368943,
+        "name": "Lock Stock & Barrel Auctions - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369638760,
+        "name": "TKOT Sales - GP",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59369936811,
+        "name": "Premier Used Cars Inc - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 40000
+      },
+      {
+        "id": 59369417219,
+        "name": "Max Deals - GP",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 59369479018,
+        "name": "AOI Supply LLC - GP",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 7500
+      },
+      {
+        "id": 59369342610,
+        "name": "Lock Stock & Barrel Auctions - CBE + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 3000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59370018680,
+        "name": "All Star Sports Memorabilia Inc - CBA A & C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369956531,
+        "name": "6and6 Auctions - SMB",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369894448,
+        "name": "Majestic Collectibles - CBA A & C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59273258359,
+        "name": "ETX Liquidation - CBA HG & D",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59273230183,
+        "name": "Wicker Broom Cleaning - GP",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 59185335397,
+        "name": "Coin Rolls, LLC - $1k CBE + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186176686,
+        "name": "Diamond K Armory - National Browser Notification",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186299029,
+        "name": "Lock Stock & Barrel Auctions - CBA Sporting Goods",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59174187098,
+        "name": "Haus of Goods - BN TX",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59174188623,
+        "name": "Haus of Goods - BN Ohio",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59173011571,
+        "name": "Shadowbox Estate Sales - GP",
+        "pipeline": "Global Payments",
+        "source": "AF Free Trial",
+        "amount": 0,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59173010529,
+        "name": "MSF Equipment Liquidators LLC - SMB",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59171660319,
+        "name": "Diamond K Armory - CBE + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 2000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59171626828,
+        "name": "Diamond K Armory - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59149505688,
+        "name": "All Star Sports Memorabilia Inc - CBA A & C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59149505177,
+        "name": "Big Medical Auction House LLC - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59149500555,
+        "name": "Bennetts Auction Services and Estate Brokers - NSP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59086377743,
+        "name": "Max Deals - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 59086441013,
+        "name": "907 Liquidators - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59087051372,
+        "name": "Affordable Creations - National Browser Notification",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59021180337,
+        "name": "Novus, LLC - GP",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 15000
+      },
+      {
+        "id": 59021534868,
+        "name": "First Pick Collectibles - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58902508959,
+        "name": "Cape Lookout Estate Sales LLC - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 58902139705,
+        "name": "Valley Auctions - National BN",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58902138966,
+        "name": "First Pick Collectibles - SMB",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58902077461,
+        "name": "First Pick Collectibles - New Deal",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798448176,
+        "name": "Jason Simpson Auction Group - BN 2",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798311834,
+        "name": "Jason Simpson Auction Group - BN 1",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798163583,
+        "name": "All Star Sports Memorabilia Inc - CBA A&C",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798223490,
+        "name": "Plan B Halifax - New Deal",
+        "pipeline": "New Seller",
+        "source": "AF Free Trial",
+        "amount": 95,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 58798160773,
+        "name": "Haus of Goods - NSP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58827757615,
+        "name": "Novus, LLC - NSP - 1K",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58798281385,
+        "name": "Bidfair Fine Jewelry - NSP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58630794562,
+        "name": "Valley Auctions - CBA #2",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58630534783,
+        "name": "Valley Auctions - Customer Spotlight",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 5000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58630501998,
+        "name": "All Star Sports Memorabilia Inc - A & C CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58630563232,
+        "name": "Leo Federici Auctions - NSP",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58630499220,
+        "name": "ETX Liquidation - CBA HG & D",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58567576480,
+        "name": "Coin Rolls, LLC - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58599284227,
+        "name": "Coin Rolls, LLC - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58599281574,
+        "name": "Coin Rolls, LLC - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58566820412,
+        "name": "Burns Family Auction Inc. - GP",
+        "pipeline": "Global Payments",
+        "source": "Existing Customer",
+        "amount": 0,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 58556558746,
+        "name": "For Pretty Saro Limited Ltd. - GP",
+        "pipeline": "Global Payments",
+        "source": "HiBid Seller Lead",
+        "amount": 0,
+        "expectedRevenue": 20000
+      },
+      {
+        "id": 57553903236,
+        "name": "Ed Walker Estate Sales - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 15000
+      },
+      {
+        "id": 56215037051,
+        "name": "Mann's Mercantile - New Deal",
+        "pipeline": "New Seller",
+        "source": "AF Free Trial",
+        "amount": 95,
+        "expectedRevenue": 10000
+      }
+    ],
+    "lostLast7": [
+      {
+        "id": 60182246004,
+        "name": "Safefence - New Deal",
+        "source": "AF Free Trial",
+        "daysInPipe": 16,
+        "numNotes": 1,
+        "closedate": "2026-05-27T21:47:17.435Z"
+      },
+      {
+        "id": 57830011805,
+        "name": "Bargain Hunt - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 79,
+        "numNotes": 7,
+        "closedate": "2026-05-27T21:44:24.895Z"
+      },
+      {
+        "id": 59728287747,
+        "name": "Walkin Cartel - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 29,
+        "numNotes": 1,
+        "closedate": "2026-05-27T20:43:07.169Z"
+      },
+      {
+        "id": 60054201137,
+        "name": "Diamond Treasures - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 21,
+        "numNotes": 3,
+        "closedate": "2026-05-27T19:17:32.219Z"
+      },
+      {
+        "id": 59915287568,
+        "name": "Bucklin Auctions - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 23,
+        "numNotes": 3,
+        "closedate": "2026-05-27T19:14:27.915Z"
+      },
+      {
+        "id": 59369961045,
+        "name": "1984 Batboy - New Deal",
+        "source": "AF Free Trial",
+        "daysInPipe": 31,
+        "numNotes": 6,
+        "closedate": "2026-05-22T13:32:13.399Z"
+      }
+    ],
+    "createdQTDTotal": 179
+  }
+}

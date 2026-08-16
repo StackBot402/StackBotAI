@@ -1,0 +1,13 @@
+{
+  "name": "coaching-weekly",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Weekly per-rep sales coaching reports — renders branded PDFs from HubSpot data.",
+  "scripts": {
+    "render": "node render-reports.mjs"
+  },
+  "dependencies": {
+    "puppeteer": "^23.10.0"
+  }
+}

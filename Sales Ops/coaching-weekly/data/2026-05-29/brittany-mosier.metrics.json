@@ -1,0 +1,1215 @@
+{
+  "rep": {
+    "name": "Brittany Mosier",
+    "ownerId": "81039405",
+    "slug": "brittany-mosier"
+  },
+  "today": "2026-05-29T00:00:00.000Z",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 22,
+    "weekOfQuarter": 9,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 62,
+    "totalDays": 91,
+    "elapsedPct": 0.6813186813186813
+  },
+  "goals": {
+    "newSellers": {
+      "actual": 38,
+      "target": 65,
+      "attainmentPct": 0.5846153846153846,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "38 of 65 deals"
+    },
+    "softwareMRR": {
+      "actual": 4235,
+      "target": 5590,
+      "attainmentPct": 0.7576028622540251,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead"
+    },
+    "monthlyGMV": {
+      "actual": 876000,
+      "target": 1250000,
+      "attainmentPct": 0.7008,
+      "elapsedPct": 0.6813186813186813,
+      "status": "onpace"
+    },
+    "payments": {
+      "actual": 562000,
+      "target": 600000,
+      "attainmentPct": 0.9366666666666666,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead",
+      "note": "22 deals closed-won"
+    },
+    "advertising": {
+      "actual": 28915,
+      "target": 65000,
+      "attainmentPct": 0.44484615384615384,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "35 deals closed-won"
+    }
+  },
+  "pipelineHealth": {
+    "winRate30": {
+      "won": 13,
+      "lost": 45,
+      "rate": 0.22413793103448276
+    },
+    "winRate90": {
+      "won": 53,
+      "lost": 74,
+      "rate": 0.41732283464566927
+    },
+    "winRateTrend": "decelerating",
+    "coverage": {
+      "newSellers": {
+        "openValue": 44,
+        "remaining": 27,
+        "ratio": 1.6296296296296295,
+        "status": "low"
+      },
+      "softwareMRR": {
+        "openValue": 4930,
+        "remaining": 1355,
+        "ratio": 3.6383763837638377,
+        "status": "healthy"
+      },
+      "monthlyGMV": {
+        "openValue": 901000,
+        "remaining": 374000,
+        "ratio": 2.409090909090909,
+        "status": "warning"
+      }
+    },
+    "stale": [
+      {
+        "id": 55475191393,
+        "name": "Closet & Drawer - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 113,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57019148560,
+        "name": "Table Rock Resale & More - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 92,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58404248975,
+        "name": "Comic Alley Toys - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 63,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58556304433,
+        "name": "Olyves Attic - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 59,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58556427621,
+        "name": "Coinsport - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 59,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58902081088,
+        "name": "Des Moines Creative - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 51,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59173004621,
+        "name": "Encans Bruneau - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 44,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59729684538,
+        "name": "TheTreasureCoast2026 - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 31,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59729560676,
+        "name": "Retrohero - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 31,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59728205367,
+        "name": "Take It Home Estate Sales - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 29,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59963215741,
+        "name": "Enhance Aesthetics MSO - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 24,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 60036765047,
+        "name": "Gorrell Bros. Auctioneers & Real Estate - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 23,
+        "cap": 21,
+        "motion": "outbound",
+        "source": "Prospecting",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 60019224403,
+        "name": "Nonstop Deals - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 23,
+        "cap": 21,
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 60033746041,
+        "name": "Killer Deals - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 23,
+        "cap": 60,
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "isStalled": true,
+        "flag": "STALLED"
+      },
+      {
+        "id": 60182337710,
+        "name": "Should it stay or Should it sell, LLC - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 16,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": false,
+        "flag": "OVER-CAP"
+      },
+      {
+        "id": 60177561616,
+        "name": "Easy-Trade LLc - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 16,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": false,
+        "flag": "OVER-CAP"
+      },
+      {
+        "id": 60254134051,
+        "name": "leake auction - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 14,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": false,
+        "flag": "OVER-CAP"
+      }
+    ],
+    "staleCount": 17,
+    "trialExpiring": [
+      {
+        "id": 55475191393,
+        "name": "Closet & Drawer - New Deal",
+        "daysInStage": 113
+      },
+      {
+        "id": 57019148560,
+        "name": "Table Rock Resale & More - New Deal",
+        "daysInStage": 92
+      },
+      {
+        "id": 58404248975,
+        "name": "Comic Alley Toys - New Deal",
+        "daysInStage": 63
+      },
+      {
+        "id": 58556304433,
+        "name": "Olyves Attic - New Deal",
+        "daysInStage": 59
+      },
+      {
+        "id": 58556427621,
+        "name": "Coinsport - New Deal",
+        "daysInStage": 59
+      },
+      {
+        "id": 58902081088,
+        "name": "Des Moines Creative - New Deal",
+        "daysInStage": 51
+      },
+      {
+        "id": 59173004621,
+        "name": "Encans Bruneau - New Deal",
+        "daysInStage": 44
+      },
+      {
+        "id": 59729560676,
+        "name": "Retrohero - New Deal",
+        "daysInStage": 31
+      },
+      {
+        "id": 59728205367,
+        "name": "Take It Home Estate Sales - New Deal",
+        "daysInStage": 29
+      }
+    ],
+    "openCount": 44,
+    "openAmountSum": 4930,
+    "openExpectedSum": 901000,
+    "openByMotion": {
+      "inbound": 39,
+      "outbound": 5
+    },
+    "stageCounts": {
+      "discovery": 5,
+      "freeTrial": 36,
+      "proposal": 3,
+      "onboarding": 0
+    }
+  },
+  "activity": {
+    "touchedThisWeek": 24,
+    "touchedPct": 0.5454545454545454,
+    "noContact7": 20,
+    "noContact14": 18,
+    "noContactList": [
+      {
+        "id": 60694978429,
+        "name": "Seth Michael Auctioneer - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60694975811,
+        "name": "Aroma Sea LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60459537220,
+        "name": "Epic Collectibles & Cleanouts - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60423940145,
+        "name": "Payton Kane Estates - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60353319749,
+        "name": "Sage vaults - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60332769148,
+        "name": "EASY BID HUB LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60332767607,
+        "name": "GoFlingo - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60331561344,
+        "name": "crazy bin store - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60331546693,
+        "name": "KB Dealz LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60275592288,
+        "name": "Watch Your Wrist - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "Prospecting",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60074228283,
+        "name": "ArtMoi - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60033746041,
+        "name": "Killer Deals - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59729746830,
+        "name": "Hartsville Auction Barn - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 58902081088,
+        "name": "Des Moines Creative - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 41554346910,
+        "name": "Forgotten Land Investment Inc - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 156
+      },
+      {
+        "id": 58404248975,
+        "name": "Comic Alley Toys - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 63
+      },
+      {
+        "id": 58556304433,
+        "name": "Olyves Attic - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 57019148560,
+        "name": "Table Rock Resale & More - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 15
+      },
+      {
+        "id": 60355602788,
+        "name": "Northern Lights Card Co - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 59173004621,
+        "name": "Encans Bruneau - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 60487446542,
+        "name": "Commerce Central - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 2
+      },
+      {
+        "id": 60670237752,
+        "name": "Banged Up Box - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 1
+      },
+      {
+        "id": 60355533901,
+        "name": "Zanger Auctions and Estate Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60257797780,
+        "name": "AFM global tradings - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60254167737,
+        "name": "E & B Collectibles - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60254134051,
+        "name": "leake auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60182367133,
+        "name": "FLASH BIDS - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60182337710,
+        "name": "Should it stay or Should it sell, LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60177816166,
+        "name": "The Blackwell Auction Company LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60182282291,
+        "name": "rockstar bids - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60177810050,
+        "name": "LotRush Liquidation - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60177561616,
+        "name": "Easy-Trade LLc - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60083408437,
+        "name": "Diamond B Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "Prospecting",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60076929824,
+        "name": "East Bay Auction House - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60076908663,
+        "name": "Hidden Treasure Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60075501401,
+        "name": "mucho loco bins - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60036765047,
+        "name": "Gorrell Bros. Auctioneers & Real Estate - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "Prospecting",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 60019224403,
+        "name": "Nonstop Deals - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 59963215741,
+        "name": "Enhance Aesthetics MSO - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 59729684538,
+        "name": "TheTreasureCoast2026 - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 59729560676,
+        "name": "Retrohero - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 58556427621,
+        "name": "Coinsport - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 0
+      },
+      {
+        "id": 59728205367,
+        "name": "Take It Home Estate Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": -1
+      },
+      {
+        "id": 55475191393,
+        "name": "Closet & Drawer - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": -1
+      }
+    ],
+    "zeroActivityWins": [
+      {
+        "id": 60694971747,
+        "name": "Mike Havenar Auctioneer - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60644311833,
+        "name": "Bradshaw Auctions - BN",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60355469699,
+        "name": "PMK LLC - NSP",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60332803927,
+        "name": "Appalachian Trading Post and Auction Company PLC - CBE+Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60332789336,
+        "name": "Local Line Auctions - NSP",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60254182291,
+        "name": "Thorstenson Auction Company LLC - GP",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 60254184730,
+        "name": "Lakeside Realty & Auction - New Deal",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60235511119,
+        "name": "2nd Chance Equipment Inc - New Deal",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60231832599,
+        "name": "Gan's Mall & Auction House - SBN",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60177722451,
+        "name": "Local Line Auctions- SBN x2",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 390,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60177462315,
+        "name": "The 1 & Only S - New Deal",
+        "pipeline": "New Seller",
+        "source": "Prospecting",
+        "amount": 95,
+        "expectedRevenue": 3000
+      },
+      {
+        "id": 60170836137,
+        "name": "MC Store Fixture/Equipment Co - New Deal",
+        "pipeline": "New Seller",
+        "source": "AF Free Trial",
+        "amount": 145,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60056540773,
+        "name": "Lift Up Higher - SBN",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60055462175,
+        "name": "Property 1 Vegas LLC - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60036784999,
+        "name": "Gavel To Goods - GP",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 60019838387,
+        "name": "Adcock Auctions - GP",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59915356703,
+        "name": "Sosebee Auction Service -NSP",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59963207426,
+        "name": "Hallenbeck Antiques & Estate Sales - New Deal",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59812374582,
+        "name": "Southern Heirs Auction - SBN TX+LA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 390,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59728082953,
+        "name": "Peak Auction Company - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59729840982,
+        "name": "Blackwell Auctions - CBE + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59610210393,
+        "name": " Riverstone Estate & Liquidators LLC - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 59680141724,
+        "name": "Geidel Auction Company  - NSP",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59680140926,
+        "name": "Authentic Warehouse LLC - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59502429309,
+        "name": "Geidel Auction Company  - SBN",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59477374792,
+        "name": "William Bunch Auctions - GP",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 75000
+      },
+      {
+        "id": 59418710886,
+        "name": "Calvin's Place - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 3000
+      },
+      {
+        "id": 59369504095,
+        "name": "Mike Havenar Auctioneer - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369442570,
+        "name": "Mike Havenar Auctioneer - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369909945,
+        "name": "CanAm Auctions - NSP",
+        "pipeline": "Ads",
+        "source": "New Customer",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369905039,
+        "name": "Sterling Auctions Inc - GP",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 59277218452,
+        "name": "William Bunch Auctions - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 195,
+        "expectedRevenue": 100000
+      },
+      {
+        "id": 59186211970,
+        "name": "Appalachian Trading Post and Auction Company PLC - CBE + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59225118785,
+        "name": "Wear Auction Service - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59184854036,
+        "name": "Mike Havenar Auctioneer - New Deal",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59184788392,
+        "name": "Mike Havenar Auctioneer - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59184759934,
+        "name": "Bradshaw Auctions - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59086931979,
+        "name": "Little Britain - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 59021596342,
+        "name": "Property 1 Vegas LLC - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58986841011,
+        "name": "Blessed by Auctions - New Deal",
+        "pipeline": "New Seller",
+        "source": "Prospecting",
+        "amount": 95,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 58986157193,
+        "name": "BKJONES Ventures LLC - New Deal",
+        "pipeline": "New Seller",
+        "source": "Prospecting",
+        "amount": 145,
+        "expectedRevenue": 75000
+      },
+      {
+        "id": 58906040971,
+        "name": "Putman Auctioneers, Inc. - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58906037143,
+        "name": "Mike Havenar Auctioneer - CBE",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58906159731,
+        "name": "Mike Havenar Auctioneer - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58754460580,
+        "name": "APEX REALTY - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58567510842,
+        "name": "Appalachian Trading Post and Auction Company PLC - New Deal",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58556305530,
+        "name": "Mike Havenar Auctioneer - CBA",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58560144933,
+        "name": "Mike Havenar Auctioneer - CBE + RESEND",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58134768660,
+        "name": "Gonzaga Auctions LLC - New Deal",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 57982526645,
+        "name": "Lakeside Realty & Auction - GP",
+        "pipeline": "Global Payments",
+        "source": "New Customer",
+        "amount": 0,
+        "expectedRevenue": 100000
+      },
+      {
+        "id": 57939069617,
+        "name": "1 Day At A Time Auctions - New Deal",
+        "pipeline": "New Seller",
+        "source": "AF Free Trial",
+        "amount": 95,
+        "expectedRevenue": 5000
+      },
+      {
+        "id": 43283754602,
+        "name": "Wizon Global Trading Inc - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 10000
+      }
+    ],
+    "lostLast7": [
+      {
+        "id": 60076929173,
+        "name": "GreatWall - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 20,
+        "numNotes": 0,
+        "closedate": "2026-05-28T14:00:47.897Z"
+      },
+      {
+        "id": 59915233402,
+        "name": "The Jay Group - New Deal",
+        "source": "WHSL Market Week",
+        "daysInPipe": 23,
+        "numNotes": 0,
+        "closedate": "2026-05-28T13:51:17.132Z"
+      },
+      {
+        "id": 58295618885,
+        "name": "All Phase - New Deal",
+        "source": "AF Free Trial",
+        "daysInPipe": 64,
+        "numNotes": 2,
+        "closedate": "2026-05-28T13:48:45.258Z"
+      },
+      {
+        "id": 59812435359,
+        "name": "Triangle Liquidators - New Deal",
+        "source": "WHSL Market Week",
+        "daysInPipe": 28,
+        "numNotes": 0,
+        "closedate": "2026-05-28T13:45:30.973Z"
+      },
+      {
+        "id": 59186220425,
+        "name": "Bidder.CA - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 41,
+        "numNotes": 4,
+        "closedate": "2026-05-28T13:39:11.772Z"
+      },
+      {
+        "id": 60177810256,
+        "name": "Garage Deals - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 15,
+        "numNotes": 0,
+        "closedate": "2026-05-27T19:53:52.317Z"
+      }
+    ],
+    "createdQTDTotal": 163
+  }
+}

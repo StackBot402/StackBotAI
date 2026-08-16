@@ -1,0 +1,1809 @@
+{
+  "results": [
+    {
+      "id": "62616675112",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-11T13:24:45.303Z",
+        "createdate": "2026-07-13T16:34:14.368Z",
+        "dealname": "Jared stemmerding - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "14000",
+        "expected_revenue": "14000",
+        "hs_lastmodifieddate": "2026-08-13T01:38:15.122Z",
+        "hs_object_id": "62616675112",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-13T16:34:14.368Z",
+      "updatedAt": "2026-08-13T01:38:15.122Z",
+      "archived": false
+    },
+    {
+      "id": "62115570566",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-11T13:24:57.668Z",
+        "createdate": "2026-07-08T00:18:33.199Z",
+        "dealname": "Eastern European Art Gallery Inc. - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-13T00:19:51.888Z",
+        "hs_object_id": "62115570566",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-08T00:18:33.199Z",
+      "updatedAt": "2026-08-13T00:19:51.888Z",
+      "archived": false
+    },
+    {
+      "id": "62115396889",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-11T13:25:05.856Z",
+        "createdate": "2026-07-06T18:54:58.750Z",
+        "dealname": "HiAds Inc. - New Seller (2-5 users?) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-13T00:31:57.644Z",
+        "hs_object_id": "62115396889",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-06T18:54:58.750Z",
+      "updatedAt": "2026-08-13T00:31:57.644Z",
+      "archived": false
+    },
+    {
+      "id": "62122073778",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-11T13:26:35.954Z",
+        "createdate": "2026-07-07T22:41:58.258Z",
+        "dealname": "Two Old Souls Inc. Online Auctions - New Seller (2-5 users) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "56000",
+        "expected_revenue": "56000",
+        "hs_lastmodifieddate": "2026-08-13T00:32:06.939Z",
+        "hs_object_id": "62122073778",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-07T22:41:58.258Z",
+      "updatedAt": "2026-08-13T00:32:06.939Z",
+      "archived": false
+    },
+    {
+      "id": "62704559478",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-12T13:09:49.943Z",
+        "createdate": "2026-07-16T22:56:49.129Z",
+        "dealname": "Brain Libre - New Seller (2-5 users) ",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "0",
+        "expected_revenue": "0",
+        "hs_lastmodifieddate": "2026-08-16T00:43:02.421Z",
+        "hs_object_id": "62704559478",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-16T22:56:49.129Z",
+      "updatedAt": "2026-08-16T00:43:02.421Z",
+      "archived": false
+    },
+    {
+      "id": "62045306241",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-12T13:25:24.491Z",
+        "createdate": "2026-07-01T23:37:33.468Z",
+        "dealname": "JEFF NEWTON - New Seller",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "22000",
+        "expected_revenue": "22000",
+        "hs_lastmodifieddate": "2026-08-14T00:19:33.419Z",
+        "hs_object_id": "62045306241",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-01T23:37:33.468Z",
+      "updatedAt": "2026-08-14T00:19:33.419Z",
+      "archived": false
+    },
+    {
+      "id": "62853226601",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-12T13:25:33.551Z",
+        "createdate": "2026-07-20T21:12:49.540Z",
+        "dealname": "Junk in the Trunk - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "8500",
+        "expected_revenue": "8500",
+        "hs_lastmodifieddate": "2026-08-14T01:08:49.955Z",
+        "hs_object_id": "62853226601",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-20T21:12:49.540Z",
+      "updatedAt": "2026-08-14T01:08:49.955Z",
+      "archived": false
+    },
+    {
+      "id": "60717258605",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-12T13:25:40.224Z",
+        "createdate": "2026-05-29T22:00:00.725Z",
+        "dealname": "Treasure auctions - New Seller",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-14T00:15:00.618Z",
+        "hs_object_id": "60717258605",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-05-29T22:00:00.725Z",
+      "updatedAt": "2026-08-14T00:15:00.618Z",
+      "archived": false
+    },
+    {
+      "id": "62115278748",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-12T13:26:56.546Z",
+        "createdate": "2026-07-02T20:02:56.684Z",
+        "dealname": "Kunnerup Consulting - New Seller",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "7500",
+        "expected_revenue": "7500",
+        "hs_lastmodifieddate": "2026-08-14T00:23:58.530Z",
+        "hs_object_id": "62115278748",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-02T20:02:56.684Z",
+      "updatedAt": "2026-08-14T00:23:58.530Z",
+      "archived": false
+    },
+    {
+      "id": "62616652952",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-12T15:41:49.436Z",
+        "createdate": "2026-07-13T15:42:33.106Z",
+        "dealname": "TDT Auctions - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-08-14T00:22:03.206Z",
+        "hs_object_id": "62616652952",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-13T15:42:33.106Z",
+      "updatedAt": "2026-08-14T00:22:03.206Z",
+      "archived": false
+    },
+    {
+      "id": "63027800949",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-12T17:14:50.862Z",
+        "createdate": "2026-07-23T17:14:38.356Z",
+        "dealname": "Collected by JaneDoeJen - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-14T01:01:41.313Z",
+        "hs_object_id": "63027800949",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-23T17:14:38.356Z",
+      "updatedAt": "2026-08-14T01:01:41.313Z",
+      "archived": false
+    },
+    {
+      "id": "62706285831",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-15T14:37:02.187Z",
+        "createdate": "2026-07-16T14:38:26.127Z",
+        "dealname": "JGS Truck Parts - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "100000",
+        "expected_revenue": "100000",
+        "hs_lastmodifieddate": "2026-08-16T00:32:07.788Z",
+        "hs_object_id": "62706285831",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-16T14:38:26.127Z",
+      "updatedAt": "2026-08-16T00:32:07.788Z",
+      "archived": false
+    },
+    {
+      "id": "62706411550",
+      "properties": {
+        "amount": "120",
+        "closedate": "2026-08-15T15:24:23.869Z",
+        "createdate": "2026-07-16T15:26:04.890Z",
+        "dealname": "Pennyrile Auction Center - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "500000",
+        "expected_revenue": "500000",
+        "hs_lastmodifieddate": "2026-08-16T00:11:49.283Z",
+        "hs_object_id": "62706411550",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-16T15:26:04.890Z",
+      "updatedAt": "2026-08-16T00:11:49.283Z",
+      "archived": false
+    },
+    {
+      "id": "62704678032",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-15T19:56:27.465Z",
+        "createdate": "2026-07-16T19:56:41.421Z",
+        "dealname": "FT 8/13 - Gold Leaf Gallery",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-16T00:17:29.040Z",
+        "hs_object_id": "62704678032",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-16T19:56:41.421Z",
+      "updatedAt": "2026-08-16T00:17:29.040Z",
+      "archived": false
+    },
+    {
+      "id": "62121986714",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-17T15:42:19.077Z",
+        "createdate": "2026-07-07T13:18:03.439Z",
+        "dealname": "Tamara Clark -1 User + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:51:30.732Z",
+        "hs_object_id": "62121986714",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-07T13:18:03.439Z",
+      "updatedAt": "2026-08-14T19:51:30.732Z",
+      "archived": false
+    },
+    {
+      "id": "58556369449",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-17T21:30:49.273Z",
+        "createdate": "2026-03-30T16:19:26.622Z",
+        "dealname": "Keith Sharer Auctions - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-12T14:43:08.898Z",
+        "hs_object_id": "58556369449",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-03-30T16:19:26.622Z",
+      "updatedAt": "2026-08-12T14:43:08.898Z",
+      "archived": false
+    },
+    {
+      "id": "63027647650",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-18T03:32:39.510Z",
+        "createdate": "2026-07-22T19:57:47.907Z",
+        "dealname": "Junk & Disordely - New Deal +OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-14T19:00:47.828Z",
+        "hs_object_id": "63027647650",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-22T19:57:47.907Z",
+      "updatedAt": "2026-08-14T19:00:47.828Z",
+      "archived": false
+    },
+    {
+      "id": "63327604293",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-18T15:41:06.387Z",
+        "createdate": "2026-07-31T14:42:50.653Z",
+        "dealname": "Two Crazy Frogs LLC - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "32000",
+        "expected_revenue": "32000",
+        "hs_lastmodifieddate": "2026-08-14T19:34:47.748Z",
+        "hs_object_id": "63327604293",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-31T14:42:50.653Z",
+      "updatedAt": "2026-08-14T19:34:47.748Z",
+      "archived": false
+    },
+    {
+      "id": "62852796180",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-18T17:33:58.843Z",
+        "createdate": "2026-07-20T16:37:45.069Z",
+        "dealname": "Roses Riches - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-14T19:53:02.665Z",
+        "hs_object_id": "62852796180",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-20T16:37:45.069Z",
+      "updatedAt": "2026-08-14T19:53:02.665Z",
+      "archived": false
+    },
+    {
+      "id": "62451005193",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-18T19:08:26.970Z",
+        "createdate": "2026-07-09T19:07:42.489Z",
+        "dealname": "DTF Liquidation Sales - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-14T19:34:39.547Z",
+        "hs_object_id": "62451005193",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-09T19:07:42.489Z",
+      "updatedAt": "2026-08-14T19:34:39.547Z",
+      "archived": false
+    },
+    {
+      "id": "62121849693",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-18T21:13:42.300Z",
+        "createdate": "2026-07-06T14:28:34.934Z",
+        "dealname": "Smokey Mtn Resell - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-06T22:11:40.806Z",
+        "hs_object_id": "62121849693",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-06T14:28:34.934Z",
+      "updatedAt": "2026-08-06T22:11:40.806Z",
+      "archived": false
+    },
+    {
+      "id": "54616055632",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T03:29:19.024Z",
+        "createdate": "2026-01-26T21:07:15.470Z",
+        "dealname": "Red Check Auctions - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T03:29:35.986Z",
+        "hs_object_id": "54616055632",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-01-26T21:07:15.470Z",
+      "updatedAt": "2026-08-13T03:29:35.986Z",
+      "archived": false
+    },
+    {
+      "id": "61749898838",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T03:29:24.402Z",
+        "createdate": "2026-06-29T16:20:37.465Z",
+        "dealname": "NikiNiknackZNCollectableZ - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-13T03:29:40.531Z",
+        "hs_object_id": "61749898838",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-29T16:20:37.465Z",
+      "updatedAt": "2026-08-13T03:29:40.531Z",
+      "archived": false
+    },
+    {
+      "id": "60075507790",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T03:29:29.758Z",
+        "createdate": "2026-05-07T15:04:59.088Z",
+        "dealname": "Cardboard heroes - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-13T03:29:47.995Z",
+        "hs_object_id": "60075507790",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-05-07T15:04:59.088Z",
+      "updatedAt": "2026-08-13T03:29:47.995Z",
+      "archived": false
+    },
+    {
+      "id": "62616668789",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T03:29:36.506Z",
+        "createdate": "2026-07-13T15:55:53.536Z",
+        "dealname": "hammert Inc - New Deal + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-15T15:03:17.287Z",
+        "hs_object_id": "62616668789",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-13T15:55:53.536Z",
+      "updatedAt": "2026-08-15T15:03:17.287Z",
+      "archived": false
+    },
+    {
+      "id": "63680207925",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T03:29:42.114Z",
+        "createdate": "2026-08-10T19:38:03.098Z",
+        "dealname": "Ascending Mercantile LLC - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-13T04:30:41.627Z",
+        "hs_object_id": "63680207925",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T19:38:03.098Z",
+      "updatedAt": "2026-08-13T04:30:41.627Z",
+      "archived": false
+    },
+    {
+      "id": "63027304259",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T03:29:47.476Z",
+        "createdate": "2026-07-22T15:34:56.984Z",
+        "dealname": "Bazooka Cards, Comics and Collectibles - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T04:30:48.101Z",
+        "hs_object_id": "63027304259",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-22T15:34:56.984Z",
+      "updatedAt": "2026-08-13T04:30:48.101Z",
+      "archived": false
+    },
+    {
+      "id": "54074155058",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-19T03:30:56.489Z",
+        "createdate": "2026-01-16T16:29:37.337Z",
+        "dealname": "Innovative Steel Group - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T04:31:56.696Z",
+        "hs_object_id": "54074155058",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-01-16T16:29:37.337Z",
+      "updatedAt": "2026-08-13T04:31:56.696Z",
+      "archived": false
+    },
+    {
+      "id": "62853101113",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T03:31:01.309Z",
+        "createdate": "2026-07-20T19:58:53.352Z",
+        "dealname": "nana's resale shop - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-13T03:31:17.775Z",
+        "hs_object_id": "62853101113",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-20T19:58:53.352Z",
+      "updatedAt": "2026-08-13T03:31:17.775Z",
+      "archived": false
+    },
+    {
+      "id": "59610216049",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T03:31:06.034Z",
+        "createdate": "2026-04-27T18:07:13.209Z",
+        "dealname": "RPR Jewelry - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-13T04:32:06.370Z",
+        "hs_object_id": "59610216049",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-04-27T18:07:13.209Z",
+      "updatedAt": "2026-08-13T04:32:06.370Z",
+      "archived": false
+    },
+    {
+      "id": "62852782751",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-19T15:44:56.818Z",
+        "createdate": "2026-07-20T15:45:31.176Z",
+        "dealname": "hedd-on auctions - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-15T14:52:11.574Z",
+        "hs_object_id": "62852782751",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-20T15:45:31.176Z",
+      "updatedAt": "2026-08-15T14:52:11.574Z",
+      "archived": false
+    },
+    {
+      "id": "62852974445",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-19T18:45:47.638Z",
+        "createdate": "2026-07-20T18:46:14.697Z",
+        "dealname": "Gala Right Consulting - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-10T00:15:45.992Z",
+        "hs_object_id": "62852974445",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-20T18:46:14.697Z",
+      "updatedAt": "2026-08-10T00:15:45.992Z",
+      "archived": false
+    },
+    {
+      "id": "62853183758",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-20T13:51:41.175Z",
+        "createdate": "2026-07-21T13:52:02.635Z",
+        "dealname": "Hendrix & Bush Auction Company, LLC - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T23:03:47.251Z",
+        "hs_object_id": "62853183758",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-21T13:52:02.635Z",
+      "updatedAt": "2026-08-15T23:03:47.251Z",
+      "archived": false
+    },
+    {
+      "id": "62853477690",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-20T14:05:46.333Z",
+        "createdate": "2026-07-21T14:06:08.399Z",
+        "dealname": "Bluebird Estate Sales - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "6000",
+        "expected_revenue": "6000",
+        "hs_lastmodifieddate": "2026-08-07T01:27:24.786Z",
+        "hs_object_id": "62853477690",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-21T14:06:08.399Z",
+      "updatedAt": "2026-08-07T01:27:24.786Z",
+      "archived": false
+    },
+    {
+      "id": "62939315540",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-20T19:20:40.454Z",
+        "createdate": "2026-07-21T19:21:09.964Z",
+        "dealname": "FreonFilms - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-09T23:12:17.764Z",
+        "hs_object_id": "62939315540",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-21T19:21:09.964Z",
+      "updatedAt": "2026-08-09T23:12:17.764Z",
+      "archived": false
+    },
+    {
+      "id": "62939517844",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-21T13:50:30.081Z",
+        "createdate": "2026-07-22T13:51:02.567Z",
+        "dealname": "7 Pallets Later - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-11T01:28:52.355Z",
+        "hs_object_id": "62939517844",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-22T13:51:02.567Z",
+      "updatedAt": "2026-08-11T01:28:52.355Z",
+      "archived": false
+    },
+    {
+      "id": "61763851190",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-21T14:51:07.217Z",
+        "createdate": "2026-06-29T18:15:36.712Z",
+        "dealname": "J.Brigante Estate sales - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-04T15:52:08.353Z",
+        "hs_object_id": "61763851190",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-29T18:15:36.712Z",
+      "updatedAt": "2026-08-04T15:52:08.353Z",
+      "archived": false
+    },
+    {
+      "id": "62950541341",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-21T15:09:46.580Z",
+        "createdate": "2026-07-22T15:10:10.063Z",
+        "dealname": "FT 8/15 - Lantern44llc",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T16:43:13.991Z",
+        "hs_object_id": "62950541341",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-22T15:10:10.063Z",
+      "updatedAt": "2026-08-14T16:43:13.991Z",
+      "archived": false
+    },
+    {
+      "id": "63027305232",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-21T15:53:22.649Z",
+        "createdate": "2026-07-22T15:53:45.143Z",
+        "dealname": "Johnny's Wrecker Service - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-15T23:03:47.251Z",
+        "hs_object_id": "63027305232",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-22T15:53:45.143Z",
+      "updatedAt": "2026-08-15T23:03:47.251Z",
+      "archived": false
+    },
+    {
+      "id": "62704649570",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-21T16:43:16.350Z",
+        "createdate": "2026-07-17T20:34:06.848Z",
+        "dealname": "Pricecrush - New Deal - OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-15T14:17:34.677Z",
+        "hs_object_id": "62704649570",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-17T20:34:06.848Z",
+      "updatedAt": "2026-08-15T14:17:34.677Z",
+      "archived": false
+    },
+    {
+      "id": "62985389596",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-21T17:21:58.730Z",
+        "createdate": "2026-07-22T17:24:30.670Z",
+        "dealname": "AW Group - 1 User + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-12T19:19:28.827Z",
+        "hs_object_id": "62985389596",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-22T17:24:30.670Z",
+      "updatedAt": "2026-08-12T19:19:28.827Z",
+      "archived": false
+    },
+    {
+      "id": "63027518868",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-21T17:33:15.721Z",
+        "createdate": "2026-07-22T17:34:01.860Z",
+        "dealname": "419 Auctions - New Seller (2-5 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-10T18:43:58.330Z",
+        "hs_object_id": "63027518868",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-22T17:34:01.860Z",
+      "updatedAt": "2026-08-10T18:43:58.330Z",
+      "archived": false
+    },
+    {
+      "id": "63027829408",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-21T18:04:27.386Z",
+        "createdate": "2026-07-22T18:04:59.454Z",
+        "dealname": "Nejsales - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "1000",
+        "expected_revenue": "1000",
+        "hs_lastmodifieddate": "2026-08-12T19:20:05.560Z",
+        "hs_object_id": "63027829408",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-22T18:04:59.454Z",
+      "updatedAt": "2026-08-12T19:20:05.560Z",
+      "archived": false
+    },
+    {
+      "id": "55663208473",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-21T18:15:27.536Z",
+        "createdate": "2026-02-06T15:13:01.995Z",
+        "dealname": "LV Antiques - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-14T19:33:43.262Z",
+        "hs_object_id": "55663208473",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-02-06T15:13:01.995Z",
+      "updatedAt": "2026-08-14T19:33:43.262Z",
+      "archived": false
+    },
+    {
+      "id": "62451002519",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-21T19:01:05.491Z",
+        "createdate": "2026-07-09T19:10:22.486Z",
+        "dealname": "Mister's Merchandise LLC - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-14T20:01:58.463Z",
+        "hs_object_id": "62451002519",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-09T19:10:22.486Z",
+      "updatedAt": "2026-08-14T20:01:58.463Z",
+      "archived": false
+    },
+    {
+      "id": "63027803763",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-22T18:20:55.051Z",
+        "createdate": "2026-07-23T18:21:20.828Z",
+        "dealname": "Gilmo’s LLC - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-12T18:37:00.544Z",
+        "hs_object_id": "63027803763",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-23T18:21:20.828Z",
+      "updatedAt": "2026-08-12T18:37:00.544Z",
+      "archived": false
+    },
+    {
+      "id": "63083895986",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-23T17:59:08.352Z",
+        "createdate": "2026-07-24T17:59:27.721Z",
+        "dealname": "8/21 - East Coast Auction House",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-15T15:03:54.142Z",
+        "hs_object_id": "63083895986",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-24T17:59:27.721Z",
+      "updatedAt": "2026-08-15T15:03:54.142Z",
+      "archived": false
+    },
+    {
+      "id": "61873320844",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-24T15:54:48.042Z",
+        "createdate": "2026-06-30T15:44:19.359Z",
+        "dealname": "Seminole Fleet - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-12T19:15:26.944Z",
+        "hs_object_id": "61873320844",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-30T15:44:19.359Z",
+      "updatedAt": "2026-08-12T19:15:26.944Z",
+      "archived": false
+    },
+    {
+      "id": "61750454297",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-24T20:08:08.176Z",
+        "createdate": "2026-06-29T15:30:52.585Z",
+        "dealname": "Buylotssavelots - 1 User + OPS",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-12T19:07:03.061Z",
+        "hs_object_id": "61750454297",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-29T15:30:52.585Z",
+      "updatedAt": "2026-08-12T19:07:03.061Z",
+      "archived": false
+    },
+    {
+      "id": "63676955976",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-08-25T18:00:28.547Z",
+        "createdate": "2026-08-10T17:59:57.562Z",
+        "dealname": "A and A Auction Co LLC - New Seller (2-5 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "8000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-11T16:32:50.825Z",
+        "hs_object_id": "63676955976",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T17:59:57.562Z",
+      "updatedAt": "2026-08-11T16:32:50.825Z",
+      "archived": false
+    },
+    {
+      "id": "63125455943",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-26T15:08:06.340Z",
+        "createdate": "2026-07-27T15:09:03.968Z",
+        "dealname": "8/25 - Steph Vegas Vintage",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T14:42:59.794Z",
+        "hs_object_id": "63125455943",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-27T15:09:03.968Z",
+      "updatedAt": "2026-08-14T14:42:59.794Z",
+      "archived": false
+    },
+    {
+      "id": "63186903858",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-26T21:55:20.817Z",
+        "createdate": "2026-07-27T21:56:00.938Z",
+        "dealname": "Mirposa gold - New Seller",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-04T16:24:15.751Z",
+        "hs_object_id": "63186903858",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-27T21:56:00.938Z",
+      "updatedAt": "2026-08-04T16:24:15.751Z",
+      "archived": false
+    },
+    {
+      "id": "63222750526",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-27T17:01:43.354Z",
+        "createdate": "2026-07-28T17:02:06.433Z",
+        "dealname": "FT 8/23 - Provenance Tree",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T14:53:31.832Z",
+        "hs_object_id": "63222750526",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-28T17:02:06.433Z",
+      "updatedAt": "2026-08-15T14:53:31.832Z",
+      "archived": false
+    },
+    {
+      "id": "63222327305",
+      "properties": {
+        "amount": "0",
+        "closedate": "2026-08-27T19:33:03.220Z",
+        "createdate": "2026-07-28T19:34:09.106Z",
+        "dealname": "Diverse Automotive LLC - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-08T19:13:14.007Z",
+        "hs_object_id": "63222327305",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-28T19:34:09.106Z",
+      "updatedAt": "2026-08-08T19:13:14.007Z",
+      "archived": false
+    },
+    {
+      "id": "63222906275",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-28T14:04:08.410Z",
+        "createdate": "2026-07-29T14:04:56.568Z",
+        "dealname": "Porch Light Auctions - New Seller - OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "6000",
+        "expected_revenue": "6000",
+        "hs_lastmodifieddate": "2026-08-15T15:03:57.288Z",
+        "hs_object_id": "63222906275",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-29T14:04:56.568Z",
+      "updatedAt": "2026-08-15T15:03:57.288Z",
+      "archived": false
+    },
+    {
+      "id": "63222782760",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-28T16:10:23.813Z",
+        "createdate": "2026-07-29T16:10:52.690Z",
+        "dealname": "Bedrock Estate Services - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-11T16:41:43.653Z",
+        "hs_object_id": "63222782760",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-29T16:10:52.690Z",
+      "updatedAt": "2026-08-11T16:41:43.653Z",
+      "archived": false
+    },
+    {
+      "id": "62122079087",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-28T19:15:21.559Z",
+        "createdate": "2026-07-07T21:33:12.900Z",
+        "dealname": "Gulf Coast Auction House - 1 User + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-13T22:05:20.148Z",
+        "hs_object_id": "62122079087",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-07T21:33:12.900Z",
+      "updatedAt": "2026-08-13T22:05:20.148Z",
+      "archived": false
+    },
+    {
+      "id": "61475250494",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-28T20:19:54.804Z",
+        "createdate": "2026-06-24T16:11:06.088Z",
+        "dealname": "AWD Auctions - OSP + 1 User",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-15T01:14:50.847Z",
+        "hs_object_id": "61475250494",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-24T16:11:06.088Z",
+      "updatedAt": "2026-08-15T01:14:50.847Z",
+      "archived": false
+    },
+    {
+      "id": "63222648649",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-29T13:55:14.451Z",
+        "createdate": "2026-07-30T13:55:29.996Z",
+        "dealname": "Musasa Tree Auctions - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-15T01:14:50.847Z",
+        "hs_object_id": "63222648649",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-30T13:55:29.996Z",
+      "updatedAt": "2026-08-15T01:14:50.847Z",
+      "archived": false
+    },
+    {
+      "id": "63222585351",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-29T14:27:05.282Z",
+        "createdate": "2026-07-30T14:27:18.771Z",
+        "dealname": "Land Resource Group LLC - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T01:14:50.847Z",
+        "hs_object_id": "63222585351",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-30T14:27:18.771Z",
+      "updatedAt": "2026-08-15T01:14:50.847Z",
+      "archived": false
+    },
+    {
+      "id": "63222654576",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-29T14:43:32.053Z",
+        "createdate": "2026-07-30T14:43:57.709Z",
+        "dealname": "RSK Auctions - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-07T17:18:40.221Z",
+        "hs_object_id": "63222654576",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-30T14:43:57.709Z",
+      "updatedAt": "2026-08-07T17:18:40.221Z",
+      "archived": false
+    },
+    {
+      "id": "63223090531",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-29T18:16:04.554Z",
+        "createdate": "2026-07-30T18:16:20.832Z",
+        "dealname": "Pribble Auction Group - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "200000",
+        "hs_lastmodifieddate": "2026-08-15T23:03:47.251Z",
+        "hs_object_id": "63223090531",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-30T18:16:20.832Z",
+      "updatedAt": "2026-08-15T23:03:47.251Z",
+      "archived": false
+    },
+    {
+      "id": "63290761531",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-29T20:42:06.432Z",
+        "createdate": "2026-07-30T20:42:45.812Z",
+        "dealname": "The Cutetique - New Deal - OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-12T18:57:00.968Z",
+        "hs_object_id": "63290761531",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-30T20:42:45.812Z",
+      "updatedAt": "2026-08-12T18:57:00.968Z",
+      "archived": false
+    },
+    {
+      "id": "63327304343",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-30T18:54:26.945Z",
+        "createdate": "2026-07-31T18:56:12.177Z",
+        "dealname": "FT 8/30 - Red Elmer Goods",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:34:24.243Z",
+        "hs_object_id": "63327304343",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-31T18:56:12.177Z",
+      "updatedAt": "2026-08-14T19:34:24.243Z",
+      "archived": false
+    },
+    {
+      "id": "63361068161",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-08-30T22:53:46.754Z",
+        "createdate": "2026-07-31T22:54:54.178Z",
+        "dealname": "Willow Springs Farms - New Seller (1 user) + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "16500",
+        "expected_revenue": "16500",
+        "hs_lastmodifieddate": "2026-08-16T01:38:12.414Z",
+        "hs_object_id": "63361068161",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-31T22:54:54.178Z",
+      "updatedAt": "2026-08-16T01:38:12.414Z",
+      "archived": false
+    },
+    {
+      "id": "61055138309",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T21:29:17.968Z",
+        "createdate": "2026-06-12T21:55:05.502Z",
+        "dealname": "BidALot Coin Auction - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T01:14:50.847Z",
+        "hs_object_id": "61055138309",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-12T21:55:05.502Z",
+      "updatedAt": "2026-08-15T01:14:50.847Z",
+      "archived": false
+    },
+    {
+      "id": "60895988386",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T21:30:36.542Z",
+        "createdate": "2026-06-05T18:59:13.234Z",
+        "dealname": "Ncauctions.com - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-11T15:14:25.954Z",
+        "hs_object_id": "60895988386",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-05T18:59:13.234Z",
+      "updatedAt": "2026-08-11T15:14:25.954Z",
+      "archived": false
+    },
+    {
+      "id": "39624632421",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-31T21:32:57.745Z",
+        "createdate": "2025-05-13T18:06:55Z",
+        "dealname": "Watson Auction and Realty-",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-03T21:33:15.487Z",
+        "hs_object_id": "39624632421",
+        "pipeline": "default"
+      },
+      "createdAt": "2025-05-13T18:06:55Z",
+      "updatedAt": "2026-08-03T21:33:15.487Z",
+      "archived": false
+    },
+    {
+      "id": "63433808815",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-09-02T16:30:48.163Z",
+        "createdate": "2026-08-03T16:31:37.018Z",
+        "dealname": "Sullivan & Sullivan Auctioneers - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "0",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-14T19:52:00.289Z",
+        "hs_object_id": "63433808815",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-03T16:31:37.018Z",
+      "updatedAt": "2026-08-14T19:52:00.289Z",
+      "archived": false
+    },
+    {
+      "id": "61763853410",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-02T19:15:33.836Z",
+        "createdate": "2026-06-29T19:15:00.563Z",
+        "dealname": "Variety Vault - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-07-30T01:40:04.862Z",
+        "hs_object_id": "61763853410",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-29T19:15:00.563Z",
+      "updatedAt": "2026-07-30T01:40:04.862Z",
+      "archived": false
+    },
+    {
+      "id": "63433632157",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-02T19:50:33.383Z",
+        "createdate": "2026-08-03T19:50:44.114Z",
+        "dealname": "fce equipment supply inc - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-04T16:23:30.326Z",
+        "hs_object_id": "63433632157",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-03T19:50:44.114Z",
+      "updatedAt": "2026-08-04T16:23:30.326Z",
+      "archived": false
+    },
+    {
+      "id": "63436302976",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-03T14:43:38.699Z",
+        "createdate": "2026-08-04T14:43:49.343Z",
+        "dealname": "Fun Stuff by D and J - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T16:24:37.633Z",
+        "hs_object_id": "63436302976",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-04T14:43:49.343Z",
+      "updatedAt": "2026-08-13T16:24:37.633Z",
+      "archived": false
+    },
+    {
+      "id": "63433838417",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-03T14:48:25.071Z",
+        "createdate": "2026-08-04T14:49:17.010Z",
+        "dealname": "The Bakers Daughter LLC - 1 User + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-13T18:39:33.757Z",
+        "hs_object_id": "63433838417",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-04T14:49:17.010Z",
+      "updatedAt": "2026-08-13T18:39:33.757Z",
+      "archived": false
+    },
+    {
+      "id": "63433663257",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-03T17:42:41.903Z",
+        "createdate": "2026-08-04T17:43:23.609Z",
+        "dealname": "Warren Estate Sale - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "0",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-14T21:21:31.548Z",
+        "hs_object_id": "63433663257",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-04T17:43:23.609Z",
+      "updatedAt": "2026-08-14T21:21:31.548Z",
+      "archived": false
+    },
+    {
+      "id": "63436391229",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-04T14:16:58.897Z",
+        "createdate": "2026-08-05T14:18:42.953Z",
+        "dealname": "J.M. Sparks Auctioneer Inc - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "30000",
+        "expected_revenue": "30000",
+        "hs_lastmodifieddate": "2026-08-12T20:23:35.957Z",
+        "hs_object_id": "63436391229",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-05T14:18:42.953Z",
+      "updatedAt": "2026-08-12T20:23:35.957Z",
+      "archived": false
+    },
+    {
+      "id": "62115696799",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-04T14:49:22.717Z",
+        "createdate": "2026-07-08T21:28:55.076Z",
+        "dealname": "AS WE GROW - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-08T00:36:38.708Z",
+        "hs_object_id": "62115696799",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-07-08T21:28:55.076Z",
+      "updatedAt": "2026-08-08T00:36:38.708Z",
+      "archived": false
+    },
+    {
+      "id": "63436221059",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-04T20:10:01.458Z",
+        "createdate": "2026-08-03T21:22:01.312Z",
+        "dealname": "Toodlebum's Treasures -1 User OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T21:07:31.558Z",
+        "hs_object_id": "63436221059",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-03T21:22:01.312Z",
+      "updatedAt": "2026-08-14T21:07:31.558Z",
+      "archived": false
+    },
+    {
+      "id": "63433912753",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-04T20:11:07.444Z",
+        "createdate": "2026-08-05T20:11:29.085Z",
+        "dealname": "FT 9/1 - Alp trucking inc",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:53:31.704Z",
+        "hs_object_id": "63433912753",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-05T20:11:29.085Z",
+      "updatedAt": "2026-08-14T19:53:31.704Z",
+      "archived": false
+    },
+    {
+      "id": "63434098094",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-04T20:15:44.317Z",
+        "createdate": "2026-08-05T20:15:59.770Z",
+        "dealname": "FT 8/3 - We Trust Auctions",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-13T18:55:35.865Z",
+        "hs_object_id": "63434098094",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-05T20:15:59.770Z",
+      "updatedAt": "2026-08-13T18:55:35.865Z",
+      "archived": false
+    },
+    {
+      "id": "63436578486",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-04T22:33:26.982Z",
+        "createdate": "2026-08-05T22:33:50.734Z",
+        "dealname": "Trackside Treasures - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "7000",
+        "expected_revenue": "7000",
+        "hs_lastmodifieddate": "2026-08-12T18:09:35.232Z",
+        "hs_object_id": "63436578486",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-05T22:33:50.734Z",
+      "updatedAt": "2026-08-12T18:09:35.232Z",
+      "archived": false
+    },
+    {
+      "id": "63434053247",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-05T13:23:43.884Z",
+        "createdate": "2026-08-06T13:24:06.377Z",
+        "dealname": "The Refinished Room of Dallas - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:52:31.566Z",
+        "hs_object_id": "63434053247",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-06T13:24:06.377Z",
+      "updatedAt": "2026-08-14T19:52:31.566Z",
+      "archived": false
+    },
+    {
+      "id": "63434220984",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-05T13:25:24.589Z",
+        "createdate": "2026-08-06T13:25:49.536Z",
+        "dealname": "Timeless Treasure Auction - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:35:52.903Z",
+        "hs_object_id": "63434220984",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-06T13:25:49.536Z",
+      "updatedAt": "2026-08-14T19:35:52.903Z",
+      "archived": false
+    },
+    {
+      "id": "63433930007",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-05T13:27:48.077Z",
+        "createdate": "2026-08-06T13:28:15.251Z",
+        "dealname": "Weymann - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:34:33.598Z",
+        "hs_object_id": "63433930007",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-06T13:28:15.251Z",
+      "updatedAt": "2026-08-14T19:34:33.598Z",
+      "archived": false
+    },
+    {
+      "id": "63436666467",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-05T20:01:17.798Z",
+        "createdate": "2026-08-06T20:01:37.876Z",
+        "dealname": "FT 9/4 - GREEN LANE AUTO SALES AND PARTS INC",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:53:12.530Z",
+        "hs_object_id": "63436666467",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-06T20:01:37.876Z",
+      "updatedAt": "2026-08-14T19:53:12.530Z",
+      "archived": false
+    },
+    {
+      "id": "63433948009",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-05T20:29:31.184Z",
+        "createdate": "2026-08-06T20:29:52.282Z",
+        "dealname": "FT 9/3 - Lone Star Liquidation",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T16:55:58.173Z",
+        "hs_object_id": "63433948009",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-06T20:29:52.282Z",
+      "updatedAt": "2026-08-14T16:55:58.173Z",
+      "archived": false
+    },
+    {
+      "id": "63434006908",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-05T20:43:51.656Z",
+        "createdate": "2026-08-06T20:46:04.656Z",
+        "dealname": "Knaffl & Co. LLC - New Deal - OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-15T15:02:55.756Z",
+        "hs_object_id": "63434006908",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-06T20:46:04.656Z",
+      "updatedAt": "2026-08-15T15:02:55.756Z",
+      "archived": false
+    },
+    {
+      "id": "63436732959",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-05T21:07:49.221Z",
+        "createdate": "2026-08-06T21:08:27.838Z",
+        "dealname": "Best deals - 1 User + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-14T19:53:50.600Z",
+        "hs_object_id": "63436732959",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-06T21:08:27.838Z",
+      "updatedAt": "2026-08-14T19:53:50.600Z",
+      "archived": false
+    },
+    {
+      "id": "63436798583",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-06T16:48:12.498Z",
+        "createdate": "2026-08-07T16:48:36.898Z",
+        "dealname": "FT 9/5 - NORTHWEST BRANDING LLC",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T14:53:14.756Z",
+        "hs_object_id": "63436798583",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-07T16:48:36.898Z",
+      "updatedAt": "2026-08-15T14:53:14.756Z",
+      "archived": false
+    },
+    {
+      "id": "63513996870",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-06T17:09:15.733Z",
+        "createdate": "2026-08-07T17:09:29.654Z",
+        "dealname": "FT 9/5 - Period Americana",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T17:45:27.720Z",
+        "hs_object_id": "63513996870",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-07T17:09:29.654Z",
+      "updatedAt": "2026-08-14T17:45:27.720Z",
+      "archived": false
+    },
+    {
+      "id": "63513985300",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-06T20:41:11.177Z",
+        "createdate": "2026-08-07T20:43:33.648Z",
+        "dealname": "Gracie’s - 1 User + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-15T14:53:16.523Z",
+        "hs_object_id": "63513985300",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-07T20:43:33.648Z",
+      "updatedAt": "2026-08-15T14:53:16.523Z",
+      "archived": false
+    },
+    {
+      "id": "63513985577",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-06T20:53:18.352Z",
+        "createdate": "2026-08-07T20:53:33.014Z",
+        "dealname": "FT 9/4 - Sector Surplus Auction Services",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T14:59:55.094Z",
+        "hs_object_id": "63513985577",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-07T20:53:33.014Z",
+      "updatedAt": "2026-08-15T14:59:55.094Z",
+      "archived": false
+    },
+    {
+      "id": "61244913441",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-09-06T21:18:19.282Z",
+        "createdate": "2026-06-18T15:48:35.615Z",
+        "dealname": "Fort Worth Auction House - 2-5 User + OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-13T16:01:02.274Z",
+        "hs_object_id": "61244913441",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-06-18T15:48:35.615Z",
+      "updatedAt": "2026-08-13T16:01:02.274Z",
+      "archived": false
+    },
+    {
+      "id": "63673374570",
+      "properties": {
+        "amount": "145",
+        "closedate": "2026-09-09T15:39:58.679Z",
+        "createdate": "2026-08-10T15:41:07.155Z",
+        "dealname": "Williamson - New Deal - OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "3000",
+        "expected_revenue": "3000",
+        "hs_lastmodifieddate": "2026-08-14T19:52:00.926Z",
+        "hs_object_id": "63673374570",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T15:41:07.155Z",
+      "updatedAt": "2026-08-14T19:52:00.926Z",
+      "archived": false
+    },
+    {
+      "id": "63673398118",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-09T16:25:52.004Z",
+        "createdate": "2026-08-10T16:26:05.110Z",
+        "dealname": "FT 9/7 - H & H Auctions",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T19:57:38.226Z",
+        "hs_object_id": "63673398118",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T16:26:05.110Z",
+      "updatedAt": "2026-08-15T19:57:38.226Z",
+      "archived": false
+    },
+    {
+      "id": "63676967691",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-09T16:43:07.418Z",
+        "createdate": "2026-08-10T16:45:00.776Z",
+        "dealname": "FT 9/8 - Aegis Auctions",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T21:08:42.596Z",
+        "hs_object_id": "63676967691",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T16:45:00.776Z",
+      "updatedAt": "2026-08-14T21:08:42.596Z",
+      "archived": false
+    },
+    {
+      "id": "63676944453",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-09T17:02:49.002Z",
+        "createdate": "2026-08-10T17:03:16.908Z",
+        "dealname": "FT 9/9 - Bent Rock Homes",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-12T22:07:36.491Z",
+        "hs_object_id": "63676944453",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T17:03:16.908Z",
+      "updatedAt": "2026-08-12T22:07:36.491Z",
+      "archived": false
+    },
+    {
+      "id": "63676970009",
+      "properties": {
+        "amount": "0",
+        "closedate": "2026-09-09T17:10:28.190Z",
+        "createdate": "2026-08-10T17:11:07.067Z",
+        "dealname": "ATD Real Estate & Auctions - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-15T18:48:15.599Z",
+        "hs_object_id": "63676970009",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T17:11:07.067Z",
+      "updatedAt": "2026-08-15T18:48:15.599Z",
+      "archived": false
+    },
+    {
+      "id": "63676972826",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-09T17:29:07.548Z",
+        "createdate": "2026-08-10T17:34:37.138Z",
+        "dealname": "The Green Heirloom - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-15T15:03:54.232Z",
+        "hs_object_id": "63676972826",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T17:34:37.138Z",
+      "updatedAt": "2026-08-15T15:03:54.232Z",
+      "archived": false
+    },
+    {
+      "id": "63676977762",
+      "properties": {
+        "amount": "95",
+        "closedate": "2026-09-09T17:51:12.112Z",
+        "createdate": "2026-08-10T17:52:03.344Z",
+        "dealname": "FLOBO Warehouse - New Deal - OSP",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-11T16:41:48.138Z",
+        "hs_object_id": "63676977762",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T17:52:03.344Z",
+      "updatedAt": "2026-08-11T16:41:48.138Z",
+      "archived": false
+    },
+    {
+      "id": "63680187454",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-09-09T19:22:50.074Z",
+        "createdate": "2026-08-10T19:23:11.984Z",
+        "dealname": "NUGGET AUCTION LLC - New Deal",
+        "dealstage": "presentationscheduled",
+        "estimated_monthly_credit_card_volume": null,
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T19:34:54.178Z",
+        "hs_object_id": "63680187454",
+        "pipeline": "default"
+      },
+      "createdAt": "2026-08-10T19:23:11.984Z",
+      "updatedAt": "2026-08-14T19:34:54.178Z",
+      "archived": false
+    }
+  ],
+  "paging": {
+    "next": {
+      "after": "100"
+    }
+  }
+}

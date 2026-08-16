@@ -1,0 +1,156 @@
+00:00:00 Speaker 1
+So, like when I was working with David, if we had some syncing issues, What we were doing is we would like move a B2 to a B1 and then back to a B2. Right? And that would supposedly re-sync. Well, I guess since a release they did, That no longer works because we deleted a catalog out the other day when we did it.
+00:00:31 Speaker 1
+They have a new feature on the utilities that's only for super users. It's called like rebasing, I guess. Um,
+00:00:42 Nate
+So we have to go to support, and they they're pushing it off to someone in support. That's a super user to go and do this. I'm guessing.
+00:00:49 Speaker 1
+Well, we're supposed to make a ticket. Oh, and yeah, rebase auction lots B 1 B 2 Yeah. They want us to make a ticket, Miranda. Um, I was talking with Miranda about it. They are also talking about taking away our resync ability and making that a super user as well. The problem with that is we use that several times a week because like if somebody had an old catalog and they want to be able to move it.
+00:01:28 Speaker 1
+Move lots to a new catalog. We need to be able to get them, to the same version, to move lots.
+00:01:37 Nate
+Is that if someone starts it in three hundred and sixty, Then turns on the beta cataloging, and they want to move lots from an old auction to a new one?
+00:01:44 Speaker 1
+Is that exactly yep. So that's something we use a lot. Okay. It doesn't shouldn't screw anything up, but it's something that we're like uh, Question. If they're going to, yeah.
+00:02:00 Nate
+Sorry, sorry. Question, just devil's advocate, Should we do that for them? Or should we say finish that auction in the old version and start your new auction the next one that you do in the new version?
+00:02:16 Speaker 1
+Oh no I'm sorry okay so they have auctions in 360 that have closed, And, they're wanting to move those lots to the new auction that is now in the new catalog.
+00:02:33 Nate
+But the old one was run in the old version,
+00:02:36 Speaker 1
+In the old and classic. So we can't move from old to new and new to old. So if they want to go one way or the other way,
+00:02:48 Nate
+Not now but not if they take that away.
+00:02:51 Speaker 1
+Yes, exactly. So I don't want them to take that away. Or if they do, Can at least you know, we be super users or one of us be a super user or something, because to make a ticket to move lots is stupid. I am sorry. No,
+00:03:12 Nate
+No, yeah, no. I think so. Like it just it gets clunky and slow and it upsets customers who is working on that, like where'd that come from?
+00:03:20 Speaker 1
+It came from Miranda her and I had a back and forth. Yeah, the not Slack. Sorry, T. Yeah, you know what I am talking about. And, then she finally understood like at the end, she's like, oh, I understand kind of why you need that. And hopefully she'll not take that away, but that's what she was telling us is that they were looking at taking that function away and making it a super user. I just want you to be aware.
+00:03:52 Nate
+The Super user thing is annoying, because like super user right now gives access to everything. But, there are things that like there needs to be broken out access levels under superuser because we don't want somebody to be able to go in and like query, whatever they want the auction house database, but we still want to be able to do what you're doing here. Uh so yeahum.
+00:04:26 Nate
+I need to think how to follow up with that.
+00:04:31 Speaker 1
+Morgan is back today, And I think we were i was going to reach out to her on a couple things, so I thought about talking to her about it too. So cause I am like this rebasing thing that would have been nice to know that that's the new way to sync things. So we didn't delete this client's catalog, you know.
+00:04:55 Nate
+Yeah, isn't that front?
+00:04:57 Speaker 1
+Yeah, it's very frustrating.
+00:04:59 Nate
+Why are we not getting those updates? Like,
+00:05:03 Speaker 1
+That's what I don't know.
+00:05:05 Nate
+So, I think what will help us is the weekly updates that you guys are going to start writing. Like those examples we can point to as like guys, we are not getting the updates. Look right here. Like we had deleted a catalog and like it, Hurt the customer and it'll give us a little bit more feedback directly, like from you guys, more formally that we can we can use. Like we don't have to be super negative about it, but we can be like, hey, this was a scary one. We almost deleted the customer's catalog. And we didn't know that this is there's a new way of doing this. Um. Cause I feel like I'm I keep bringing this stuff up. I'm like, we need better communication guys, but we're not getting.
+00:05:52 Speaker 1
+Getting anywhere? Yeah, so I mean, like the Apple for example, the Apple mobile app. I mean Anthony and Maria have been on the waiting list for that for a month. Um, I still don't have an ETA on when they just keep saying, oh, we should get it this week. Oh, we should get it this week. Oh, it should be approved this week. I mean I know. They don't have a lot of input into whether, but it shouldn't take a month to get us approved.
+00:06:22 Nate
+Approved, Isn't that just getting it on Bryce's list to go submit their email?
+00:06:27 Speaker 1
+No, because we don't have Apple hasn't approved our app yet. I guess, but if they're making changes to meet Apple's needs, I mean that at least would be good to know that it's getting pushed back again because we had to do these things or something. You know, just again that communication and not keeping us in the dark about this.
+00:06:51 Nate
+Yeah, I uh I asked the same question earlier this week because I just had no idea where the mobile apps are. And there's, I think of it in four buckets. Um, this doesn't address the communication piece, but there's AuctionFlex three hundred and sixty and AuctionFlex desktop. And then there's Apple and Android. So you got the four boxes right? Um for three hundred and sixty Android is out and working. Okay, it seems like The next one. Hopefully, like next week is Apple for three hundred and sixty. I think it's going through the final stages right now. A short follow up after that are the auction flex versions of that. So, I would think by June, we we should be in and running with three hundred and sixty for both apps.
+00:07:40 Speaker 1
+Okay, because like I said, we've they told us that like the first or second week. Anthony and Maria were here. We put them on the waiting list at that time because it was supposed to have been out. They had already submitted it for Apple, Android, yeah. The new cataloging is out; they do have to be reminded to it.
+00:08:02 Nate
+We downloaded the first version, they put out there and it didn't work at all, so they've been having to go back and redo a bunch of stuff. Gotcha, okay?
+00:08:12 Speaker 1
+Yeah, I guess that's why I haven't been. Kept up on any of the Apple stuff, that's why I didn't know what was going on with that. All I know is I've got the Android, it works fine for me.
+00:08:23 Nate
+Look, I this is just fundamentally like something that I feel the pain also. Like, I don't need in depth full updates on everything every day, But like I want to be able to just go somewhere to know these important ones. And.
+00:08:44 Nate
+I don't feel like we have that. I don't know the best way to get that either.
+00:08:55 Speaker 1
+Well, I was really hoping Morgan was going to be the person to do this with, But she we were just talking about this morning in our team sync that she's been out more than she's been in since she's come over to help us here. So, hopefully she's going to be around for a while. Uh, she's back in the office now.
+00:09:17 Nate
+You guys have a structured weekly like a structured uh.
+00:09:22 Speaker 1
+We're trying to set one up, but she's just been out quite a bit so.
+00:09:27 Nate
+That might be the the solution to it because I I meet with David, you know, but we don't always get quite to that level of it either. And and it's not necessarily I am not going into it thinking, okay, what does Lisa know and not know? And but you you need to be in the loop for the team. Um, let's see if you guys get. I think once a week for you guys is probably the right answer. You know at least and um. Let me know how that goes. I think that's that's because you can ask her all these questions then. Yeah, and get specific answers and.
+00:10:08 Nate
+And I still want to know too, so I like that's where. I think your update is going to help me. You can you can put all those through the week as you do them, and I can then at least know okay Lisa's struggling with this over here, and help push for you know for you on that end um. But hopefully that helps. That that I think that's the answer before we do anything else. Sounds good. Is there uh any reason to have a meeting or? Or like a touch, touch base call with the engineering side of the world.
+00:10:46 Speaker 1
+I mean, that would be awesome to be able to know what's going on over there. Like with tickets, the zero tickets we've got, with just you know what the next steps are. I mean, That would be amazing because I, you know, I feel like I am completely in the dark with that stuff.
+00:11:06 Nate
+Because you submit tickets and just have questions about what's the status, right? Yeah. Miranda's.
+00:11:14 Speaker 1
+Actually been pretty good lately on getting back to us on our tickets, though. But yeah, so. You know,
+00:11:25 Nate
+That reminds me. I had sent over a whole bunch of like responses that we wanted back within 24 hours when we submit a ticket. So we know what's going on. Did they ever do anything there?
+00:11:35 Speaker 1
+Uh, now Miranda like normally looks at him right away, but it's not like your responses. She's just asking other questions. So which is good. I mean at least we're getting getting some feedback and some communication between us.
+00:11:50 Nate
+They're working so David's working on this right now, he's putting together like a an on call structure. So every week or whenever a ticket comes in from support. Someone is on call to go look at it right away, respond to it, and get it where it needs to go. And it's going to be like a rotating thing. So like if it comes in after hours, if it comes in on the weekends, If it comes in during like someone is going to be looking at them more attentively. So I think that might help solve that part of it. But I have a weekly call. I don't attend this one every week, but it's between engineering and support.
+00:12:30 Nate
+And it's Isaiah, myself, and then Ryan Burch and Miranda. I am just you know what I am going to send that to you.
+00:12:40 Speaker 1
+That'd be great to be involved. Yeah,
+00:12:42 Nate
+You and Isaiah, then because you both have similar types of uh questions on tickets as they come in right?
+00:12:51 Speaker 1
+Yes, yes.
+00:12:53 Nate
+Okay, I just sent it to you. Um You can add that one to your calendar. That's probably a really good one for you.
+00:13:02 Nate
+Right. And then when Ryan's leaving, I don't know if you'd heard that. I think you did. We'll restructure what that looks like. I don't know who we'll want to have on it. It might just be Miranda and then our teams, but we'll see.
+00:13:20 Speaker 1
+Okay. Um, I had one kind of off the wall question the other day, and I would swear somebody had said something about it, butum. Are we going to be doing anything with Shopify?
+00:13:36 Nate
+Um, Like a like a people with Shopify shops having a way to move that inventory over to high bid. Yeah. Um, we don't have anything set to do that. I mean, I've talked about.
+00:13:52 Speaker 1
+It at one time.
+00:13:53 Nate
+So like there's a world where we open up the APIs to auction flux, and we go like. There's there's good and bad to that. We haven't done anything there. That's a really big decision that I don't know. We haven't we haven't touched on yet. So nothing is in the works at all for that right now. Be kind of cool.
+00:14:16 Speaker 1
+Did you? Yeah, I think we might have talked about that when we talked about that other client with API with theum trading cards. Yeah, yeah Have you reached out to him other than LinkedIn?
+00:14:28 Nate
+I sent him an email. I sent him an email, try to set up a call and he didn't get back to me. Um, so I'll have to try again.
+00:14:34 Speaker 1
+Okay. Sounds good. All right, that's really all I had kind of on my list. Anything for me?
+00:14:44 Nate
+No, Just keep me keep me in the loop. We have a lot There's a lot cooking right now like there's some big processes that are like getting close to launch, and are we ready? Are we not? I don't think we're readyum So we need to get, More team time to talk through and work through all that than we have time available on the counter calendar. So, how do we squeeze all that in? I am going to get a sales success biweekly calendar on alternating weeks. Then, our success biweekly meeting. I have some follow up with the sales team, but then I think there is a specific.
+00:15:27 Nate
+Meaning, somewhere in outside of all of that, that is this first auction review. Next steps : How. Do we start this right So? Maybe I need to look at the calendar and just get some of these on because next week with Monday being Memorial, Day is going to be crazy already. But think through it and talk to Anthony Maria and see what questions you guys have or needs before you are ready to like. Go with one of these. I think it's HubSpot views. How do I know what came to me and what I am doing? And what do I do in HubSpot, right? Then, um, what are the checkboxes to go through when we get one? What are we actually supposed to do and what does that look like? Otherwise, I think you guys will be fine if you get on the phone with somebody like ". I am just onboarding success rep." Let's take a look at your auction. You can naturally just go and do this.
+00:16:24 Nate
+But trying to put together that blueprint. So we feel comfortable to kick it off is the probably thing that we need.
+00:16:31 Speaker 1
+Yeah, I mean, I think we were talking that it'd be great to have, you know, like a checkbox for the client. Um, and I think you said sales might have something like that. I'm not sure. But also just a checklist for us on what we need to make sure that we're touching based on.
+00:16:50 Nate
+You can even build that checklist into HubSpot, where you're on the project and you're like, okay. Called, ran through settings, ran through pictures, ran through catalog like boom done. And, then it lets you move it to the next, or you are like customer, skip said, they're fine verified. They want to move forward, and you just go type thing. Oh.
+00:17:09 Speaker 1
+That'd be awesome. Yeah,
+00:17:10 Nate
+It's probably a similar version to what we have for the customer that first auction checklist right?
+00:17:17 Speaker 1
+Okay yep definitely.
+00:17:19 Nate
+Do you want can you take that away do you have bandwidth? To work on, Like get with Ryan and Jenny and see what they have for a first auction checklist and what what we want that first call from you to your team to look like. Yep. Okay.
+00:17:35 Speaker 1
+I definitely can. Maria had her first call yesterday, her first kind of training call. Nice. So, we were we were on it with her, and she did really good. There was a couple things that I. I kind of stepped in and I am like," I am sorry, I didn't mean this up on your toes." She's like," No, I am so glad you stepped in because like she didn't bring up the AI or anything like that." Soum you know but she's like," I was so nervous. She's like it was my first one," and but I, you know she brought me in because I have my Android phone. Um and so I could show what what the Android looks like on it.
+00:18:13 Nate
+So he's more comfortable on the back end like support escalation category. There, then she is with the front end customer side, right?
+00:18:23 Speaker 1
+Yes, she's had a lot more time on the back end. She's only had maybe a year nine months on the front end side of things.
+00:18:32 Nate
+Is she doing okay with that though Like is yeah,
+00:18:35 Speaker 1
+She really is. She's so good with customers. I mean, she's very articulate. She's very like ask the right questions. She gets you know to get the right answers that she needs. She's so good at that.
+00:18:48 Nate
+Let me know if there's ever anything that that comes out, you know, where she does she doesn't like doing that. But she's really good at it. So I think she's going to do great. Yeah.
+00:18:56 Speaker 1
+So yeah. So and that's one thing I had talked to her prior to her even, you know, Bringing her over to you is if this is what she would want to do, and she, you know,
+00:19:07 Nate
+She said it was so okay good all right, Well, this was good. Um, we got more done in this time than I thought we did. We have a lot going on. So let me. I'm gonna run with this, get a couple things on the calendar. Let's follow up. If you need me, ping me. May not answer as fast, but I'll be available. And then uh next week's gonna be crazy.
+00:19:31 Speaker 1
+Yeah. Well enjoy your time off before your crazy next week.
+00:19:35 Nate
+I'm gonna try. I'm gonna try. Okay. I'm gonna do my best.
+00:19:38 Speaker 1
+Good. Enjoy the lake. Yes, I'm jealous.
+00:19:44 Nate
+Okay. Well, good talking to you, Alisa. Um. Yeah. I don't know. Talk soon. Alright. See ya.
+00:19:49 Speaker 1
+Sounds good. Alright.

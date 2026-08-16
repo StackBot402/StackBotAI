@@ -1,0 +1,1834 @@
+WEBVTT
+
+74c79dae-956b-4258-9668-7614f7dedacf/5-0
+00:00:03.943 --> 00:00:05.463
+<v Nathan Stack>Yeah, keep going. Bad bitters.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/6-0
+00:00:04.343 --> 00:00:07.670
+<v Mark Beacom>Absolutely. I mean,
+I'm getting I'm getting complaints about</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/6-1
+00:00:07.670 --> 00:00:11.161
+<v Mark Beacom>not paying bidders all the time,
+and they're really disruptive,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/6-2
+00:00:11.161 --> 00:00:15.088
+<v Mark Beacom>especially in these simulcast
+environments where you don't have a crowd</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/6-3
+00:00:15.088 --> 00:00:17.543
+<v Mark Beacom>anymore after the auction is over,
+you know.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/6-4
+00:00:17.543 --> 00:00:20.597
+<v Mark Beacom>But what I'm what I'm trying to think of,
+I understand,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/6-5
+00:00:20.597 --> 00:00:22.343
+<v Mark Beacom>is all we really verify is that.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/8-0
+00:00:22.423 --> 00:00:25.341
+<v Mark Beacom>did the zip code.
+We don't go in and match names and</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/8-1
+00:00:25.341 --> 00:00:29.746
+<v Mark Beacom>addresses or anything like that at all.
+And I think we could probably ramp that</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/8-2
+00:00:29.746 --> 00:00:30.903
+<v Mark Beacom>up just a little bit.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/10-0
+00:00:32.983 --> 00:00:36.023
+<v Mark Beacom>So we could get a cleaner, better base.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/9-0
+00:00:33.303 --> 00:00:33.863
+<v Nathan Stack>Oh.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/12-0
+00:00:38.023 --> 00:00:41.791
+<v Nathan Stack>There,
+I've tried that twice and failed both</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/12-1
+00:00:41.791 --> 00:00:45.726
+<v Nathan Stack>times.
+We checked the zip code and that it's a</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/12-2
+00:00:45.726 --> 00:00:49.996
+<v Nathan Stack>good card.
+And so it doesn't lower level ABS check</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/12-3
+00:00:49.996 --> 00:00:56.276
+<v Nathan Stack>than the full identical address.
+When we turned on the full address check,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/12-4
+00:00:56.276 --> 00:00:56.863
+<v Nathan Stack>we got.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/13-0
+00:00:57.143 --> 00:01:01.943
+<v Nathan Stack>inundated with calls of people that had
+legitimate...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/14-0
+00:01:03.023 --> 00:01:06.267
+<v Nathan Stack>Like they would call,
+they would get their bank on the phone</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/14-1
+00:01:06.267 --> 00:01:08.767
+<v Nathan Stack>with us.
+We would match everything up in this,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/14-2
+00:01:08.767 --> 00:01:13.022
+<v Nathan Stack>the AVS still wouldn't go through for
+whatever reason. Now it's a small amount,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/14-3
+00:01:13.022 --> 00:01:17.223
+<v Nathan Stack>like it's a small percentage of people,
+but we have so many bidders doing this</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/14-4
+00:01:17.223 --> 00:01:20.042
+<v Nathan Stack>every day.
+It was a huge influx in support calls for</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/14-5
+00:01:20.042 --> 00:01:22.383
+<v Nathan Stack>us.
+And it had a negative effect on actual.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/15-0
+00:01:22.503 --> 00:01:25.856
+<v Nathan Stack>good bidders.
+I wouldn't share this with customers</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/15-1
+00:01:25.856 --> 00:01:30.263
+<v Nathan Stack>right now, but just so you know,
+like that's the hurdle. We would.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/18-0
+00:01:31.623 --> 00:01:36.654
+<v Nathan Stack>And it's crazy. These credit card brands,
+they go to do an address check.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/16-0
+00:01:34.743 --> 00:01:34.903
+<v Mark Beacom>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/18-1
+00:01:36.654 --> 00:01:41.005
+<v Nathan Stack>There's no standardized version of
+storing addresses out there.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/17-0
+00:01:39.303 --> 00:01:39.463
+<v Mark Beacom>M.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/18-2
+00:01:41.005 --> 00:01:46.375
+<v Nathan Stack>So this bank might store it a certain way
+and the credit card might store it a</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/18-3
+00:01:46.375 --> 00:01:49.707
+<v Nathan Stack>different way.
+And then when they do this check,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/18-4
+00:01:49.707 --> 00:01:50.863
+<v Nathan Stack>it doesn't match.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/20-0
+00:01:50.943 --> 00:01:55.264
+<v Nathan Stack>or the front end that a teller sees might
+look like it's right,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/20-1
+00:01:55.264 --> 00:02:00.464
+<v Nathan Stack>but the back end security, you know,
+address that's stored on the account is</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/20-2
+00:02:00.464 --> 00:02:03.840
+<v Nathan Stack>something different.
+And that triggers the match.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/20-3
+00:02:03.840 --> 00:02:06.946
+<v Nathan Stack>And it just created a whole slew of
+problems.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/20-4
+00:02:06.946 --> 00:02:09.783
+<v Nathan Stack>It was a lot harder to do than it sounded.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/19-0
+00:02:07.463 --> 00:02:07.903
+<v Mark Beacom>Street.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/21-0
+00:02:11.383 --> 00:02:11.623
+<v Nathan Stack>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/23-0
+00:02:13.303 --> 00:02:15.975
+<v Mark Beacom>Is there some, I mean,
+is there some way you do like a</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/23-1
+00:02:15.975 --> 00:02:19.911
+<v Mark Beacom>two-factor authentication or something
+against the email address or phone number</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/22-0
+00:02:18.263 --> 00:02:19.623
+<v Nathan Stack>Yeah, so...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/23-2
+00:02:19.911 --> 00:02:20.543
+<v Mark Beacom>or something?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/25-0
+00:02:21.063 --> 00:02:23.892
+<v Nathan Stack>Yeah,
+we're looking at other ways to do that</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/25-1
+00:02:23.892 --> 00:02:28.230
+<v Nathan Stack>and to slowly step into it.
+It's hard because it's that bidder buyer</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/25-2
+00:02:28.230 --> 00:02:31.940
+<v Nathan Stack>seller ecosystem where you have the
+approval, the decline,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/25-3
+00:02:31.940 --> 00:02:36.970
+<v Nathan Stack>the auctioneer still has all the control.
+So if there's a rogue auctioneer that</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/24-0
+00:02:32.983 --> 00:02:33.543
+<v Mark Beacom>Select.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/25-4
+00:02:36.970 --> 00:02:40.554
+<v Nathan Stack>bans a good bidder,
+and then we've locked down duplicate</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/25-5
+00:02:40.554 --> 00:02:41.623
+<v Nathan Stack>account creation.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/26-0
+00:02:41.663 --> 00:02:46.917
+<v Nathan Stack>that good bidder has no recourse yet.
+And so we've got to figure out how to</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/26-1
+00:02:46.917 --> 00:02:50.444
+<v Nathan Stack>adjust that.
+So I think it's a transparency in the</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/26-2
+00:02:50.444 --> 00:02:55.906
+<v Nathan Stack>data of what's given to auctioneers and
+buyers that has to get resolved first.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/26-3
+00:02:55.906 --> 00:02:56.183
+<v Nathan Stack>And.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/27-0
+00:02:57.863 --> 00:03:02.414
+<v Nathan Stack>probably a phone number check to start
+with that this person actually has a good</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/27-1
+00:03:02.414 --> 00:03:05.505
+<v Nathan Stack>phone number.
+And then if they've registered more than</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/27-2
+00:03:05.505 --> 00:03:09.889
+<v Nathan Stack>three or four accounts at some point with
+the same phone number, it's a flag,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/27-3
+00:03:09.889 --> 00:03:12.755
+<v Nathan Stack>but you get a couple to start with.
+There's a way,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/27-4
+00:03:12.755 --> 00:03:16.183
+<v Nathan Stack>we've talked about several different ways
+to step into this.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/28-0
+00:03:16.503 --> 00:03:16.903
+<v Nathan Stack>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/29-0
+00:03:18.023 --> 00:03:21.118
+<v Nathan Stack>But I hear it.
+It's like the top of my list for things I</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/29-1
+00:03:21.118 --> 00:03:23.943
+<v Nathan Stack>want us to do is that,
+is get that one figured out.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/32-0
+00:03:24.103 --> 00:03:26.638
+<v Mark Beacom>really important. I mean,
+that's we're getting,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/32-1
+00:03:26.638 --> 00:03:30.441
+<v Mark Beacom>we're getting hammered on the internet
+all the time about it. You know,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/30-0
+00:03:29.223 --> 00:03:29.543
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/32-2
+00:03:30.441 --> 00:03:34.350
+<v Mark Beacom>we really are. And for good cause,
+it's very expensive for auctioneers to</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/32-3
+00:03:34.350 --> 00:03:35.143
+<v Mark Beacom>deal with that.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/31-0
+00:03:36.183 --> 00:03:36.583
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/33-0
+00:03:36.343 --> 00:03:36.743
+<v Mark Beacom>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/34-0
+00:03:38.423 --> 00:03:41.182
+<v Nathan Stack>I mean,
+I did that damn town hall in January or</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/34-1
+00:03:41.182 --> 00:03:43.769
+<v Nathan Stack>December, and I said,
+we're working on this.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/34-2
+00:03:43.769 --> 00:03:48.024
+<v Nathan Stack>And so I'm very frustrated we're not
+further because I've got my name out</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/34-3
+00:03:48.024 --> 00:03:50.611
+<v Nathan Stack>there publicly on that one.
+So I'm with you.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/34-4
+00:03:50.611 --> 00:03:54.520
+<v Nathan Stack>I want to get that one done.
+I'm pushing for it if we can make some</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/34-5
+00:03:54.520 --> 00:03:57.223
+<v Nathan Stack>progress on this other stuff that's out
+there.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/35-0
+00:03:57.383 --> 00:03:57.783
+<v Nathan Stack>Right.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/37-0
+00:03:58.743 --> 00:04:03.075
+<v Mark Beacom>Seems to be dragging off a hard.
+I understand software, but you know,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/36-0
+00:04:00.743 --> 00:04:01.303
+<v Nathan Stack>Fitness.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/37-1
+00:04:03.075 --> 00:04:07.223
+<v Mark Beacom>I understand software development slow,
+but come on, what's the...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/38-0
+00:04:06.503 --> 00:04:09.926
+<v Nathan Stack>There's some hurdles right now that we're
+working through with all the changes,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/38-1
+00:04:09.926 --> 00:04:10.183
+<v Nathan Stack>right?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/39-0
+00:04:10.823 --> 00:04:12.423
+<v Mark Beacom>I'm sure, I'm sure.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/41-0
+00:04:13.943 --> 00:04:16.183
+<v Mark Beacom>All right, another thing that, sorry,
+go ahead.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/40-0
+00:04:14.743 --> 00:04:14.983
+<v Nathan Stack>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/42-0
+00:04:16.663 --> 00:04:17.383
+<v Nathan Stack>No, keep going.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/45-0
+00:04:19.303 --> 00:04:23.185
+<v Mark Beacom>So another thing that's come up,
+and I didn't realize this,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/45-1
+00:04:23.185 --> 00:04:28.363
+<v Mark Beacom>and I should have probably known this
+already since I've been here as long as I</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/45-2
+00:04:28.363 --> 00:04:31.016
+<v Mark Beacom>have,
+but I had no idea that when you're</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/45-3
+00:04:31.016 --> 00:04:35.740
+<v Mark Beacom>running a webcast auction on 360,
+you can't check somebody out in global</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/45-4
+00:04:35.740 --> 00:04:37.423
+<v Mark Beacom>payments. That's horrible.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/43-0
+00:04:35.863 --> 00:04:36.263
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/44-0
+00:04:37.423 --> 00:04:37.703
+<v Nathan Stack>And.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/47-0
+00:04:37.543 --> 00:04:40.718
+<v Mark Beacom>That's absolutely unbearable.
+There's workaround,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/47-1
+00:04:40.718 --> 00:04:43.703
+<v Mark Beacom>but the workaround's a pain in the ***,
+right?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/46-0
+00:04:43.223 --> 00:04:43.543
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/48-0
+00:04:45.223 --> 00:04:49.990
+<v Nathan Stack>It's not in 360 yet, unfortunately.
+You have to use desktop if you want it.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/48-1
+00:04:49.990 --> 00:04:53.817
+<v Nathan Stack>It's on the list.
+I don't know where it is on the list, but.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/48-2
+00:04:53.817 --> 00:04:53.943
+<v Nathan Stack>..</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/49-0
+00:04:56.983 --> 00:04:58.343
+<v Nathan Stack>You have to wait till the Sales over.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/51-0
+00:05:02.103 --> 00:05:07.217
+<v Mark Beacom>Yeah, that's really bad,
+especially considering you guys have sold</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/51-1
+00:05:07.217 --> 00:05:10.423
+<v Mark Beacom>362 to do simulcast. It's not good at all.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/50-0
+00:05:10.023 --> 00:05:10.583
+<v Nathan Stack>Ohh.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/52-0
+00:05:12.983 --> 00:05:13.463
+<v Nathan Stack>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/53-0
+00:05:15.223 --> 00:05:19.254
+<v Nathan Stack>If we need to help get those people on
+desktop where they can do that,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/53-1
+00:05:19.254 --> 00:05:23.456
+<v Nathan Stack>like let's do it. I want that one as well.
+I don't know where that falls.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/53-2
+00:05:23.456 --> 00:05:26.295
+<v Nathan Stack>I think it falls as part of settlements
+overhaul,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/53-3
+00:05:26.295 --> 00:05:30.213
+<v Nathan Stack>which is going to be the next big project
+like inventory was, right?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/53-4
+00:05:30.213 --> 00:05:32.882
+<v Nathan Stack>But that's not going to be a weeks long
+thing.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/53-5
+00:05:32.882 --> 00:05:34.983
+<v Nathan Stack>It's going to be a months long thing.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/54-0
+00:05:35.583 --> 00:05:35.863
+<v Nathan Stack>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/55-0
+00:05:37.303 --> 00:05:40.995
+<v Mark Beacom>The issue with converting them over back
+over to desktop then is they lose the</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/55-1
+00:05:40.995 --> 00:05:44.080
+<v Mark Beacom>flexibility to be able to catalog through
+the internet, you know,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/55-2
+00:05:44.080 --> 00:05:47.305
+<v Mark Beacom>unless they're on the cloud,
+and then that becomes a pain in the ***</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/55-3
+00:05:47.305 --> 00:05:49.783
+<v Mark Beacom>because the cloud's not very
+user-friendly actually.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/57-0
+00:05:49.623 --> 00:05:53.422
+<v Nathan Stack>Well,
+V10 is going to have a mobile app to it.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/57-1
+00:05:53.422 --> 00:05:57.383
+<v Nathan Stack>We're getting closer,
+so maybe that's an option.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/56-0
+00:05:53.783 --> 00:05:54.103
+<v Mark Beacom>Right.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/58-0
+00:05:58.743 --> 00:06:01.943
+<v Mark Beacom>Maybe, but yeah, maybe.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/59-0
+00:06:01.863 --> 00:06:03.383
+<v Nathan Stack>I hear you though, I, I...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/61-0
+00:06:06.183 --> 00:06:10.016
+<v Nathan Stack>I don't know what else to,
+it's a frustrating one and I</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/61-1
+00:06:10.016 --> 00:06:13.303
+<v Nathan Stack>realistically it is not going to get done
+fast.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/60-0
+00:06:14.343 --> 00:06:14.663
+<v Mark Beacom>Thanks.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/62-0
+00:06:16.743 --> 00:06:19.383
+<v Mark Beacom>Last thing you're gonna have to tell me
+bad news on.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/63-0
+00:06:20.583 --> 00:06:22.103
+<v Nathan Stack>I hope not. Give me a good one.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/64-0
+00:06:23.863 --> 00:06:26.103
+<v Mark Beacom>Weekend Support is.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/65-0
+00:06:27.303 --> 00:06:28.903
+<v Mark Beacom>Here's how this went down, right?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/66-0
+00:06:29.503 --> 00:06:30.343
+<v Nathan Stack>Was this Jason?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/69-0
+00:06:31.943 --> 00:06:40.733
+<v Mark Beacom>It's very similar, very similar as Page.
+Literally, Tyler's credit card scanner,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/67-0
+00:06:33.943 --> 00:06:34.423
+<v Nathan Stack>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/69-1
+00:06:40.733 --> 00:06:44.423
+<v Mark Beacom>the terminal wouldn't work. And...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/68-0
+00:06:43.663 --> 00:06:44.183
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/70-0
+00:06:45.783 --> 00:06:48.023
+<v Mark Beacom>We called in to emergency Support.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/71-0
+00:06:49.463 --> 00:06:54.182
+<v Mark Beacom>and didn't get an answer. Called back,
+got somebody on the phone, said,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/71-1
+00:06:54.182 --> 00:06:57.984
+<v Mark Beacom>we'll call you back. Didn't call back.
+Then called again,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/71-2
+00:06:57.984 --> 00:07:03.228
+<v Mark Beacom>and Ben actually sat on the phone for
+well over an hour waiting for somebody to</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/71-3
+00:07:03.228 --> 00:07:04.343
+<v Mark Beacom>come back to him.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/72-0
+00:07:05.383 --> 00:07:06.743
+<v Mark Beacom>And then there was no help.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/73-0
+00:07:09.463 --> 00:07:12.685
+<v Mark Beacom>It's not good.
+And that's the other thing that I can,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/73-1
+00:07:12.685 --> 00:07:17.639
+<v Mark Beacom>that we continue to get beat up on on the
+internet. Got to do something different.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/73-2
+00:07:17.639 --> 00:07:21.399
+<v Mark Beacom>I was thinking, well,
+I don't know if that'd even do any good,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/73-3
+00:07:21.399 --> 00:07:24.085
+<v Mark Beacom>but what was going through my head is,
+okay,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/73-4
+00:07:24.085 --> 00:07:28.263
+<v Mark Beacom>so we've got this new onboarding process.
+What happens if they get...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/74-0
+00:07:28.903 --> 00:07:31.318
+<v Mark Beacom>If these new people,
+and it's mostly the new people that have</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/74-1
+00:07:31.318 --> 00:07:33.655
+<v Mark Beacom>the trouble, right?
+It's not the ones that have been on the</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/74-2
+00:07:33.655 --> 00:07:36.343
+<v Mark Beacom>platform for a long time,
+because they already know the limitations.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/75-0
+00:07:37.263 --> 00:07:42.327
+<v Mark Beacom>But the new ones,
+what if what if they get some kind of a</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/75-1
+00:07:42.327 --> 00:07:45.383
+<v Mark Beacom>priority on weekend support, maybe?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/76-0
+00:07:46.743 --> 00:07:48.663
+<v Mark Beacom>Maybe one of Lisa crew works.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/77-0
+00:07:49.783 --> 00:07:54.103
+<v Mark Beacom>Tuesday through Saturday or something,
+I don't know, but...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/78-0
+00:07:55.783 --> 00:08:00.187
+<v Mark Beacom>I think we've got to figure something out
+to get more, better weekend support,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/78-1
+00:08:00.187 --> 00:08:03.588
+<v Mark Beacom>because I don't think it's working the
+way it needs to work,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/78-2
+00:08:03.588 --> 00:08:06.654
+<v Mark Beacom>especially considering we're pushing,
+trying to bring,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/78-3
+00:08:06.654 --> 00:08:10.724
+<v Mark Beacom>we're trying to bring proxy good people
+and we're doing it all the time.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/78-4
+00:08:10.724 --> 00:08:13.623
+<v Mark Beacom>We're held Auction ASAP.
+I've been working for him,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/78-5
+00:08:13.623 --> 00:08:15.463
+<v Mark Beacom>working with him for a long time.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/80-0
+00:08:15.703 --> 00:08:19.969
+<v Mark Beacom>Now I just happened to see today that
+he's got two auctions that he didn't want</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/80-1
+00:08:19.969 --> 00:08:23.489
+<v Mark Beacom>to post with us up online. We've got,
+I've got Grubach coming in,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/80-2
+00:08:23.489 --> 00:08:26.636
+<v Mark Beacom>got Page coming in,
+got all these guys that came over from</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/80-3
+00:08:26.636 --> 00:08:29.303
+<v Mark Beacom>ProxyBid that,
+not that ProxyBid had the greatest</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/80-4
+00:08:29.303 --> 00:08:32.769
+<v Mark Beacom>support on the weekends,
+but it was better than what we're doing</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/80-5
+00:08:32.769 --> 00:08:33.783
+<v Mark Beacom>now, unfortunately.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/81-0
+00:08:34.663 --> 00:08:35.063
+<v Mark Beacom>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/79-0
+00:08:36.263 --> 00:08:36.583
+<v Nathan Stack>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/82-0
+00:08:36.503 --> 00:08:38.103
+<v Mark Beacom>It's not.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/83-0
+00:08:39.623 --> 00:08:44.747
+<v Mark Beacom>For somebody like Jensen to get so Jensen
+to get so upset to call me seven or eight</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/83-1
+00:08:44.747 --> 00:08:49.383
+<v Mark Beacom>times on a Saturday because he can't get
+an answer from anybody on support.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/84-0
+00:08:50.983 --> 00:08:54.838
+<v Mark Beacom>And I don't, if that was a one-time thing,
+I'd say, okay,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/84-1
+00:08:54.838 --> 00:08:57.829
+<v Mark Beacom>I think it's a one-time thing,
+but it's not.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/84-2
+00:08:57.829 --> 00:09:00.023
+<v Mark Beacom>I get regular calls on Saturdays.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/85-0
+00:09:01.303 --> 00:09:04.960
+<v Mark Beacom>that, you know,
+this doesn't work and support can't help</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/85-1
+00:09:04.960 --> 00:09:07.783
+<v Mark Beacom>me. They don't know what to do. Like,
+okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/86-0
+00:09:06.903 --> 00:09:11.623
+<v Nathan Stack>Is it that they can't get someone or the
+person they get doesn't have the answer?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/87-0
+00:09:12.223 --> 00:09:12.663
+<v Mark Beacom>Both.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/88-0
+00:09:14.583 --> 00:09:19.608
+<v Mark Beacom>Both. You leave a message, you don't,
+they don't call back. At least they say,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/88-1
+00:09:19.608 --> 00:09:19.863
+<v Mark Beacom>I...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/89-0
+00:09:22.183 --> 00:09:24.023
+<v Mark Beacom>How much of this gets?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/90-0
+00:09:25.223 --> 00:09:28.583
+<v Mark Beacom>Amplified because they're ****** ***?
+I don't know, but...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/91-0
+00:09:29.223 --> 00:09:31.863
+<v Nathan Stack>Yeah, so just a...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/93-0
+00:09:30.583 --> 00:09:34.023
+<v Mark Beacom>You know, there, there's an issue,
+there's some, there's an issue there.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/92-0
+00:09:32.983 --> 00:09:33.783
+<v Nathan Stack>We have.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/94-0
+00:09:35.223 --> 00:09:39.444
+<v Nathan Stack>We have two people that work Saturday
+plus the e-phone.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/94-1
+00:09:39.444 --> 00:09:43.063
+<v Nathan Stack>So we do have three people on because
+Saturday.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/95-0
+00:09:44.503 --> 00:09:47.231
+<v Nathan Stack>Saturdays can be a lot and they're
+usually webcasts,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/95-1
+00:09:47.231 --> 00:09:51.504
+<v Nathan Stack>so they're usually more complex problems
+and they're time sensitive because it's a</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/95-2
+00:09:51.504 --> 00:09:55.622
+<v Nathan Stack>webcast and people have a bunch of people
+live and so they can get they can get</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/95-3
+00:09:55.622 --> 00:09:56.343
+<v Nathan Stack>heated, right?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/96-0
+00:09:59.063 --> 00:10:02.023
+<v Nathan Stack>But they should be able to get a hold of
+somebody.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/96-1
+00:10:02.023 --> 00:10:05.970
+<v Nathan Stack>If they can't get a hold of somebody or
+get a very quick call back,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/96-2
+00:10:05.970 --> 00:10:08.583
+<v Nathan Stack>we need to address that like
+personnel-wise.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/98-0
+00:10:09.543 --> 00:10:09.863
+<v Nathan Stack>Um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/99-0
+00:10:10.983 --> 00:10:16.536
+<v Nathan Stack>We should also talk about,
+and I'll talk to the support team,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/97-0
+00:10:11.783 --> 00:10:12.063
+<v Mark Beacom>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/99-1
+00:10:16.536 --> 00:10:19.223
+<v Nathan Stack>but like if there is a true...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/102-0
+00:10:20.743 --> 00:10:24.688
+<v Nathan Stack>at Auction emergency,
+what is the escalation protocol?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/102-1
+00:10:24.688 --> 00:10:30.355
+<v Nathan Stack>If support agent on e-phone can't answer
+it and it is affecting that sale from</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/101-0
+00:10:29.783 --> 00:10:30.383
+<v Mark Beacom>Support.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/102-2
+00:10:30.355 --> 00:10:35.018
+<v Nathan Stack>running, who do they go to?
+If it is an emergency call that they</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/102-3
+00:10:35.018 --> 00:10:39.035
+<v Nathan Stack>can't answer,
+but it can be resolved Monday morning for</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/102-4
+00:10:39.035 --> 00:10:43.411
+<v Nathan Stack>invoices, it may be a hassle,
+but it can be resolved Monday,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/102-5
+00:10:43.411 --> 00:10:44.703
+<v Nathan Stack>then it's probably</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/103-0
+00:10:44.783 --> 00:10:48.034
+<v Nathan Stack>not one that gets escalated. It's like,
+we're really sorry.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/103-1
+00:10:48.034 --> 00:10:52.099
+<v Nathan Stack>Let's get our specialist on the phone
+with you first thing Monday morning.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/103-2
+00:10:52.099 --> 00:10:54.647
+<v Nathan Stack>But if it's truly like affecting that
+auction,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/103-3
+00:10:54.647 --> 00:10:57.411
+<v Nathan Stack>like we should have an escalation
+protocol, right?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/103-4
+00:10:57.411 --> 00:10:58.983
+<v Nathan Stack>Does that sound right to you?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/104-0
+00:10:59.783 --> 00:11:03.964
+<v Mark Beacom>Does, it does, but you know,
+I guess I guess I would say I agree with</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/104-1
+00:11:03.964 --> 00:11:07.488
+<v Mark Beacom>that. I just, uh,
+the one thing that occurs to me is like,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/104-2
+00:11:07.488 --> 00:11:10.176
+<v Mark Beacom>uh, you know,
+I've got an invoicing problem.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/104-3
+00:11:10.176 --> 00:11:13.223
+<v Mark Beacom>What is the invoicing problem?
+Is it related to...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/107-0
+00:11:14.383 --> 00:11:18.105
+<v Mark Beacom>buyers that you're going to have picking
+up on Sunday? Or is it, you know,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/107-1
+00:11:18.105 --> 00:11:20.438
+<v Mark Beacom>can it wait till Monday because it's
+shipping?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/105-0
+00:11:18.223 --> 00:11:18.663
+<v Nathan Stack>Yes.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/107-2
+00:11:20.438 --> 00:11:24.459
+<v Mark Beacom>Or is it somebody that's standing here
+tapping their feet that wants to go home?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/107-3
+00:11:24.459 --> 00:11:25.303
+<v Mark Beacom>You know, like...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/108-0
+00:11:25.383 --> 00:11:29.223
+<v Nathan Stack>That those would, yes,
+I agree with you there. If it's like...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/109-0
+00:11:30.663 --> 00:11:34.202
+<v Nathan Stack>a hassle to send it a day late,
+but Monday and it can be done.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/109-1
+00:11:34.202 --> 00:11:37.236
+<v Nathan Stack>It can wait.
+If it's like I have a line of people out</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/109-2
+00:11:37.236 --> 00:11:40.214
+<v Nathan Stack>here or they're going to be here at 7 A.m.
+tomorrow,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/109-3
+00:11:40.214 --> 00:11:44.034
+<v Nathan Stack>like we've got to figure this out,
+then what do we do? And usually,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/109-4
+00:11:44.034 --> 00:11:46.618
+<v Nathan Stack>usually we do a pretty darn good job of
+that.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/109-5
+00:11:46.618 --> 00:11:50.383
+<v Nathan Stack>I know we've had those recently that have
+been frustrating. Let me</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/110-0
+00:11:50.823 --> 00:11:51.383
+<v Nathan Stack>Let me.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/111-0
+00:11:53.383 --> 00:11:58.376
+<v Nathan Stack>first pass at this before we make any
+crazy changes, talk to the team,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/111-1
+00:11:58.376 --> 00:12:03.791
+<v Nathan Stack>reaffirm how we need to be handling these
+and like we got to take the ePhone</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/111-2
+00:12:03.791 --> 00:12:07.377
+<v Nathan Stack>seriously.
+These are people's businesses and lives</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/111-3
+00:12:07.377 --> 00:12:08.503
+<v Nathan Stack>at stake, right?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/112-0
+00:12:11.543 --> 00:12:13.143
+<v Nathan Stack>and see if that helps.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/113-0
+00:12:15.063 --> 00:12:18.717
+<v Nathan Stack>I've thought about putting more than one
+person on at a time.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/113-1
+00:12:18.717 --> 00:12:22.195
+<v Nathan Stack>I don't want to offshore it and get,
+you know, cheap help.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/113-2
+00:12:22.195 --> 00:12:25.143
+<v Nathan Stack>I don't want to do that.
+I don't know the answer.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/114-0
+00:12:24.103 --> 00:12:26.562
+<v Mark Beacom>I don't either;
+that'd be the wrong way to go, but I,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/114-1
+00:12:26.562 --> 00:12:27.063
+<v Mark Beacom>you know...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/115-0
+00:12:28.663 --> 00:12:31.429
+<v Mark Beacom>This is,
+this is from my seat after taking,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/115-1
+00:12:31.429 --> 00:12:34.384
+<v Mark Beacom>you know,
+three or four calls in a few months.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/115-2
+00:12:34.384 --> 00:12:39.477
+<v Mark Beacom>I don't know that it's that big a problem.
+I just know that frustration level it</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/115-3
+00:12:39.477 --> 00:12:42.747
+<v Mark Beacom>causes, and you know, she's Grant Bussey,
+you know,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/115-4
+00:12:42.747 --> 00:12:47.023
+<v Mark Beacom>I'm never going to use Auction Flex again,
+you know, but he is, and</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/117-0
+00:12:47.223 --> 00:12:51.447
+<v Mark Beacom>Jansen, I'm so ****** *** at Auction Flex,
+I want to kill somebody and you know,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/117-1
+00:12:51.447 --> 00:12:54.263
+<v Mark Beacom>Ben's in the form.
+There's three of them inside of...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/116-0
+00:12:51.863 --> 00:12:52.263
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/118-0
+00:12:55.303 --> 00:12:59.174
+<v Mark Beacom>A month period, but you know,
+I don't know how many more of those are</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/118-1
+00:12:59.174 --> 00:13:03.543
+<v Mark Beacom>going to calls that don't get answered,
+so somebody knows who to call or what.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/122-0
+00:13:04.503 --> 00:13:08.775
+<v Mark Beacom>So I'm saying I think there's an issue.
+I don't know how large it really is.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/122-1
+00:13:08.775 --> 00:13:12.660
+<v Mark Beacom>But if there's three of them called me in
+a two month period of time,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/119-0
+00:13:09.143 --> 00:13:09.463
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/122-2
+00:13:12.660 --> 00:13:17.099
+<v Mark Beacom>there's probably 30 of them that had that
+problem, right? Or something similar.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/120-0
+00:13:15.303 --> 00:13:15.703
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/121-0
+00:13:16.863 --> 00:13:17.543
+<v Nathan Stack>Let me take.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/122-3
+00:13:17.099 --> 00:13:17.543
+<v Mark Beacom>I'm not.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/124-0
+00:13:18.623 --> 00:13:23.272
+<v Nathan Stack>Let me take that one away and do some
+things with the support team to see if we</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/124-1
+00:13:23.272 --> 00:13:27.225
+<v Nathan Stack>can up our game a little bit there.
+But I appreciate that feedback.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/123-0
+00:13:24.503 --> 00:13:25.063
+<v Mark Beacom>All right.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/124-2
+00:13:27.225 --> 00:13:30.712
+<v Nathan Stack>And I saw it Monday.
+I talked to Isaiah about Benz and what</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/124-3
+00:13:30.712 --> 00:13:33.618
+<v Nathan Stack>happened.
+And it sounded like there was confusion</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/124-4
+00:13:33.618 --> 00:13:37.628
+<v Nathan Stack>on the e-phone person side.
+But when I hear the story from you guys,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/124-5
+00:13:37.628 --> 00:13:39.663
+<v Nathan Stack>it sounds like it was lack of just.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/125-0
+00:13:39.783 --> 00:13:44.023
+<v Nathan Stack>response, I don't know.
+Let me try to address some of it though.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/127-0
+00:13:42.903 --> 00:13:47.477
+<v Mark Beacom>Ben would be a good one to ask about it
+because he sat on the phone for quite a</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/127-1
+00:13:47.477 --> 00:13:51.536
+<v Mark Beacom>while waiting. And I, you know,
+I think that what we ended up figuring</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/127-2
+00:13:51.536 --> 00:13:56.282
+<v Mark Beacom>out, and it wasn't that support told us,
+I think we just determined that the Wi-Fi</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/127-3
+00:13:56.282 --> 00:14:01.027
+<v Mark Beacom>that he was using was in the banquet hall.
+And it was one of those high-fi Wi-Fis,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/126-0
+00:13:59.863 --> 00:14:00.263
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/127-4
+00:14:01.027 --> 00:14:02.743
+<v Mark Beacom>like a hotel where you have to</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/130-0
+00:14:03.063 --> 00:14:05.930
+<v Mark Beacom>go to a second browser and accept the
+terms.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/130-1
+00:14:05.930 --> 00:14:10.774
+<v Mark Beacom>I think that's probably what stopped it.
+And we wouldn't have even had that</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/128-0
+00:14:08.063 --> 00:14:08.423
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/130-2
+00:14:10.774 --> 00:14:15.872
+<v Mark Beacom>problem if he'd had his Starlink there,
+but his kids broke it the night before.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/129-0
+00:14:14.183 --> 00:14:14.263
+<v Nathan Stack>Oh.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/130-3
+00:14:15.872 --> 00:14:18.103
+<v Mark Beacom>So it's like, God. Anyway, I don't.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/131-0
+00:14:18.263 --> 00:14:21.063
+<v Nathan Stack>Well, some of it's just your ****** luck.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/132-0
+00:14:22.183 --> 00:14:24.594
+<v Mark Beacom>Yeah, yeah, yeah.
+And I don't want to over,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/132-1
+00:14:24.594 --> 00:14:28.813
+<v Mark Beacom>I don't want to overemphasize anything
+because I think we do a damn good job</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/132-2
+00:14:28.813 --> 00:14:33.306
+<v Mark Beacom>with everything that we do really here.
+And I'm very happy with the results we're</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/132-3
+00:14:33.306 --> 00:14:34.183
+<v Mark Beacom>getting. I just.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/133-0
+00:14:35.143 --> 00:14:38.087
+<v Mark Beacom>These little things that it that these
+auctioneers playing about,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/133-1
+00:14:38.087 --> 00:14:40.941
+<v Mark Beacom>I gotta bring them forward,
+because if I don't, nobody's gonna,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/133-2
+00:14:40.941 --> 00:14:42.503
+<v Mark Beacom>nobody's gonna hear them, you know.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/136-0
+00:14:42.583 --> 00:14:45.750
+<v Nathan Stack>Well, it's death by 1000 cuts.
+Some of these, it's like, golly,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/136-1
+00:14:45.750 --> 00:14:49.214
+<v Nathan Stack>when they hit, they all hit.
+And they're just little one after little</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/136-2
+00:14:49.214 --> 00:14:52.233
+<v Nathan Stack>one and they're frustrating. So,
+but we got to address them.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/134-0
+00:14:51.583 --> 00:14:52.023
+<v Mark Beacom>There.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/136-3
+00:14:52.233 --> 00:14:55.202
+<v Nathan Stack>I don't want to ignore them and think
+we're doing it right.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/136-4
+00:14:55.202 --> 00:14:58.023
+<v Nathan Stack>There's plenty out there that we got to
+keep working on.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/135-0
+00:14:59.303 --> 00:15:00.663
+<v Mark Beacom>Would agree, I would agree.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/137-0
+00:15:01.383 --> 00:15:01.623
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/139-0
+00:15:03.943 --> 00:15:07.785
+<v Mark Beacom>Burch, that goes beyond that, you know,
+everything seems to be going well,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/138-0
+00:15:04.023 --> 00:15:04.063
+<v Nathan Stack>Oh.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/139-1
+00:15:07.785 --> 00:15:08.503
+<v Mark Beacom>I think, if...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/141-0
+00:15:09.783 --> 00:15:14.236
+<v Mark Beacom>I'm working through this list again.
+I found it. I found the report finally,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/141-1
+00:15:14.236 --> 00:15:18.575
+<v Mark Beacom>and I didn't know it was even there.
+In HubSpot with all the auctions that</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/141-2
+00:15:18.575 --> 00:15:21.293
+<v Mark Beacom>have been created,
+that's become very helpful.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/141-3
+00:15:21.293 --> 00:15:23.838
+<v Mark Beacom>I can find them by date,
+sort them by date.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/140-0
+00:15:22.503 --> 00:15:22.903
+<v Nathan Stack>Good.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/141-4
+00:15:23.838 --> 00:15:25.863
+<v Mark Beacom>I didn't know it was there. I knew.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/142-0
+00:15:25.623 --> 00:15:30.800
+<v Nathan Stack>I was talking to the HubSpot guys today.
+We're wrapping up a couple big projects</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/142-1
+00:15:30.800 --> 00:15:35.018
+<v Nathan Stack>we're working on in there.
+And then I think next week or the week</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/142-2
+00:15:35.018 --> 00:15:38.150
+<v Nathan Stack>after,
+I'm going to have them get in and look at</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/142-3
+00:15:38.150 --> 00:15:43.456
+<v Nathan Stack>it with some of us and how we're using it
+and find ways to make it more efficient,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/142-4
+00:15:43.456 --> 00:15:44.223
+<v Nathan Stack>clean it up.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/143-0
+00:15:44.583 --> 00:15:48.103
+<v Nathan Stack>like get the right reports in front of
+people. I think there's some just...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/144-0
+00:15:49.623 --> 00:15:53.886
+<v Nathan Stack>general like operational how we're using
+it things that are just making it a lot</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/144-1
+00:15:53.886 --> 00:15:57.623
+<v Nathan Stack>harder than it needs to be.
+So that's our next project after that. So.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/145-0
+00:15:59.543 --> 00:16:02.783
+<v Nathan Stack>I'm gonna dig in more at that point too,
+and...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/146-0
+00:16:04.023 --> 00:16:04.983
+<v Nathan Stack>Clean some of this up.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/149-0
+00:16:06.183 --> 00:16:08.986
+<v Mark Beacom>Yeah, I think that's helpful. I, you know,
+it's working,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/149-1
+00:16:08.986 --> 00:16:12.922
+<v Mark Beacom>but I'm sure there's easier ways to do it.
+I get so fixed on what I'm doing and</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/149-2
+00:16:12.922 --> 00:16:15.922
+<v Mark Beacom>where I'm working,
+I don't go try to explore anything new in</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/149-3
+00:16:15.922 --> 00:16:18.825
+<v Mark Beacom>that thing either.
+And I know there's all kinds of stuff I</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/149-4
+00:16:18.825 --> 00:16:21.383
+<v Mark Beacom>don't know about. There has to be.
+There has to be.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/147-0
+00:16:20.983 --> 00:16:21.303
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/148-0
+00:16:22.743 --> 00:16:23.143
+<v Nathan Stack>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/150-0
+00:16:24.663 --> 00:16:25.863
+<v Nathan Stack>I think that'll be a...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/151-0
+00:16:27.103 --> 00:16:30.103
+<v Nathan Stack>That'll be a project we'll work through
+for all of us that'll make it better.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/152-0
+00:16:32.783 --> 00:16:37.336
+<v Mark Beacom>Sounds good. What don't I know?
+The new onboarding, that was, oh,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/152-1
+00:16:37.336 --> 00:16:41.890
+<v Mark Beacom>that was what I was going to ask you,
+the new onboarding process.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/152-2
+00:16:41.890 --> 00:16:47.686
+<v Mark Beacom>Now I've got Groupon and Page both ready
+to do it. Page has already had an auction.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/152-3
+00:16:47.686 --> 00:16:51.343
+<v Mark Beacom>We've already gone through my version of
+onboarding.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/153-0
+00:16:52.023 --> 00:16:53.063
+<v Mark Beacom>But he'd like to get...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/154-0
+00:16:53.863 --> 00:16:57.468
+<v Mark Beacom>The the the onboarding,
+what what are what are we calling that</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/154-1
+00:16:57.468 --> 00:17:00.329
+<v Mark Beacom>anyway?
+New onboarding process or just calling it</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/154-2
+00:17:00.329 --> 00:17:01.703
+<v Mark Beacom>the startup of the year?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/155-0
+00:17:00.583 --> 00:17:04.103
+<v Nathan Stack>Onboarding, onboarding success package.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/157-0
+00:17:04.823 --> 00:17:08.697
+<v Mark Beacom>Okay. Okay, so he liked that,
+so would Drew Bob.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/157-1
+00:17:08.697 --> 00:17:11.623
+<v Mark Beacom>Drew Bob's a three legacy guy though.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/156-0
+00:17:08.823 --> 00:17:09.303
+<v Nathan Stack>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/159-0
+00:17:12.503 --> 00:17:16.836
+<v Nathan Stack>Okay. Yes,
+Lisa was messaging me at the same time on</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/159-1
+00:17:16.836 --> 00:17:21.005
+<v Nathan Stack>that one.
+I want all of these to go through the CS</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/159-2
+00:17:21.005 --> 00:17:26.483
+<v Nathan Stack>team. So Lisa, Anthony, Maria,
+if they're legacy customers though,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/158-0
+00:17:22.903 --> 00:17:23.103
+<v Mark Beacom>Yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/159-3
+00:17:26.483 --> 00:17:32.696
+<v Nathan Stack>I want them to manage the project.
+But if they need to go pull Kira or pull</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/159-4
+00:17:32.696 --> 00:17:36.703
+<v Nathan Stack>Isaiah or pull Chris or someone in for a
+legacy.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/160-0
+00:17:36.863 --> 00:17:40.263
+<v Nathan Stack>onboarding, I want them to go do that.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/161-0
+00:17:41.463 --> 00:17:43.759
+<v Mark Beacom>Okay.
+Another question on that is how is it</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/161-1
+00:17:43.759 --> 00:17:46.056
+<v Mark Beacom>billed?
+Do we bill them immediately when we</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/161-2
+00:17:46.056 --> 00:17:50.231
+<v Mark Beacom>create the deal or do we bill them at the
+end of the month with the rest of the</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/161-3
+00:17:50.231 --> 00:17:51.223
+<v Mark Beacom>Auction Flex stuff?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/162-0
+00:17:51.383 --> 00:17:54.823
+<v Nathan Stack>We'll bill it right at the same time we
+bill their Auction Flex subscription.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/163-0
+00:17:56.823 --> 00:17:56.983
+<v Mark Beacom>And.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/165-0
+00:17:57.303 --> 00:18:00.513
+<v Nathan Stack>So right at the beginning,
+because we're going to send that email</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/164-0
+00:17:59.303 --> 00:17:59.703
+<v Mark Beacom>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/165-1
+00:18:00.513 --> 00:18:00.903
+<v Nathan Stack>out. So.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/166-0
+00:18:03.303 --> 00:18:03.783
+<v Mark Beacom>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/167-0
+00:18:04.503 --> 00:18:04.743
+<v Nathan Stack>Ohh.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/168-0
+00:18:04.743 --> 00:18:08.983
+<v Mark Beacom>Now, for someone, for example, Page,
+I sold Tyler a...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/170-0
+00:18:10.423 --> 00:18:13.419
+<v Mark Beacom>Custom email. In fact,
+just for ***** *** ***** here,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/170-1
+00:18:13.419 --> 00:18:17.303
+<v Mark Beacom>I sold more advertising while I was on
+vacation than I did this week.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/169-0
+00:18:18.823 --> 00:18:21.223
+<v Nathan Stack>Yeah, I saw that.
+I was giving Ben credit for it all.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/171-0
+00:18:23.143 --> 00:18:24.103
+<v Mark Beacom>Anyway, um...</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/172-0
+00:18:26.303 --> 00:18:27.143
+<v Mark Beacom>Quick question here.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/173-0
+00:18:28.463 --> 00:18:32.730
+<v Mark Beacom>When it comes to that,
+so I got Tyler on a banner and a custom</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/173-1
+00:18:32.730 --> 00:18:33.543
+<v Mark Beacom>email, then.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/174-0
+00:18:36.583 --> 00:18:40.966
+<v Mark Beacom>We have the ability to give him the $500
+email in the success package plus the</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/174-1
+00:18:40.966 --> 00:18:45.517
+<v Mark Beacom>option to do another $500 one or are we
+going to change that because he's already</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/174-2
+00:18:45.517 --> 00:18:46.183
+<v Mark Beacom>bought some?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/175-0
+00:18:47.943 --> 00:18:50.343
+<v Nathan Stack>Did he already get the new seller promo
+deal?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/176-0
+00:18:50.943 --> 00:18:53.783
+<v Mark Beacom>No, I haven't put it together yet.
+I just talked to him about it yesterday.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/178-0
+00:18:55.543 --> 00:18:58.582
+<v Nathan Stack>I think it's,
+you get the $500 email with the</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/178-1
+00:18:58.582 --> 00:19:03.801
+<v Nathan Stack>onboarding and then you still have the
+opportunity to buy the new seller promo</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/178-2
+00:19:03.801 --> 00:19:08.757
+<v Nathan Stack>email for a second or probably a second,
+maybe a third auction. Not twice,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/178-3
+00:19:08.757 --> 00:19:10.343
+<v Nathan Stack>one or the other, right?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/177-0
+00:19:08.983 --> 00:19:09.463
+<v Mark Beacom>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/179-0
+00:19:12.903 --> 00:19:13.543
+<v Mark Beacom>Oh.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/180-0
+00:19:13.703 --> 00:19:16.423
+<v Nathan Stack>Sorry,
+the 500 email and then the new seller</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/180-1
+00:19:16.423 --> 00:19:19.143
+<v Nathan Stack>promo email. You get,
+you can do both still.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/181-0
+00:19:18.423 --> 00:19:19.543
+<v Mark Beacom>Both, okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/182-0
+00:19:19.943 --> 00:19:20.743
+<v Nathan Stack>Yeah, yeah, yeah.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/183-0
+00:19:20.823 --> 00:19:23.383
+<v Mark Beacom>And the and the and the new seller promo
+is 500.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/184-0
+00:19:24.743 --> 00:19:30.423
+<v Nathan Stack>I can't remember what is it a is it 1000
+for a $1500 email or 500 for 1000?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/185-0
+00:19:31.023 --> 00:19:32.623
+<v Mark Beacom>I thought it was 500 for 1000.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/186-0
+00:19:32.983 --> 00:19:35.223
+<v Nathan Stack>Yeah, whatever it's been, same thing.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/187-0
+00:19:35.943 --> 00:19:36.263
+<v Mark Beacom>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/188-0
+00:19:38.183 --> 00:19:38.583
+<v Mark Beacom>Okay.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/189-0
+00:19:40.983 --> 00:19:44.399
+<v Mark Beacom>Okay. And those,
+and we're not booking those through deals,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/189-1
+00:19:44.399 --> 00:19:47.303
+<v Mark Beacom>we're taking them directly to you to book
+or what?</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/190-0
+00:19:48.503 --> 00:19:50.503
+<v Mark Beacom>The the success packages.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/191-0
+00:19:49.143 --> 00:19:53.303
+<v Nathan Stack>Yes, they'll be,
+they'll be in the new seller deal.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/192-0
+00:19:54.263 --> 00:19:58.637
+<v Nathan Stack>very, very soon. But for now,
+I have to go manually bill him until</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/192-1
+00:19:58.637 --> 00:19:59.943
+<v Nathan Stack>middle of next week.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/194-0
+00:20:00.503 --> 00:20:02.914
+<v Mark Beacom>Okay,
+and that was that was one of the things</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/194-1
+00:20:02.914 --> 00:20:06.845
+<v Mark Beacom>that I was run into with, with, I'm sorry,
+I know you're over, with Gruba,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/193-0
+00:20:06.663 --> 00:20:07.423
+<v Nathan Stack>Yeah, I got it.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/194-2
+00:20:06.845 --> 00:20:11.090
+<v Mark Beacom>he's already a long-term Auction Flex
+customer, so he's not really a new seller,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/194-3
+00:20:11.090 --> 00:20:14.183
+<v Mark Beacom>so how do we run that one? I don't know.
+Think about that.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/198-0
+00:20:14.263 --> 00:20:18.623
+<v Nathan Stack>bill that one when we're ready.
+We'll go just put it on his account. Yeah,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/195-0
+00:20:17.503 --> 00:20:17.783
+<v Mark Beacom>Right.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/198-1
+00:20:18.623 --> 00:20:23.391
+<v Nathan Stack>just send me an email with the details.
+I'll go bill it, tell you when it's done,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/196-0
+00:20:19.063 --> 00:20:19.463
+<v Mark Beacom>Dave.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/198-2
+00:20:23.391 --> 00:20:24.903
+<v Nathan Stack>and we'll get her through.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/197-0
+00:20:25.583 --> 00:20:25.983
+<v Mark Beacom>No.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/200-0
+00:20:27.623 --> 00:20:31.853
+<v Nathan Stack>I got my 130, call me. And I apologize,
+I know I was late for hours,</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/200-1
+00:20:31.853 --> 00:20:36.023
+<v Nathan Stack>so I'll get back with you.
+We'll catch up again later. Sorry, Mark.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/201-0
+00:20:36.023 --> 00:20:37.783
+<v Mark Beacom>Okay, no problem. Thanks, Pat.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/203-0
+00:20:37.863 --> 00:20:38.823
+<v Nathan Stack>Alright, later.</v>
+
+74c79dae-956b-4258-9668-7614f7dedacf/204-0
+00:20:38.903 --> 00:20:39.383
+<v Mark Beacom>**** you.</v>

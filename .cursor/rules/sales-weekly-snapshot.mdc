@@ -1,0 +1,87 @@
+---
+description: Weekly snapshot/copy convention for the sales pipeline template
+globs: ["Sales Ops/pipeline-weekly/**"]
+---
+
+# Weekly Sales Pipeline Snapshot
+
+## Workflow
+Each Sunday the user updates the live template `Sales Ops/pipeline-weekly/2026Q2-sales-pipeline.xlsx` and saves a dated, week-numbered snapshot of it under `Sales Ops/pipeline-weekly/snapshots/`.
+
+## File Naming Convention
+```
+<YYYYMMDD>_Weekly Sales Report_<weekNum>.xlsx
+```
+
+| Token | Meaning |
+|---|---|
+| `YYYYMMDD` | The Sunday on which the snapshot is being saved (i.e., today, when the user runs the snapshot) |
+| `weekNum` | The week number of the **just-ended** Sun–Sat week (the week ending yesterday) |
+
+**Examples:**
+- Run on Sun 4/19/2026 → snapshot `20260419_Weekly Sales Report_16.xlsx` (week 16 = 4/12 → 4/18)
+- Run on Sun 4/26/2026 → snapshot `20260426_Weekly Sales Report_17.xlsx` (week 17 = 4/19 → 4/25)
+- Run on Sun 5/3/2026 → snapshot `20260503_Weekly Sales Report_18.xlsx` (week 18 = 4/26 → 5/2)
+
+## Week Numbering Rule
+**Week 1** of any year = the week (Sun–Sat) containing **Jan 1** of that year. Week N starts (N − 1) × 7 days after week 1's Sunday.
+
+For 2026: week 1 starts **Sun 12/28/2025** (the Sunday on or before Jan 1, 2026). This matches the convention in `Executive Agent/revenue/spreadsheets/weekly-comparisons.xlsx` row 69 (column B = 12/28/2025 = week 1).
+
+### Computing the week number in PowerShell
+```powershell
+$today = Get-Date  # or a specific Sunday
+$priorWeekStart = $today.AddDays(-7)
+$year = $priorWeekStart.AddDays(6).Year   # year of the Saturday end of prior week
+$jan1 = Get-Date "$year-01-01"
+$daysToSubtract = [int]$jan1.DayOfWeek    # Sun = 0, Mon = 1, ...
+$week1Start = $jan1.AddDays(-$daysToSubtract)
+$weekNum = [int][Math]::Floor(($priorWeekStart - $week1Start).TotalDays / 7) + 1
+```
+
+## Snapshot Workflow Steps
+When the user says **"Save this week's sales snapshot"** (or similar), the agent should:
+
+1. Confirm "today" is a Sunday (warn but proceed if not — user may be running it manually on another day)
+2. Compute the Sunday's `YYYYMMDD` date prefix
+3. Compute the just-ended week's number per the rule above
+4. Build the target name `<date>_Weekly Sales Report_<weekNum>.xlsx`
+5. Verify the template `Sales Ops/pipeline-weekly/2026Q2-sales-pipeline.xlsx` exists and is not currently open in Excel
+6. Copy the template to `Sales Ops/pipeline-weekly/snapshots/<target name>`
+7. Confirm the file was created (size matches template)
+8. Optionally summarize what's inside (sheet names, last-modified date, any notable changes from the previous week's snapshot)
+
+**Do not modify the template** during the snapshot step — the user updates it manually. The agent only copies.
+
+## Quarter Definition (13-week quarters)
+
+Quarters are **13 consecutive Sun–Sat weeks each**, anchored to the same week-1 convention used by `Executive Agent/revenue/spreadsheets/weekly-comparisons.xlsx`:
+
+| Quarter | Week numbers | First week starts (2026) | Last week ends (2026) |
+|---|---|---|---|
+| Q1 | 1–13 | Sun 12/28/2025 | Sat 3/28/2026 |
+| Q2 | 14–26 | Sun 3/29/2026 | Sat 6/27/2026 |
+| Q3 | 27–39 | Sun 6/28/2026 | Sat 9/26/2026 |
+| Q4 | 40–52 | Sun 9/27/2026 | Sat 12/26/2026 |
+
+**Note:** This is week-aligned, NOT calendar-aligned. The first/last days of a quarter rarely match the first/last days of a calendar quarter.
+
+### Quarter from week number
+```powershell
+$quarter = [Math]::Ceiling($weekNum / 13.0)   # 1..4
+```
+
+### Week-of-quarter
+```powershell
+$weekOfQuarter = (($weekNum - 1) % 13) + 1     # 1..13
+```
+
+## Quarter Rollover
+The template is named `<YYYY>Q<N>-sales-pipeline.xlsx` (currently `2026Q2-sales-pipeline.xlsx`). When the just-ended week's quarter changes (e.g., week 27 just ended → Q3 begins):
+
+1. The user creates a new template `2026Q3-sales-pipeline.xlsx` in `Sales Ops/pipeline-weekly/`
+2. The agent should detect this on the next snapshot and copy from the **current quarter's** template, NOT a stale one
+3. Snapshot search order: look for `<YYYY>Q<N>-sales-pipeline.xlsx` matching the just-ended week's quarter; fall back to any `*-sales-pipeline.xlsx` and warn
+
+## Year Rollover
+When the year changes, the week-1 anchor (the Sunday on or before Jan 1 of the new year) auto-derives. The naming convention also auto-rolls (`2027Q1-sales-pipeline.xlsx`, etc.).

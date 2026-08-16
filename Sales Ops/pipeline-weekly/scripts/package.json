@@ -1,0 +1,15 @@
+{
+  "name": "pipeline-weekly-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Weekly snapshot copy + HubSpot discovery/sync stubs for sales pipeline workbook",
+  "scripts": {
+    "snapshot": "node save-snapshot.mjs",
+    "discover-hubspot": "node discover-hubspot.mjs",
+    "sync-hubspot": "node sync-from-hubspot.mjs",
+    "weekly": "node sync-from-hubspot.mjs && node save-snapshot.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

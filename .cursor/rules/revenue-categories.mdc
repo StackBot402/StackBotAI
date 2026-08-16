@@ -1,0 +1,44 @@
+---
+description: Top-level revenue category mappings (HiBid, AF, AF360, Featured, Advertising)
+globs: ["Executive Agent/revenue/**"]
+---
+
+# Revenue Category Mappings
+
+These are the top-level revenue buckets used across all reports. Update here when a new account is added or a category re-classification happens.
+
+## HiBid (Marketplace)
+```sql
+(ca.category = 'Marketplace' OR ca.id = 61)
+AND ca.id <> 298
+```
+(298 = HiBid Customer Spotlight; warehouse tags it `Marketplace` but it rolls up into Advertising — see `00-account-overrides.mdc`.)
+
+## Auction Flex
+```sql
+ca.id IN (24, 32, 90, 91, 134, 135, 136, 137, 199)
+OR ca.parent_account_id IN (2, 3)
+```
+
+## Auction Flex 360
+```sql
+ca.parent_account_id = 1
+AND ca.id NOT IN (24, 32, 90, 91, 134, 135, 136, 137, 199)
+```
+
+## Featured Auctions
+```sql
+ca.id IN (169, 73, 70, 168, 232)
+```
+
+## Fixed Advertising
+```sql
+(ca.category = 'Advertising' OR ca.id IN (298, 331))
+AND ca.id NOT IN (169, 73, 70, 168, 232)
+```
+(298 = HiBid Customer Spotlight; 331 = Onboarding Success Pkg — both business-logic overrides from `00-account-overrides.mdc`. 331 keeps its own daily col Z in 2026 but rolls up here for weekly reporting — user direction: "include in advertising" 6/21/2026.)
+
+## Maintenance Notes
+- When pricing/account changes occur, update the `IN (...)` lists here.
+- The exclusion lists in **Auction Flex 360** and **Fixed Advertising** must mirror the inclusion lists above them — keep them in sync.
+- See `account-overrides.mdc` for warehouse vs. business-logic discrepancies.

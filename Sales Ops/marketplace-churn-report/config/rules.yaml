@@ -1,0 +1,94 @@
+# Marketplace Churn Report — rule thresholds (single source of truth for tuning).
+# Version should match README / Rules tab when published.
+version: "0.2"
+last_updated: "2026-04-20"
+
+tier:
+  # Median days between posted marketplace auctions (trailing 12 months).
+  cadence_days:
+    weekly_max: 7
+    monthly_min: 8
+    monthly_max: 30
+    quarterly_min: 31
+    quarterly_max: 120
+    sparse_min: 121
+  min_auctions_for_median: 4
+  # When < min_auctions_for_median: use seasonal detection or these fallbacks.
+  insufficient_history:
+    new_account_max_months: 12
+    default_tier: monthly
+    sparse_fallback_tier: sparse
+  seasonal:
+    concentration_threshold: 0.70
+    window_months: 4
+    # Pattern-based seasonal detection is a starting point; manual list overrides.
+    use_category_hints: true
+
+churn_risk:
+  secondary_signal_window_days: 30
+  primary_trigger_days_since_last_auction:
+    weekly: 14
+    monthly: 60
+    quarterly: 240
+    sparse_months: 18
+    seasonal_days_past_window_start: 30
+  secondary:
+    gmv_decline_pct: 40
+    gmv_compare_trailing_days: 90
+    gmv_compare_prior_days: 90
+    chargebee_plan_change_trailing_days: 90
+    payment_failure_trailing_days: 60
+    negative_csat_trailing_days: 60
+    escalation_open_days: 14
+    competitor_mention_trailing_days: 60
+    advertising:
+      min_trailing_spend_days: 180
+      min_trailing_spend_usd: 500
+      zero_spend_trailing_days: 30
+  severity:
+    high_min_secondary_with_primary: 1
+    high_min_secondary_without_primary: 3
+    medium_secondary_count: 2
+
+churned:
+  hard:
+    mrr_zero_consecutive_days: 30
+  soft:
+    absence_days_since_last_auction:
+      weekly: 30
+      monthly: 120
+      quarterly: 365
+      sparse_months: 24
+      seasonal_days_past_typical_close: 90
+    corroboration_trailing_days:
+      chargebee_change: 180
+      zero_ads: 90
+
+cause_codes:
+  - Competitor Loss
+  - White Label
+  - Business Closure
+  - Rate / Pricing
+  - Product / Feature Gap
+  - Service Dissatisfaction
+  - AF-Only Retention
+  - Dormant — Unknown
+  - Seasonal Off-Cycle
+
+churn_risk_tab:
+  sort:
+    severity_order: [High, Medium, Low]
+    then_by: trailing_90d_gmv_desc
+
+churned_log_tab:
+  sort:
+    by: date_classified_desc
+
+manual_columns:
+  churn_risk:
+    action_taken_dropdown:
+      - Contacted
+      - Resolving
+      - Escalated
+      - Monitoring
+      - None

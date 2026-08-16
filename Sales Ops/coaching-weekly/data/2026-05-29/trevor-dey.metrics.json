@@ -1,0 +1,989 @@
+{
+  "rep": {
+    "name": "Trevor Dey",
+    "ownerId": "81039406",
+    "slug": "trevor-dey"
+  },
+  "today": "2026-05-29T00:00:00.000Z",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 22,
+    "weekOfQuarter": 9,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 62,
+    "totalDays": 91,
+    "elapsedPct": 0.6813186813186813
+  },
+  "goals": {
+    "newSellers": {
+      "actual": 17,
+      "target": 65,
+      "attainmentPct": 0.26153846153846155,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "17 of 65 deals"
+    },
+    "softwareMRR": {
+      "actual": 1920,
+      "target": 5590,
+      "attainmentPct": 0.3434704830053667,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind"
+    },
+    "monthlyGMV": {
+      "actual": 505000,
+      "target": 1250000,
+      "attainmentPct": 0.404,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind"
+    },
+    "payments": {
+      "actual": 451000,
+      "target": 600000,
+      "attainmentPct": 0.7516666666666667,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead",
+      "note": "14 deals closed-won"
+    },
+    "advertising": {
+      "actual": 11075,
+      "target": 65000,
+      "attainmentPct": 0.17038461538461538,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "12 deals closed-won"
+    }
+  },
+  "pipelineHealth": {
+    "winRate30": {
+      "won": 9,
+      "lost": 22,
+      "rate": 0.2903225806451613
+    },
+    "winRate90": {
+      "won": 33,
+      "lost": 33,
+      "rate": 0.5
+    },
+    "winRateTrend": "decelerating",
+    "coverage": {
+      "newSellers": {
+        "openValue": 31,
+        "remaining": 48,
+        "ratio": 0.6458333333333334,
+        "status": "low"
+      },
+      "softwareMRR": {
+        "openValue": 2900,
+        "remaining": 3670,
+        "ratio": 0.7901907356948229,
+        "status": "low"
+      },
+      "monthlyGMV": {
+        "openValue": 168000,
+        "remaining": 745000,
+        "ratio": 0.22550335570469798,
+        "status": "low"
+      }
+    },
+    "stale": [
+      {
+        "id": 54074155058,
+        "name": "Innovative Steel Group - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 132,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54616296588,
+        "name": "Bargain Wholesale - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 122,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53014736919,
+        "name": "Lucas Eckerley - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 118,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 52224235445,
+        "name": "King Pin Auction Services - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 118,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53886905983,
+        "name": "Walton Services - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 105,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 56279868209,
+        "name": "The Broom Closet Productions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 101,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57178114373,
+        "name": "Fancy Things Auction - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 90,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57447757875,
+        "name": "The Snyder House Decor & More - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 85,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57538927431,
+        "name": "Finding Wow - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 85,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54616055632,
+        "name": "Red Check Auctions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 80,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58208875339,
+        "name": "Clean Slate Estate Sales - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 69,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58208252801,
+        "name": "3 C Consulting - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 69,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55475190192,
+        "name": "Thomas Collectibles & Buys - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 65,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59186281311,
+        "name": "State Street Market Auctions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 42,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59186384224,
+        "name": "Sarah's Unique Finds - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 42,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59369958045,
+        "name": "Mad skills craft - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 38,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59369451866,
+        "name": "Black Cow Collectibles - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 37,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59369510711,
+        "name": "Allegany County - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 37,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59369570917,
+        "name": "Jaybeng Auto sales LLC - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 37,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59418653839,
+        "name": "Pick-That Antique And Treasures - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 36,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59610216049,
+        "name": "RPR Jewelry - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 31,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59680301891,
+        "name": "Hammer Drop Auction Co. - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 31,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "Call In",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59728164187,
+        "name": "DuoandCo26 - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 30,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59728163646,
+        "name": "Bolinger Real Estate and Auction - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 30,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59729826355,
+        "name": "The Unboxed Treasure Auction - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 30,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59814611981,
+        "name": "iQ Auction - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 29,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59545413004,
+        "name": "Golden Idol Auctions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 28,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 60039277424,
+        "name": "Pauls Club - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 23,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 60075507790,
+        "name": "Cardboard heroes - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 21,
+        "cap": 3,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53349987453,
+        "name": "TARGIN - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 20,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED"
+      },
+      {
+        "id": 60250455426,
+        "name": "AR AUTO AUCTION - New Deal",
+        "stage": "Onboarding",
+        "daysInStage": 5,
+        "cap": 7,
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "isStalled": true,
+        "flag": "STALLED"
+      }
+    ],
+    "staleCount": 31,
+    "trialExpiring": [
+      {
+        "id": 53014736919,
+        "name": "Lucas Eckerley - New Deal",
+        "daysInStage": 118
+      },
+      {
+        "id": 52224235445,
+        "name": "King Pin Auction Services - New Deal",
+        "daysInStage": 118
+      },
+      {
+        "id": 53886905983,
+        "name": "Walton Services - New Deal",
+        "daysInStage": 105
+      },
+      {
+        "id": 56279868209,
+        "name": "The Broom Closet Productions - New Deal",
+        "daysInStage": 101
+      },
+      {
+        "id": 57178114373,
+        "name": "Fancy Things Auction - New Deal",
+        "daysInStage": 90
+      },
+      {
+        "id": 57447757875,
+        "name": "The Snyder House Decor & More - New Deal",
+        "daysInStage": 85
+      },
+      {
+        "id": 57538927431,
+        "name": "Finding Wow - New Deal",
+        "daysInStage": 85
+      },
+      {
+        "id": 54616055632,
+        "name": "Red Check Auctions - New Deal",
+        "daysInStage": 80
+      },
+      {
+        "id": 58208875339,
+        "name": "Clean Slate Estate Sales - New Deal",
+        "daysInStage": 69
+      },
+      {
+        "id": 58208252801,
+        "name": "3 C Consulting - New Deal",
+        "daysInStage": 69
+      },
+      {
+        "id": 55475190192,
+        "name": "Thomas Collectibles & Buys - New Deal",
+        "daysInStage": 65
+      },
+      {
+        "id": 59186281311,
+        "name": "State Street Market Auctions - New Deal",
+        "daysInStage": 42
+      },
+      {
+        "id": 59186384224,
+        "name": "Sarah's Unique Finds - New Deal",
+        "daysInStage": 42
+      },
+      {
+        "id": 59369958045,
+        "name": "Mad skills craft - New Deal",
+        "daysInStage": 38
+      },
+      {
+        "id": 59369451866,
+        "name": "Black Cow Collectibles - New Deal",
+        "daysInStage": 37
+      },
+      {
+        "id": 59369570917,
+        "name": "Jaybeng Auto sales LLC - New Deal",
+        "daysInStage": 37
+      },
+      {
+        "id": 59418653839,
+        "name": "Pick-That Antique And Treasures - New Deal",
+        "daysInStage": 36
+      },
+      {
+        "id": 59610216049,
+        "name": "RPR Jewelry - New Deal",
+        "daysInStage": 31
+      },
+      {
+        "id": 59680301891,
+        "name": "Hammer Drop Auction Co. - New Deal",
+        "daysInStage": 31
+      },
+      {
+        "id": 59729826355,
+        "name": "The Unboxed Treasure Auction - New Deal",
+        "daysInStage": 30
+      },
+      {
+        "id": 59814611981,
+        "name": "iQ Auction - New Deal",
+        "daysInStage": 29
+      },
+      {
+        "id": 59545413004,
+        "name": "Golden Idol Auctions - New Deal",
+        "daysInStage": 28
+      }
+    ],
+    "openCount": 31,
+    "openAmountSum": 2900,
+    "openExpectedSum": 168000,
+    "openByMotion": {
+      "inbound": 31,
+      "outbound": 0
+    },
+    "stageCounts": {
+      "discovery": 6,
+      "freeTrial": 24,
+      "proposal": 0,
+      "onboarding": 1
+    }
+  },
+  "activity": {
+    "touchedThisWeek": 1,
+    "touchedPct": 0.03225806451612903,
+    "noContact7": 30,
+    "noContact14": 27,
+    "noContactList": [
+      {
+        "id": 60075507790,
+        "name": "Cardboard heroes - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 60039277424,
+        "name": "Pauls Club - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59814611981,
+        "name": "iQ Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59728164187,
+        "name": "DuoandCo26 - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59729826355,
+        "name": "The Unboxed Treasure Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59610216049,
+        "name": "RPR Jewelry - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59369510711,
+        "name": "Allegany County - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59369958045,
+        "name": "Mad skills craft - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 59186384224,
+        "name": "Sarah's Unique Finds - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 57538927431,
+        "name": "Finding Wow - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": null
+      },
+      {
+        "id": 53014736919,
+        "name": "Lucas Eckerley - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 115
+      },
+      {
+        "id": 57447757875,
+        "name": "The Snyder House Decor & More - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 35
+      },
+      {
+        "id": 59186281311,
+        "name": "State Street Market Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 28
+      },
+      {
+        "id": 59418653839,
+        "name": "Pick-That Antique And Treasures - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 22
+      },
+      {
+        "id": 59728163646,
+        "name": "Bolinger Real Estate and Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 21
+      },
+      {
+        "id": 56279868209,
+        "name": "The Broom Closet Productions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 21
+      },
+      {
+        "id": 53886905983,
+        "name": "Walton Services - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 21
+      },
+      {
+        "id": 58208875339,
+        "name": "Clean Slate Estate Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 58208252801,
+        "name": "3 C Consulting - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 57178114373,
+        "name": "Fancy Things Auction - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 55475190192,
+        "name": "Thomas Collectibles & Buys - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 54616296588,
+        "name": "Bargain Wholesale - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 54616055632,
+        "name": "Red Check Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 54074155058,
+        "name": "Innovative Steel Group - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 53349987453,
+        "name": "TARGIN - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 52224235445,
+        "name": "King Pin Auction Services - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 59680301891,
+        "name": "Hammer Drop Auction Co. - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "Call In",
+        "daysSinceContact": 17
+      },
+      {
+        "id": 59545413004,
+        "name": "Golden Idol Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 7
+      },
+      {
+        "id": 59369451866,
+        "name": "Black Cow Collectibles - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 7
+      },
+      {
+        "id": 59369570917,
+        "name": "Jaybeng Auto sales LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 7
+      },
+      {
+        "id": 60250455426,
+        "name": "AR AUTO AUCTION - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Onboarding",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 5
+      }
+    ],
+    "zeroActivityWins": [
+      {
+        "id": 60353070161,
+        "name": "Golden Finds Contents - New Deal",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60256605107,
+        "name": "Clara and Co Auctions LLC - SMB",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 990,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60076932467,
+        "name": "Liquidation SATX Inc - New Deal",
+        "pipeline": "New Seller",
+        "source": "Other",
+        "amount": 95,
+        "expectedRevenue": 20000
+      },
+      {
+        "id": 60039266439,
+        "name": "Fin's Finds LLC - ads",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59680092551,
+        "name": "DE Auctioneering - New Deal - GP",
+        "pipeline": "Global Payments",
+        "source": "AF Free Trial",
+        "amount": 0,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59369561697,
+        "name": "LR Antiques - NSP CBE + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59185280920,
+        "name": "Bid2Shop - CBE +Rsend (waterbottle)",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186340148,
+        "name": "Bid2Shop - CBE + RSend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59172990137,
+        "name": "HoneyWood - New Deal",
+        "pipeline": "New Seller",
+        "source": "HiBid Seller Lead",
+        "amount": 95,
+        "expectedRevenue": 10000
+      },
+      {
+        "id": 59171610882,
+        "name": "Fin's Finds LLC - State BN",
+        "pipeline": "Ads",
+        "source": "Call In",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58686685362,
+        "name": "Bid2Shop - NSP + Resend",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58634315893,
+        "name": "Auctions 4 America - GP",
+        "pipeline": "Global Payments",
+        "source": "Call In",
+        "amount": 0,
+        "expectedRevenue": 50000
+      },
+      {
+        "id": 58630698876,
+        "name": "Mish Mosh Online - Restart",
+        "pipeline": "720603561",
+        "source": "Call In",
+        "amount": 95,
+        "expectedRevenue": 2000
+      },
+      {
+        "id": 58566896129,
+        "name": "Auctions 4 America - New Deal",
+        "pipeline": "New Seller",
+        "source": "Call In",
+        "amount": 0,
+        "expectedRevenue": 50000
+      },
+      {
+        "id": 58566951780,
+        "name": "Tidwell Auction - New Deal",
+        "pipeline": "Ads",
+        "source": "Call In",
+        "amount": 1500,
+        "expectedRevenue": 0
+      }
+    ],
+    "lostLast7": [
+      {
+        "id": 59477120137,
+        "name": "Global Salvage Buyer - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 29,
+        "numNotes": 0,
+        "closedate": "2026-05-23T14:09:24.750Z"
+      },
+      {
+        "id": 60182275653,
+        "name": "Rare Finds Auction Co. - New Deal",
+        "source": "Call In",
+        "daysInPipe": 10,
+        "numNotes": 2,
+        "closedate": "2026-05-22T20:48:46.976Z"
+      }
+    ],
+    "createdQTDTotal": 68
+  }
+}

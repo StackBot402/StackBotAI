@@ -1,0 +1,14 @@
+{
+  "name": "executive-weekly-pipeline-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Weekly sync + snapshot for the investor-facing quarterly pipeline workbook",
+  "scripts": {
+    "snapshot": "node save-snapshot.mjs",
+    "sync": "node sync-pipeline.mjs",
+    "weekly": "node sync-pipeline.mjs && node save-snapshot.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}

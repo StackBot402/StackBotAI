@@ -1,0 +1,46 @@
+---
+description: Catch-up runner for the Sunday 7am weekly sales pack (HTML, Excel, PPT)
+alwaysApply: true
+---
+
+# Weekly Sales Report — Catch-up
+
+Cursor idle (app open, no agent chat) does **not** fire at 7:00. Catch-up runs at **session start** (hook) and at the **start of an agent chat** in this workspace after Sunday 07:00 America/Chicago has passed.
+
+## Schedule
+
+- Config: `Executive Agent/pipeline-tracker/data/schedule.json`
+- **Sunday 07:00 America/Chicago**, `catch_up: true`
+- Last successful period: `Executive Agent/pipeline-tracker/data/output/last_run.json`
+- Report Sunday = the day after the completed Sat. Pack folder: `weekly-sales-reports/YYYYMMDD_Weekly Sales Report_{ISO week}/`
+
+## Every new agent chat — cheap check first
+
+Before other work (same moment as the enforcement-report due check), run:
+
+```
+cd "Executive Agent/pipeline-tracker"
+node due.mjs
+```
+
+- Exit `0` / `"due": false` → do not mention the weekly sales pack; continue with the user's request.
+- Exit `10` / `"due": true` → Sunday 07:00 passed and this period was not stamped. **Catch up before (or alongside) the user's request.** Tell them in one sentence that you are running the weekly sales pack because the scheduled time passed.
+
+## When due
+
+1. Follow `Executive Agent/pipeline-tracker/AGENTS.md` **Weekly refresh**: pull HubSpot + warehouse ads into `data/raw/`, then `npm run refresh` (snapshot, HTML, Excel, PPT, archive into `weekly-sales-reports/`).
+2. Confirm the archive folder exists for the Sunday after last completed week (e.g. W7 ending Sat 8/15 → `20260816_Weekly Sales Report_33`).
+3. **Email the weekly HTML as an attachment**, with Excel and PowerPoint as OneDrive **hyperlinks** (not long URLs in the body). Run `node send-pack.mjs --dir weekly-sales-reports/<folder>` (`send_mode: "attach"` in `data/schedule.json`). SMTP uses gitignored `.env` (`SMTP_HOST=smtp.gmail.com`, `SMTP_USER=stackbot.alerts@gmail.com`, `SMTP_PASSWORD` = Gmail app password). Subject = the folder name. Body: W{n} dates, then one metric per line (QTD / plan, status, implied, **% of Q3 forecast**), then “Open Excel or PowerPoint.” Do not paste base64. Slack DM `U0BBUGMDZ1D` with the same bullets (Slack uses `<url|Excel>` links). Do not skip Slack because email succeeded, or vice versa. `--attach-all` attaches xlsx/pptx too; default is HTML only.
+4. Only after a successful archive **and** both sends (or a clear send error you reported), stamp:
+
+```
+node due.mjs stamp
+```
+
+Do not stamp if refresh/archive failed. Do not catch up twice in the same period. Do not email/Slack this pack except on a due run (or if the user explicitly asks).
+
+## Do not
+
+- Do not wait for the pipeline-tracker folder to be open; this rule is always on.
+- Do not run just because Cursor launched with no chat — the sessionStart hook injects context; the agent still has to execute the refresh.
+- Do not use `weekly-pipeline/` or `sync-pipeline.mjs`.

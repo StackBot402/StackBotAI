@@ -1,0 +1,33 @@
+{
+  "window": {"from": 20260510, "to": 20260516, "label": "May 10 - May 16, 2026 (week 19)"},
+  "rows": [
+    {"customer_id":"001PP00001b0zTvYAI","company":"Medina Traders","contact":"Megan Prager","email":"medinatraders505@gmail.com","soldby_rep":"Ramsey Nitzel","first_dt":20260512,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001aO2puYAC","company":"Outbuyer","contact":"Jim Gazda","email":"jim.gazda@outbuyer.com","soldby_rep":"Trevor Dey","first_dt":20260511,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001aOcrjYAC","company":"Fox Creations","contact":"Tim Jones","email":"tjoneslt@sbcglobal.net","soldby_rep":"Trevor Dey","first_dt":20260512,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001ayTDBYA2","company":"MC Store Fixtures/Equipment Co.","contact":"Marvin Crawford","email":"mcstorefixtures@aol.com","soldby_rep":"Brittany Mosier","first_dt":20260512,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001bYgLaYAK","company":"Quinte Online Auctions","contact":"Robert Bentley","email":"quinteonlineauctions@gmail.com","soldby_rep":"Dalton Schmitt","first_dt":20260514,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001a1FfiYAE","company":"Primeline Auction Co.","contact":"Jeremy Schwartz","email":"jermy63@yahoo.com","soldby_rep":"Ryan Schommer","first_dt":20260515,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001aZcmkYAC","company":"BidBridge Auctions","contact":"Annie Odo-Effiong","email":"bidbridgeauctions@gmail.com","soldby_rep":"Jenny Tran","first_dt":20260513,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001b19BVYAY","company":"Basic Essentials","contact":"Temmy Walton","email":"basicessentialstexasusa@gmail.com","soldby_rep":"Dalton Schmitt","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001ba3eNYAQ","company":"Boulder Auctions","contact":"Sam Rodgers","email":"sam@boulderauctions.com","soldby_rep":"Jenny Tran","first_dt":20260515,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001bBzK5YAK","company":"Filabotics","contact":"Shahzad Afzal","email":"sales@filabotics.com","soldby_rep":"Jenny Tran","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001blT2LYAU","company":"Everything Auctions","contact":"Wendy Moody","email":"wendyworkemail2@gmail.com","soldby_rep":"Brittany Mosier","first_dt":20260515,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001bOHMsYAO","company":"Blue Moon Estate Sales of Central Virginia","contact":"Daniel Kobiolka","email":"dkobiolka@bluemoonestatesales.com","soldby_rep":"Jenny Tran","first_dt":20260514,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001bXIurYAG","company":"Thorstenson Auction Company","contact":"Darson Thorstenson","email":"thorstensonauctioncompany@gmail.com","soldby_rep":"Brittany Mosier","first_dt":20260514,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001bXwH9YAK","company":"Live Auction Outlet","contact":"Hiram Wimberley","email":"info@liveauctionsoutlet.com","soldby_rep":"Ramsey Nitzel","first_dt":20260514,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001bXxLYYA0","company":"AIM Bids","contact":"Isra Naqvi","email":"naqvisra@gmail.com","soldby_rep":"Dalton Schmitt","first_dt":20260514,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001ECXxJYAX","company":"Numisphere","contact":"Martin Sturzenbecker","email":"numisphere08@gmail.com","soldby_rep":"Ryan Schommer","first_dt":20260513,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001JoRj7YAF","company":"Weiner Junkies Estate Auctions","contact":"Shelley Seltenright","email":"weinerjunky@gmail.com","soldby_rep":"Dalton Schmitt","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001YpjS6YAJ","company":"Gracie's Nothing New, LLC","contact":"Kelli Mechler","email":"gracies.nothing.new@gmail.com","soldby_rep":"Ryan Schommer","first_dt":20260513,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001Zn7GdYAJ","company":"2nd Chances Recycled, Restored, Repurposed","contact":"Jeff Alley","email":"cj.junk.brothers@gmail.com","soldby_rep":"Trevor Dey","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001Zn9ruYAB","company":"Warren Inc.","contact":"Karen Warren","email":"heydesewing@sbcglobal.net","soldby_rep":"Trevor Dey","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001ZxpWyYAJ","company":"Nicks Missouri Resell","contact":"Nick Copeland","email":"copelandnick123@gmail.com","soldby_rep":"Ryan Schommer","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP000007mOwrYAE","company":"Wegener Realty & Auction Company, LLC","contact":"James Wegner","email":"james.s.wegener@gmail.com","soldby_rep":"Mark Beacom","first_dt":20260514,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"16669113","company":"Idaho Media Group LLC dba Idaho Liquidators","contact":"Darin Richardson","email":"sales@idaholiquidators.com","soldby_rep":"Ian Wilshusen","first_dt":20260513,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00000ETxnqYAD","company":"U-1 Auctions","contact":"Brian Clancy","email":"4315animal@gmail.com","soldby_rep":"Ian Wilshusen","first_dt":20260515,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP000017GO6fYAG","company":"Vintage Sales","contact":"Lisa Baker","email":"lisa.baker@lrsd.org","soldby_rep":"Ryan Schommer","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001aAb5uYAC","company":"Liquidation SATX Inc","contact":"Erika Garcia","email":"erikaadli01@gmail.com","soldby_rep":"Trevor Dey","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001aACHFYA4","company":"Utah Valley Clearance Auctions LLC","contact":"Christopher Ward","email":"uvcauctions@gmail.com","soldby_rep":"Ramsey Nitzel","first_dt":20260512,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001aE5diYAC","company":"Davis Vintage Auctions","contact":"Richard Davis","email":"davisfurngo@gmail.com","soldby_rep":"Jenny Tran","first_dt":20260512,"billed_cents":9500,"bad_debt":false}
+  ]
+}

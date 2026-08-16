@@ -1,0 +1,30 @@
+{
+  "window": {"from": 20260503, "to": 20260509, "label": "May 3 - May 9, 2026 (week 18)"},
+  "rows": [
+    {"customer_id":"001PP00001ZzZh4YAF","company":"Quic-Sale","contact":"Mark Dixon","email":"med@quic-sale.com","soldby_rep":"Mark Beacom","first_dt":20260506,"billed_cents":30740,"bad_debt":false},
+    {"customer_id":"001PP00001Pd26WYAR","company":"Bid-N-Buy Auctioneering","contact":"Gerry VandeVorde","email":"glv190xt@hotmail.com","soldby_rep":"Ian Wilshusen","first_dt":20260504,"billed_cents":19080,"bad_debt":false},
+    {"customer_id":"001PP00001aDxQ1YAK","company":"Next Bid Auctions, LLC","contact":"Shelly Earp","email":"shelly@nextbidauctions.info","soldby_rep":"Evan Connell","first_dt":20260507,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001a00dzYAA","company":"Charles Triplett","contact":"Vicki Triplett","email":"triplettv88@gmail.com","soldby_rep":"Trevor Dey","first_dt":20260506,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001YpiVzYAJ","company":"Moving On Arkansas","contact":"Wendy Hudgeons","email":"wendy@movingoninar.com","soldby_rep":"Dalton Schmitt","first_dt":20260508,"billed_cents":14500,"bad_debt":false},
+    {"customer_id":"001PP00001ZPzLOYA1","company":"Wellbrook Estates & Delivered Keepsakes","contact":"Doug Seiber","email":"airviewspilot@gmail.com","soldby_rep":"Evan Connell","first_dt":20260504,"billed_cents":10379,"bad_debt":false},
+    {"customer_id":"001PP00001ZBy4FYAT","company":"Luxury For All LLC","contact":"Marie Paraison","email":"luxurforall@gmail.com","soldby_rep":"Jenny Tran","first_dt":20260508,"billed_cents":10332,"bad_debt":false},
+    {"customer_id":"001PP00001aNjdYYAS","company":"Vintage Traveler Estate Sales","contact":"Erika Wainman","email":"vintagetravelfinds@gmail.com","soldby_rep":"Evan Connell","first_dt":20260508,"billed_cents":10175,"bad_debt":false},
+    {"customer_id":"001PP00001ZmqhCYAR","company":"UMCetx Liquidations","contact":"Brenda Dronkers","email":"lonestaron@gmail.com","soldby_rep":"Evan Connell","first_dt":20260505,"billed_cents":10127,"bad_debt":false},
+    {"customer_id":"001PP00001Zy1ZoYAJ","company":"D&A Online Auctions & Estate Yard Sales","contact":"Doug Weicht","email":"dandaauctions@gmail.com","soldby_rep":"Evan Connell","first_dt":20260505,"billed_cents":10070,"bad_debt":false},
+    {"customer_id":"001PP00001ZyWBhYAN","company":"Orbital Asset Group LLC","contact":"David Kots","email":"info@orbitalasset.com","soldby_rep":"Ramsey Nitzel","first_dt":20260505,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001aAXu2YAG","company":"Heritage Market of Amelia","contact":"Brittany Barnett","email":"brittorell4@gmail.com","soldby_rep":"Ramsey Nitzel","first_dt":20260506,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001Y3sXeYAJ","company":"M&A Treasure Valley Finds","contact":"Alyssa Mendel","email":"alyssadmendel@gmail.com","soldby_rep":"Ian Wilshusen","first_dt":20260505,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001Zpq1XYAR","company":"Deluxe Home Source","contact":"Luis Veras","email":"info@deluxehomesource.com","soldby_rep":"Ryan Schommer","first_dt":20260505,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001ZyNTJYA3","company":"Above Board Auctions","contact":"Joshua Sutherland","email":"aboveboardauctioncompany@gmail.com","soldby_rep":"Brittany Mosier","first_dt":20260506,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001ZyZPeYAN","company":"Warrior's Hoof Haven","contact":"Dalton Schmit","email":"warriorshoofhaven@yahoo.com","soldby_rep":"Dalton Schmitt","first_dt":20260505,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001ZNaSmYAL","company":"Luxe Auction House LLC","contact":"Christopher Molloy","email":"cmolloy71@gmail.com","soldby_rep":"Evan Connell","first_dt":20260504,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001Ypm4zYAB","company":"Lamar Trading Co","contact":"Lazare Wouassom","email":"lwouassom@lamartradingco.com","soldby_rep":"Ryan Schommer","first_dt":20260507,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001Zmp5yYAB","company":"J Dawgs Junk Online Auctions","contact":"Jodi Lemmert","email":"jdawgsjunkonlineauctions@gmail.com","soldby_rep":"Trevor Dey","first_dt":20260505,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001YoF0oYAF","company":"Timbeaus","contact":"Tim James","email":"timbeaus128@yahoo.com","soldby_rep":"Ian Wilshusen","first_dt":20260505,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001WLi38YAD","company":"Lazy Daisy Auctions","contact":"David Smiertka","email":"hello@lazydaisyauctions.com","soldby_rep":"Ramsey Nitzel","first_dt":20260508,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001WMBgDYAX","company":"Aurora Estate and Auction Company","contact":"Kathy Calloway","email":"kycalloway@yahoo.com","soldby_rep":"Ian Wilshusen","first_dt":20260507,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001Y2zpiYAB","company":"Wilmot Heritage Antiques Gifts","contact":"Ryan Quinn","email":"indubitablyvintage@gmail.com","soldby_rep":"Ian Wilshusen","first_dt":20260504,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001ZOmDOYA1","company":"Foster Company LLC","contact":"Chris Foster","email":"chris@fosterappraisal.com","soldby_rep":"Evan Connell","first_dt":20260504,"billed_cents":9500,"bad_debt":false},
+    {"customer_id":"001PP00001aMX4xYAG","company":"Thickson Sales","contact":"Frank Chiappetta","email":"thicksonsales@gmail.com","soldby_rep":"Ryan Schommer","first_dt":20260508,"billed_cents":9500,"bad_debt":false}
+  ]
+}

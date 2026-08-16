@@ -1,0 +1,1348 @@
+{
+  "generatedAt": "2026-08-06T17:33:33.576Z",
+  "sourceRoot": "C:\\Users\\NathanStack\\OneDrive - 402 Ventures\\Desktop\\StackAI_One_Drive\\Executive Agent\\payments-reporting\\Volume",
+  "rows": [
+    {
+      "year": 2024,
+      "month": "April",
+      "yearMonth": "2024-04",
+      "provider": "activemids",
+      "volume": 18306534.749999944,
+      "sourceFile": "402Ventures_AprActiveMIDs_20240507.xlsx",
+      "sourceSheet": "April2024",
+      "parseReason": "sum-column:1605-rows"
+    },
+    {
+      "year": 2024,
+      "month": "April",
+      "yearMonth": "2024-04",
+      "provider": "translink",
+      "volume": 6022590.689999999,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for April  2024 (1).xlsx",
+      "sourceSheet": "402 Ventures Commission - April",
+      "parseReason": "sum-column:55-rows"
+    },
+    {
+      "year": 2024,
+      "month": "August",
+      "yearMonth": "2024-08",
+      "provider": "activemids",
+      "volume": 21900311.559999995,
+      "sourceFile": "402Ventures_AugActiveMIDs_20240905.xlsx",
+      "sourceSheet": "August2024",
+      "parseReason": "sum-column:1872-rows"
+    },
+    {
+      "year": 2024,
+      "month": "August",
+      "yearMonth": "2024-08",
+      "provider": "translink",
+      "volume": 5674003.240000001,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for August 20242.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:66-rows"
+    },
+    {
+      "year": 2024,
+      "month": "December",
+      "yearMonth": "2024-12",
+      "provider": "unknown",
+      "volume": 29168671.819999985,
+      "sourceFile": "202412_GP Revenue.xlsx",
+      "sourceSheet": "SearchResult_2_14_2025",
+      "parseReason": "sum-column:2302-rows"
+    },
+    {
+      "year": 2024,
+      "month": "December",
+      "yearMonth": "2024-12",
+      "provider": "activemids",
+      "volume": 23131724.499999996,
+      "sourceFile": "402Ventures_DecActiveMIDs_20250107.xlsx",
+      "sourceSheet": "December2024",
+      "parseReason": "sum-column:2105-rows"
+    },
+    {
+      "year": 2024,
+      "month": "December",
+      "yearMonth": "2024-12",
+      "provider": "translink",
+      "volume": 5117628.5,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for December 2024.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:78-rows"
+    },
+    {
+      "year": 2024,
+      "month": "February",
+      "yearMonth": "2024-02",
+      "provider": "activemids",
+      "volume": 18847143.590000015,
+      "sourceFile": "402Ventures_FebActiveMIDs_20240306.xlsx",
+      "sourceSheet": "February2024",
+      "parseReason": "sum-column:1480-rows"
+    },
+    {
+      "year": 2024,
+      "month": "February",
+      "yearMonth": "2024-02",
+      "provider": "translink",
+      "volume": 3743290.04,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for February 2024.xlsx",
+      "sourceSheet": "February - Processing Volume",
+      "parseReason": "sum-column:28-rows"
+    },
+    {
+      "year": 2024,
+      "month": "July",
+      "yearMonth": "2024-07",
+      "provider": "activemids",
+      "volume": 20678134.919999972,
+      "sourceFile": "402Ventures_JulyActiveMIDs_20240805.xlsx",
+      "sourceSheet": "July2024",
+      "parseReason": "sum-column:1805-rows"
+    },
+    {
+      "year": 2024,
+      "month": "July",
+      "yearMonth": "2024-07",
+      "provider": "translink",
+      "volume": 2297836.1299999994,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for July 2024 (1).xlsx",
+      "sourceSheet": "402 Ventures Commission - May",
+      "parseReason": "sum-column:61-rows"
+    },
+    {
+      "year": 2024,
+      "month": "June",
+      "yearMonth": "2024-06",
+      "provider": "activemids",
+      "volume": 20581376.49000002,
+      "sourceFile": "402Ventures_JuneActiveMIDs_20240709.xlsx",
+      "sourceSheet": "June2024",
+      "parseReason": "sum-column:1725-rows"
+    },
+    {
+      "year": 2024,
+      "month": "June",
+      "yearMonth": "2024-06",
+      "provider": "translink",
+      "volume": 5481361.369999999,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for June 2024.xlsx",
+      "sourceSheet": "402 Ventures Commission - May",
+      "parseReason": "sum-column:59-rows"
+    },
+    {
+      "year": 2024,
+      "month": "March",
+      "yearMonth": "2024-03",
+      "provider": "openedge",
+      "volume": 22658715.799999967,
+      "sourceFile": "2024_03_OpenEdge-Wells.xlsx",
+      "sourceSheet": "March2024",
+      "parseReason": "sum-column:1546-rows"
+    },
+    {
+      "year": 2024,
+      "month": "March",
+      "yearMonth": "2024-03",
+      "provider": "transfirst",
+      "volume": 3105917.6199999996,
+      "sourceFile": "2024_03_TransFirst.xlsx",
+      "sourceSheet": "March - Processing Volume",
+      "parseReason": "sum-column:50-rows"
+    },
+    {
+      "year": 2024,
+      "month": "May",
+      "yearMonth": "2024-05",
+      "provider": "activemids",
+      "volume": 23131320.84,
+      "sourceFile": "402Ventures_MayActiveMIDs_20240607.xlsx",
+      "sourceSheet": "May2024",
+      "parseReason": "sum-column:1684-rows"
+    },
+    {
+      "year": 2024,
+      "month": "May",
+      "yearMonth": "2024-05",
+      "provider": "translink",
+      "volume": 6661598.620000003,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for May  20242 (1)3.xlsx",
+      "sourceSheet": "402 Ventures Commission - May",
+      "parseReason": "sum-column:59-rows"
+    },
+    {
+      "year": 2024,
+      "month": "November",
+      "yearMonth": "2024-11",
+      "provider": "translink",
+      "volume": 4815207.86,
+      "sourceFile": "402 Venture - Translink Processing Volume for November 2024.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:75-rows"
+    },
+    {
+      "year": 2024,
+      "month": "November",
+      "yearMonth": "2024-11",
+      "provider": "activemids",
+      "volume": 23387397.340000026,
+      "sourceFile": "402Ventures_NovActiveMIDs_20241209.xlsx",
+      "sourceSheet": "November2024",
+      "parseReason": "sum-column:2052-rows"
+    },
+    {
+      "year": 2024,
+      "month": "October",
+      "yearMonth": "2024-10",
+      "provider": "unknown",
+      "volume": 7378488.820000001,
+      "sourceFile": "402 Ventures- October 2024 Volume3.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:74-rows"
+    },
+    {
+      "year": 2024,
+      "month": "October",
+      "yearMonth": "2024-10",
+      "provider": "activemids",
+      "volume": 23526956.779999986,
+      "sourceFile": "402Ventures_OctActiveMIDs_20241107.xlsx",
+      "sourceSheet": "October2024",
+      "parseReason": "sum-column:2005-rows"
+    },
+    {
+      "year": 2024,
+      "month": "October",
+      "yearMonth": "2024-10",
+      "provider": "unknown",
+      "volume": 56329525.45000001,
+      "sourceFile": "GP Monthly Comps October.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:4075-rows"
+    },
+    {
+      "year": 2024,
+      "month": "September",
+      "yearMonth": "2024-09",
+      "provider": "activemids",
+      "volume": 22019354.450000003,
+      "sourceFile": "402Ventures_SeptActiveMIDs_20241008.xlsx",
+      "sourceSheet": "September2024",
+      "parseReason": "sum-column:1927-rows"
+    },
+    {
+      "year": 2024,
+      "month": "September",
+      "yearMonth": "2024-09",
+      "provider": "translink",
+      "volume": 3404725.400000001,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for September 20242 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:69-rows"
+    },
+    {
+      "year": 2025,
+      "month": "April",
+      "yearMonth": "2025-04",
+      "provider": "translink",
+      "volume": 5520854.279999998,
+      "sourceFile": "HiBid - Translink Processing Volume for April 2025.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:103-rows"
+    },
+    {
+      "year": 2025,
+      "month": "April",
+      "yearMonth": "2025-04",
+      "provider": "activemids",
+      "volume": 29997146.96999999,
+      "sourceFile": "HiBid AprilActiveMIDs_20250506.xlsx",
+      "sourceSheet": "April2025",
+      "parseReason": "sum-column:2389-rows"
+    },
+    {
+      "year": 2025,
+      "month": "August",
+      "yearMonth": "2025-08",
+      "provider": "translink",
+      "volume": 5546250.810000001,
+      "sourceFile": "HiBid - Translink Processing Volume for August 2025-1 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:123-rows"
+    },
+    {
+      "year": 2025,
+      "month": "August",
+      "yearMonth": "2025-08",
+      "provider": "activemids",
+      "volume": 29875302.81000001,
+      "sourceFile": "HiBid_AugActiveMIDs_20250905.xlsx",
+      "sourceSheet": "August2025",
+      "parseReason": "sum-column:2628-rows"
+    },
+    {
+      "year": 2025,
+      "month": "December",
+      "yearMonth": "2025-12",
+      "provider": "translink",
+      "volume": 5898851.51,
+      "sourceFile": "HiBid - Translink Processing Volume for December 2025 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:126-rows"
+    },
+    {
+      "year": 2025,
+      "month": "December",
+      "yearMonth": "2025-12",
+      "provider": "activemids",
+      "volume": 30694431.159999978,
+      "sourceFile": "HiBid_DecActiveMIDs_20260106.xlsx",
+      "sourceSheet": "December 2025",
+      "parseReason": "sum-column:2864-rows"
+    },
+    {
+      "year": 2025,
+      "month": "February",
+      "yearMonth": "2025-02",
+      "provider": "activemids",
+      "volume": 25228987.399999987,
+      "sourceFile": "402Ventures_FebActiveMIDs_20250307.xlsx",
+      "sourceSheet": "February2025",
+      "parseReason": "sum-column:2217-rows"
+    },
+    {
+      "year": 2025,
+      "month": "February",
+      "yearMonth": "2025-02",
+      "provider": "translink",
+      "volume": 4959103.84,
+      "sourceFile": "HiBid (402 Ventures)- Translink Processing Volume for February 2025- New.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:92-rows"
+    },
+    {
+      "year": 2025,
+      "month": "January",
+      "yearMonth": "2025-01",
+      "provider": "activemids",
+      "volume": 24154058.069999985,
+      "sourceFile": "402Ventures_JanActiveMIDs_20250207.xlsx",
+      "sourceSheet": "January2025",
+      "parseReason": "sum-column:2154-rows"
+    },
+    {
+      "year": 2025,
+      "month": "January",
+      "yearMonth": "2025-01",
+      "provider": "translink",
+      "volume": 2220208.26,
+      "sourceFile": "Sandhills -  402 Venture - Translink Processing Volume for January 2025 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:80-rows"
+    },
+    {
+      "year": 2025,
+      "month": "July",
+      "yearMonth": "2025-07",
+      "provider": "translink",
+      "volume": 3464898.599999999,
+      "sourceFile": "HiBid - Translink Processing Volume for July 2025 w city and sales volume.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:119-rows"
+    },
+    {
+      "year": 2025,
+      "month": "July",
+      "yearMonth": "2025-07",
+      "provider": "activemids",
+      "volume": 28719685.759999983,
+      "sourceFile": "HiBid_JulyActiveMIDs_20250807.xlsx",
+      "sourceSheet": "July2025",
+      "parseReason": "sum-column:2577-rows"
+    },
+    {
+      "year": 2025,
+      "month": "June",
+      "yearMonth": "2025-06",
+      "provider": "translink",
+      "volume": 5350015.239999999,
+      "sourceFile": "HiBid - Translink Processing Volume for June 2025 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:114-rows"
+    },
+    {
+      "year": 2025,
+      "month": "June",
+      "yearMonth": "2025-06",
+      "provider": "activemids",
+      "volume": 28682699.909999993,
+      "sourceFile": "HiBid_JuneActiveMIDs_20250708.xlsx",
+      "sourceSheet": "June2025",
+      "parseReason": "sum-column:2498-rows"
+    },
+    {
+      "year": 2025,
+      "month": "March",
+      "yearMonth": "2025-03",
+      "provider": "activemids",
+      "volume": 30072002.259999994,
+      "sourceFile": "402Ventures_MarActiveMIDs_20250408.xlsx",
+      "sourceSheet": "March2025",
+      "parseReason": "sum-column:2317-rows"
+    },
+    {
+      "year": 2025,
+      "month": "March",
+      "yearMonth": "2025-03",
+      "provider": "translink",
+      "volume": 3490411.1799999997,
+      "sourceFile": "HiBid (402 Ventures)- Translink Processing Volume for March 2025 (2).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:99-rows"
+    },
+    {
+      "year": 2025,
+      "month": "March",
+      "yearMonth": "2025-03",
+      "provider": "unknown",
+      "volume": 33545426.89,
+      "sourceFile": "SearchResult_5_4_2025.xlsx",
+      "sourceSheet": "SearchResult_5_4_2025",
+      "parseReason": "sum-column:2323-rows"
+    },
+    {
+      "year": 2025,
+      "month": "May",
+      "yearMonth": "2025-05",
+      "provider": "translink",
+      "volume": 4504897.17,
+      "sourceFile": "HiBid - Translink Processing Volume for May 2025 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:109-rows"
+    },
+    {
+      "year": 2025,
+      "month": "May",
+      "yearMonth": "2025-05",
+      "provider": "activemids",
+      "volume": 30993325.47999999,
+      "sourceFile": "HiBid_MayActiveMIDs_20250606.xlsx",
+      "sourceSheet": "May2025",
+      "parseReason": "sum-column:2430-rows"
+    },
+    {
+      "year": 2025,
+      "month": "November",
+      "yearMonth": "2025-11",
+      "provider": "translink",
+      "volume": 5202071.490000002,
+      "sourceFile": "HiBid - Translink Processing Volume for November 2025 (003).xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:126-rows"
+    },
+    {
+      "year": 2025,
+      "month": "November",
+      "yearMonth": "2025-11",
+      "provider": "activemids",
+      "volume": 31686503.32999997,
+      "sourceFile": "HiBid_NovActiveMIDs_20251205.xlsx",
+      "sourceSheet": "November 2025",
+      "parseReason": "sum-column:2820-rows"
+    },
+    {
+      "year": 2025,
+      "month": "October",
+      "yearMonth": "2025-10",
+      "provider": "translink",
+      "volume": 6213255.780000002,
+      "sourceFile": "HiBid - Translink Processing Volume for October 2025.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:124-rows"
+    },
+    {
+      "year": 2025,
+      "month": "October",
+      "yearMonth": "2025-10",
+      "provider": "activemids",
+      "volume": 32669681.140000023,
+      "sourceFile": "HiBid_OctActiveMIDs_20251104.xlsx",
+      "sourceSheet": "October 2025",
+      "parseReason": "sum-column:2756-rows"
+    },
+    {
+      "year": 2025,
+      "month": "September",
+      "yearMonth": "2025-09",
+      "provider": "translink",
+      "volume": 3641014.3,
+      "sourceFile": "HiBid - Translink Processing Volume for September 2025 (2).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:124-rows"
+    },
+    {
+      "year": 2025,
+      "month": "September",
+      "yearMonth": "2025-09",
+      "provider": "activemids",
+      "volume": 32373282.62,
+      "sourceFile": "HiBid_SeptActiveMIDs_20251007.xlsx",
+      "sourceSheet": "September2025",
+      "parseReason": "sum-column:2695-rows"
+    },
+    {
+      "year": 2026,
+      "month": "April",
+      "yearMonth": "2026-04",
+      "provider": "translink",
+      "volume": 6033092.4399999995,
+      "sourceFile": "HiBid - Translink Processing Volume for April 2026 -New.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:127-rows"
+    },
+    {
+      "year": 2026,
+      "month": "April",
+      "yearMonth": "2026-04",
+      "provider": "activemids",
+      "volume": 34825582.66,
+      "sourceFile": "HiBid_AprActiveMIDs_20260506.xlsx",
+      "sourceSheet": "April 2026",
+      "parseReason": "sum-column:3190-rows"
+    },
+    {
+      "year": 2026,
+      "month": "February",
+      "yearMonth": "2026-02",
+      "provider": "translink",
+      "volume": 5246592.160000002,
+      "sourceFile": "HiBid - Translink Processing Volume for February 2026 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:127-rows"
+    },
+    {
+      "year": 2026,
+      "month": "February",
+      "yearMonth": "2026-02",
+      "provider": "activemids",
+      "volume": 30776076.58999999,
+      "sourceFile": "HiBid_FebActiveMIDs_20260306.xlsx",
+      "sourceSheet": "February 2026",
+      "parseReason": "sum-column:3020-rows"
+    },
+    {
+      "year": 2026,
+      "month": "January",
+      "yearMonth": "2026-01",
+      "provider": "translink",
+      "volume": 3079557.589999999,
+      "sourceFile": "HiBid - Translink Processing Volume for January 2026 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:127-rows"
+    },
+    {
+      "year": 2026,
+      "month": "January",
+      "yearMonth": "2026-01",
+      "provider": "activemids",
+      "volume": 30995801.960000012,
+      "sourceFile": "HiBid_JanActiveMIDs_20260204.xlsx",
+      "sourceSheet": "January 2026",
+      "parseReason": "sum-column:2948-rows"
+    },
+    {
+      "year": 2026,
+      "month": "July",
+      "yearMonth": "2026-07",
+      "provider": "translink",
+      "volume": 3743780.149999999,
+      "sourceFile": "HiBid - Translink Processing Volume for July 2026 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:125-rows"
+    },
+    {
+      "year": 2026,
+      "month": "July",
+      "yearMonth": "2026-07",
+      "provider": "activemids",
+      "volume": 36065237.87999999,
+      "sourceFile": "HiBid_JulyActiveMIDs_20260806.xlsx",
+      "sourceSheet": "July 2026",
+      "parseReason": "sum-column:3351-rows"
+    },
+    {
+      "year": 2026,
+      "month": "June",
+      "yearMonth": "2026-06",
+      "provider": "translink",
+      "volume": 5682143.230000003,
+      "sourceFile": "HiBid - Translink Processing Volume for June 2026 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:125-rows"
+    },
+    {
+      "year": 2026,
+      "month": "June",
+      "yearMonth": "2026-06",
+      "provider": "activemids",
+      "volume": 36176935.240000024,
+      "sourceFile": "HiBid_JuneActiveMIDs_20260707 (2).xlsx",
+      "sourceSheet": "June 2026",
+      "parseReason": "sum-column:3298-rows"
+    },
+    {
+      "year": 2026,
+      "month": "March",
+      "yearMonth": "2026-03",
+      "provider": "translink",
+      "volume": 4586391.29,
+      "sourceFile": "HiBid - Translink Processing Volume for March 2026 (1).xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:126-rows"
+    },
+    {
+      "year": 2026,
+      "month": "March",
+      "yearMonth": "2026-03",
+      "provider": "activemids",
+      "volume": 38090216.03,
+      "sourceFile": "HiBid_MarActiveMIDs_20260406.xlsx",
+      "sourceSheet": "March 2026",
+      "parseReason": "sum-column:3112-rows"
+    },
+    {
+      "year": 2026,
+      "month": "May",
+      "yearMonth": "2026-05",
+      "provider": "translink",
+      "volume": 5771290.630000001,
+      "sourceFile": "HiBid - Translink Processing Volume for May 2026- New.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:126-rows"
+    },
+    {
+      "year": 2026,
+      "month": "May",
+      "yearMonth": "2026-05",
+      "provider": "activemids",
+      "volume": 38095056.48000005,
+      "sourceFile": "HiBid_MayActiveMIDs_20260604.xlsx",
+      "sourceSheet": "May 2026",
+      "parseReason": "sum-column:3245-rows"
+    }
+  ],
+  "combinedByMonth": [
+    {
+      "year": 2024,
+      "month": "August",
+      "yearMonth": "2024-08",
+      "totalVolumeWithHiBidMid": 27574314.799999997,
+      "hibidMidVolume": 0,
+      "totalVolumeWithoutHiBidMid": 27574314.799999997,
+      "sourceFile": "August Combined Volume.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:1938-rows"
+    },
+    {
+      "year": 2024,
+      "month": "December",
+      "yearMonth": "2024-12",
+      "totalVolumeWithHiBidMid": 28249352.999999974,
+      "hibidMidVolume": 3233489.77,
+      "totalVolumeWithoutHiBidMid": 25015863.229999974,
+      "sourceFile": "December Combined Volume.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2183-rows"
+    },
+    {
+      "year": 2024,
+      "month": "November",
+      "yearMonth": "2024-11",
+      "totalVolumeWithHiBidMid": 28202605.200000003,
+      "hibidMidVolume": 3432751.53,
+      "totalVolumeWithoutHiBidMid": 24769853.67,
+      "sourceFile": "November Combined Volume.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2127-rows"
+    },
+    {
+      "year": 2024,
+      "month": "October",
+      "yearMonth": "2024-10",
+      "totalVolumeWithHiBidMid": 30905445.60000002,
+      "hibidMidVolume": 3684352.69,
+      "totalVolumeWithoutHiBidMid": 27221092.91000002,
+      "sourceFile": "October Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2079-rows"
+    },
+    {
+      "year": 2024,
+      "month": "September",
+      "yearMonth": "2024-09",
+      "totalVolumeWithHiBidMid": 25424079.850000016,
+      "hibidMidVolume": 3362781.16,
+      "totalVolumeWithoutHiBidMid": 22061298.690000016,
+      "sourceFile": "September Combined Volume.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:1996-rows"
+    },
+    {
+      "year": 2025,
+      "month": "April",
+      "yearMonth": "2025-04",
+      "totalVolumeWithHiBidMid": 35518001.249999955,
+      "hibidMidVolume": 3627004.11,
+      "totalVolumeWithoutHiBidMid": 31890997.139999956,
+      "sourceFile": "April 2025 Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2492-rows"
+    },
+    {
+      "year": 2025,
+      "month": "August",
+      "yearMonth": "2025-08",
+      "totalVolumeWithHiBidMid": 35421553.62000002,
+      "hibidMidVolume": 3483168.18,
+      "totalVolumeWithoutHiBidMid": 31938385.44000002,
+      "sourceFile": "August Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2751-rows"
+    },
+    {
+      "year": 2025,
+      "month": "December",
+      "yearMonth": "2025-12",
+      "totalVolumeWithHiBidMid": 36593282.669999935,
+      "hibidMidVolume": 3430065.14,
+      "totalVolumeWithoutHiBidMid": 33163217.529999934,
+      "sourceFile": "December Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2990-rows"
+    },
+    {
+      "year": 2025,
+      "month": "February",
+      "yearMonth": "2025-02",
+      "totalVolumeWithHiBidMid": 30188091.23999998,
+      "hibidMidVolume": 2870884.13,
+      "totalVolumeWithoutHiBidMid": 27317207.10999998,
+      "sourceFile": "Combined.xlsx",
+      "sourceSheet": "Monthly Processing Volume",
+      "parseReason": "sum-column:2309-rows"
+    },
+    {
+      "year": 2025,
+      "month": "January",
+      "yearMonth": "2025-01",
+      "totalVolumeWithHiBidMid": 26374266.33000002,
+      "hibidMidVolume": 2731638.16,
+      "totalVolumeWithoutHiBidMid": 23642628.17000002,
+      "sourceFile": "202501_GP Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2234-rows"
+    },
+    {
+      "year": 2025,
+      "month": "July",
+      "yearMonth": "2025-07",
+      "totalVolumeWithHiBidMid": 32184584.35999999,
+      "hibidMidVolume": 3634402.86,
+      "totalVolumeWithoutHiBidMid": 28550181.49999999,
+      "sourceFile": "July Combined Volume.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2696-rows"
+    },
+    {
+      "year": 2025,
+      "month": "June",
+      "yearMonth": "2025-06",
+      "totalVolumeWithHiBidMid": 34032715.14999996,
+      "hibidMidVolume": 3578636.26,
+      "totalVolumeWithoutHiBidMid": 30454078.889999963,
+      "sourceFile": "June Combined Volume.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2612-rows"
+    },
+    {
+      "year": 2025,
+      "month": "March",
+      "yearMonth": "2025-03",
+      "totalVolumeWithHiBidMid": 33562413.44000004,
+      "hibidMidVolume": 3093402.39,
+      "totalVolumeWithoutHiBidMid": 30469011.05000004,
+      "sourceFile": "March 2025 Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2416-rows"
+    },
+    {
+      "year": 2025,
+      "month": "May",
+      "yearMonth": "2025-05",
+      "totalVolumeWithHiBidMid": 35498222.650000006,
+      "hibidMidVolume": 3971862.75,
+      "totalVolumeWithoutHiBidMid": 31526359.900000006,
+      "sourceFile": "May Combined Volume.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2539-rows"
+    },
+    {
+      "year": 2025,
+      "month": "November",
+      "yearMonth": "2025-11",
+      "totalVolumeWithHiBidMid": 36888574.81999998,
+      "hibidMidVolume": 3793600.48,
+      "totalVolumeWithoutHiBidMid": 33094974.339999977,
+      "sourceFile": "November Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2946-rows"
+    },
+    {
+      "year": 2025,
+      "month": "October",
+      "yearMonth": "2025-10",
+      "totalVolumeWithHiBidMid": 38882936.92,
+      "hibidMidVolume": 3665770.65,
+      "totalVolumeWithoutHiBidMid": 35217166.27,
+      "sourceFile": "October Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2880-rows"
+    },
+    {
+      "year": 2025,
+      "month": "September",
+      "yearMonth": "2025-09",
+      "totalVolumeWithHiBidMid": 36014296.92000015,
+      "hibidMidVolume": 3588784.58,
+      "totalVolumeWithoutHiBidMid": 32425512.340000153,
+      "sourceFile": "September Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:2819-rows"
+    },
+    {
+      "year": 2026,
+      "month": "April",
+      "yearMonth": "2026-04",
+      "totalVolumeWithHiBidMid": 40858675.10000007,
+      "hibidMidVolume": 3751643.62,
+      "totalVolumeWithoutHiBidMid": 37107031.48000007,
+      "sourceFile": "April Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:3316-rows"
+    },
+    {
+      "year": 2026,
+      "month": "February",
+      "yearMonth": "2026-02",
+      "totalVolumeWithHiBidMid": 36022668.750000045,
+      "hibidMidVolume": 3134566.41,
+      "totalVolumeWithoutHiBidMid": 32888102.340000045,
+      "sourceFile": "February Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:3147-rows"
+    },
+    {
+      "year": 2026,
+      "month": "January",
+      "yearMonth": "2026-01",
+      "totalVolumeWithHiBidMid": 34075359.55000005,
+      "hibidMidVolume": 3072873.22,
+      "totalVolumeWithoutHiBidMid": 31002486.33000005,
+      "sourceFile": "January Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:3075-rows"
+    },
+    {
+      "year": 2026,
+      "month": "July",
+      "yearMonth": "2026-07",
+      "totalVolumeWithHiBidMid": 39809018.02999999,
+      "hibidMidVolume": 4106440.22,
+      "totalVolumeWithoutHiBidMid": 35702577.80999999,
+      "sourceFile": "July Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:3476-rows"
+    },
+    {
+      "year": 2026,
+      "month": "June",
+      "yearMonth": "2026-06",
+      "totalVolumeWithHiBidMid": 41859078.470000036,
+      "hibidMidVolume": 4085972.36,
+      "totalVolumeWithoutHiBidMid": 37773106.11000004,
+      "sourceFile": "June Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:3423-rows"
+    },
+    {
+      "year": 2026,
+      "month": "May",
+      "yearMonth": "2026-05",
+      "totalVolumeWithHiBidMid": 43866347.110000014,
+      "hibidMidVolume": 4066005.08,
+      "totalVolumeWithoutHiBidMid": 39800342.030000016,
+      "sourceFile": "May Combined.xlsx",
+      "sourceSheet": "Sheet1",
+      "parseReason": "sum-column:3371-rows"
+    }
+  ],
+  "monthlyTotals": [
+    {
+      "yearMonth": "2024-02",
+      "totalVolume": 22590433.630000014
+    },
+    {
+      "yearMonth": "2024-03",
+      "totalVolume": 25764633.41999997
+    },
+    {
+      "yearMonth": "2024-04",
+      "totalVolume": 24329125.43999994
+    },
+    {
+      "yearMonth": "2024-05",
+      "totalVolume": 29792919.46
+    },
+    {
+      "yearMonth": "2024-06",
+      "totalVolume": 26062737.86000002
+    },
+    {
+      "yearMonth": "2024-07",
+      "totalVolume": 22975971.04999997
+    },
+    {
+      "yearMonth": "2024-08",
+      "totalVolume": 27574314.799999997
+    },
+    {
+      "yearMonth": "2024-09",
+      "totalVolume": 25424079.850000005
+    },
+    {
+      "yearMonth": "2024-10",
+      "totalVolume": 87234971.05
+    },
+    {
+      "yearMonth": "2024-11",
+      "totalVolume": 28202605.200000025
+    },
+    {
+      "yearMonth": "2024-12",
+      "totalVolume": 57418024.81999998
+    },
+    {
+      "yearMonth": "2025-01",
+      "totalVolume": 26374266.329999983
+    },
+    {
+      "yearMonth": "2025-02",
+      "totalVolume": 30188091.239999987
+    },
+    {
+      "yearMonth": "2025-03",
+      "totalVolume": 67107840.33
+    },
+    {
+      "yearMonth": "2025-04",
+      "totalVolume": 35518001.24999999
+    },
+    {
+      "yearMonth": "2025-05",
+      "totalVolume": 35498222.64999999
+    },
+    {
+      "yearMonth": "2025-06",
+      "totalVolume": 34032715.14999999
+    },
+    {
+      "yearMonth": "2025-07",
+      "totalVolume": 32184584.35999998
+    },
+    {
+      "yearMonth": "2025-08",
+      "totalVolume": 35421553.62000001
+    },
+    {
+      "yearMonth": "2025-09",
+      "totalVolume": 36014296.92
+    },
+    {
+      "yearMonth": "2025-10",
+      "totalVolume": 38882936.920000024
+    },
+    {
+      "yearMonth": "2025-11",
+      "totalVolume": 36888574.81999997
+    },
+    {
+      "yearMonth": "2025-12",
+      "totalVolume": 36593282.66999998
+    },
+    {
+      "yearMonth": "2026-01",
+      "totalVolume": 34075359.55000001
+    },
+    {
+      "yearMonth": "2026-02",
+      "totalVolume": 36022668.74999999
+    },
+    {
+      "yearMonth": "2026-03",
+      "totalVolume": 42676607.32
+    },
+    {
+      "yearMonth": "2026-04",
+      "totalVolume": 40858675.099999994
+    },
+    {
+      "yearMonth": "2026-05",
+      "totalVolume": 43866347.11000005
+    },
+    {
+      "yearMonth": "2026-06",
+      "totalVolume": 41859078.47000003
+    },
+    {
+      "yearMonth": "2026-07",
+      "totalVolume": 39809018.02999999
+    }
+  ],
+  "preferredMonthlyTotals": [
+    {
+      "yearMonth": "2024-02",
+      "totalVolume": 22590433.630000014,
+      "source": "providers"
+    },
+    {
+      "yearMonth": "2024-03",
+      "totalVolume": 25764633.41999997,
+      "source": "providers"
+    },
+    {
+      "yearMonth": "2024-04",
+      "totalVolume": 24329125.43999994,
+      "source": "providers"
+    },
+    {
+      "yearMonth": "2024-05",
+      "totalVolume": 29792919.46,
+      "source": "providers"
+    },
+    {
+      "yearMonth": "2024-06",
+      "totalVolume": 26062737.86000002,
+      "source": "providers"
+    },
+    {
+      "yearMonth": "2024-07",
+      "totalVolume": 22975971.04999997,
+      "source": "providers"
+    },
+    {
+      "yearMonth": "2024-08",
+      "totalVolume": 27574314.799999997,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2024-09",
+      "totalVolume": 25424079.850000016,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2024-10",
+      "totalVolume": 30905445.60000002,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2024-11",
+      "totalVolume": 28202605.200000003,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2024-12",
+      "totalVolume": 28249352.999999974,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-01",
+      "totalVolume": 26374266.33000002,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-02",
+      "totalVolume": 30188091.23999998,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-03",
+      "totalVolume": 33562413.44000004,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-04",
+      "totalVolume": 35518001.249999955,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-05",
+      "totalVolume": 35498222.650000006,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-06",
+      "totalVolume": 34032715.14999996,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-07",
+      "totalVolume": 32184584.35999999,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-08",
+      "totalVolume": 35421553.62000002,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-09",
+      "totalVolume": 36014296.92000015,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-10",
+      "totalVolume": 38882936.92,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-11",
+      "totalVolume": 36888574.81999998,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-12",
+      "totalVolume": 36593282.669999935,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-01",
+      "totalVolume": 34075359.55000005,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-02",
+      "totalVolume": 36022668.750000045,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-03",
+      "totalVolume": 42676607.32,
+      "source": "providers"
+    },
+    {
+      "yearMonth": "2026-04",
+      "totalVolume": 40858675.10000007,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-05",
+      "totalVolume": 43866347.110000014,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-06",
+      "totalVolume": 41859078.470000036,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-07",
+      "totalVolume": 39809018.02999999,
+      "source": "combined"
+    }
+  ],
+  "preferredMonthlyTotalsExHiBidMid": [
+    {
+      "yearMonth": "2024-02",
+      "totalVolumeWithoutHiBidMid": null,
+      "hibidMidVolume": null,
+      "source": "missing-combined"
+    },
+    {
+      "yearMonth": "2024-03",
+      "totalVolumeWithoutHiBidMid": null,
+      "hibidMidVolume": null,
+      "source": "missing-combined"
+    },
+    {
+      "yearMonth": "2024-04",
+      "totalVolumeWithoutHiBidMid": null,
+      "hibidMidVolume": null,
+      "source": "missing-combined"
+    },
+    {
+      "yearMonth": "2024-05",
+      "totalVolumeWithoutHiBidMid": null,
+      "hibidMidVolume": null,
+      "source": "missing-combined"
+    },
+    {
+      "yearMonth": "2024-06",
+      "totalVolumeWithoutHiBidMid": null,
+      "hibidMidVolume": null,
+      "source": "missing-combined"
+    },
+    {
+      "yearMonth": "2024-07",
+      "totalVolumeWithoutHiBidMid": null,
+      "hibidMidVolume": null,
+      "source": "missing-combined"
+    },
+    {
+      "yearMonth": "2024-08",
+      "totalVolumeWithoutHiBidMid": 27574314.799999997,
+      "hibidMidVolume": 0,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2024-09",
+      "totalVolumeWithoutHiBidMid": 22061298.690000016,
+      "hibidMidVolume": 3362781.16,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2024-10",
+      "totalVolumeWithoutHiBidMid": 27221092.91000002,
+      "hibidMidVolume": 3684352.69,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2024-11",
+      "totalVolumeWithoutHiBidMid": 24769853.67,
+      "hibidMidVolume": 3432751.53,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2024-12",
+      "totalVolumeWithoutHiBidMid": 25015863.229999974,
+      "hibidMidVolume": 3233489.77,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-01",
+      "totalVolumeWithoutHiBidMid": 23642628.17000002,
+      "hibidMidVolume": 2731638.16,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-02",
+      "totalVolumeWithoutHiBidMid": 27317207.10999998,
+      "hibidMidVolume": 2870884.13,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-03",
+      "totalVolumeWithoutHiBidMid": 30469011.05000004,
+      "hibidMidVolume": 3093402.39,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-04",
+      "totalVolumeWithoutHiBidMid": 31890997.139999956,
+      "hibidMidVolume": 3627004.11,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-05",
+      "totalVolumeWithoutHiBidMid": 31526359.900000006,
+      "hibidMidVolume": 3971862.75,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-06",
+      "totalVolumeWithoutHiBidMid": 30454078.889999963,
+      "hibidMidVolume": 3578636.26,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-07",
+      "totalVolumeWithoutHiBidMid": 28550181.49999999,
+      "hibidMidVolume": 3634402.86,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-08",
+      "totalVolumeWithoutHiBidMid": 31938385.44000002,
+      "hibidMidVolume": 3483168.18,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-09",
+      "totalVolumeWithoutHiBidMid": 32425512.340000153,
+      "hibidMidVolume": 3588784.58,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-10",
+      "totalVolumeWithoutHiBidMid": 35217166.27,
+      "hibidMidVolume": 3665770.65,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-11",
+      "totalVolumeWithoutHiBidMid": 33094974.339999977,
+      "hibidMidVolume": 3793600.48,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2025-12",
+      "totalVolumeWithoutHiBidMid": 33163217.529999934,
+      "hibidMidVolume": 3430065.14,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-01",
+      "totalVolumeWithoutHiBidMid": 31002486.33000005,
+      "hibidMidVolume": 3072873.22,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-02",
+      "totalVolumeWithoutHiBidMid": 32888102.340000045,
+      "hibidMidVolume": 3134566.41,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-03",
+      "totalVolumeWithoutHiBidMid": null,
+      "hibidMidVolume": null,
+      "source": "missing-combined"
+    },
+    {
+      "yearMonth": "2026-04",
+      "totalVolumeWithoutHiBidMid": 37107031.48000007,
+      "hibidMidVolume": 3751643.62,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-05",
+      "totalVolumeWithoutHiBidMid": 39800342.030000016,
+      "hibidMidVolume": 4066005.08,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-06",
+      "totalVolumeWithoutHiBidMid": 37773106.11000004,
+      "hibidMidVolume": 4085972.36,
+      "source": "combined"
+    },
+    {
+      "yearMonth": "2026-07",
+      "totalVolumeWithoutHiBidMid": 35702577.80999999,
+      "hibidMidVolume": 4106440.22,
+      "source": "combined"
+    }
+  ],
+  "warnings": []
+}

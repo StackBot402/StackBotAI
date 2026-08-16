@@ -1,0 +1,23 @@
+# Single source of truth: Chargebee plan codes / identifiers that count as MARKETPLACE billing
+# (excludes Auction Flex and other non-marketplace products).
+#
+# BLOCKER — confirm with Chargebee admin before production runs:
+#   - Enumerate all live plan codes / addons that represent marketplace subscription lines.
+#   - Optionally map line-item product IDs if you key off catalog IDs instead of plan codes.
+#
+# Downstream code MUST load this file and MUST NOT duplicate marketplace membership logic elsewhere.
+
+version: 1
+site: "https://hibid.chargebee.com"
+
+# Plan codes (Chargebee `plan_id` / plan code string as returned by API).
+plan_codes: []
+
+# Optional: product IDs or price IDs if you filter at line-item level.
+product_ids: []
+price_ids: []
+
+notes: |
+  Replace empty lists after admin sign-off. Until then, connectors should refuse
+  to pull production marketplace subscriptions unless CHURN_REPORT_ALLOW_EMPTY_PLAN_LIST=1
+  is set for explicit dry-run development.

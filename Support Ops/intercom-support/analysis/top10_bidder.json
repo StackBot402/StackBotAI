@@ -1,0 +1,170 @@
+{
+  "category": "bidder",
+  "corpus_size": 7080,
+  "chunks_synthesized": 5,
+  "top_themes": [
+    {
+      "rank": 1,
+      "label": "Credit card declined / payment method won't save at registration",
+      "description": "Bidders are blocked at the auction registration step with errors like 'card declined', 'failed to save card info', 'could not verify your payment method', or 'card expires before auction ends', despite holding a valid card. Often tied to billing-address mismatches, expired cards, browser issues, or auctioneer card-type restrictions.",
+      "total_count": 830,
+      "approx_percent": 11.7,
+      "sample_ids": ["24070408-1769041895935", "26740730-1771633881752", "19057157-1766974211295", "29957645-1774729871902", "17761403-1766973276143", "25901432-1770856273742"],
+      "resolutions": [
+        "Ask for the exact error message and verify the billing address matches the bank's records exactly (no PO box, spelled-out street, correct postal-code format)",
+        "Have the bidder add the card directly via hibid.com > Account > Payment Methods (not through the auctioneer's registration portal), entering a 4-digit expiration year",
+        "Recommend switching to Microsoft Edge or Google Chrome (avoid Safari/Firefox/DuckDuckGo), clearing cache/cookies, and disabling VPN/antivirus",
+        "Instruct the bidder to delete the old/expired card entirely and re-add the new one (editing the saved card is not allowed)",
+        "If a specific card type is rejected, explain the auctioneer chooses accepted brands and have the bidder try a different card or pay the auctioneer directly",
+        "Advise calling the bank to clear any fraud block, and warn that prepaid cards are typically not accepted",
+        "Unsuspend the account on the agent side if too many failed card-add attempts auto-locked it"
+      ]
+    },
+    {
+      "rank": 2,
+      "label": "Won item not received / non-responsive auctioneer (non-delivery)",
+      "description": "Bidder won and paid for items weeks or months ago but has never received them, and the auction company has stopped responding to calls and emails. Caller wants either delivery, a refund, or escalation against the seller.",
+      "total_count": 780,
+      "approx_percent": 11.0,
+      "sample_ids": ["22926793-1767889879644", "21524544-1766989503005", "22437557-1767385867646", "24906190-1769905877863", "18226637-1766973619993", "30988483-1775680289927"],
+      "resolutions": [
+        "Walk the bidder through filing a Purchase Concern ticket at help.hibid.com via the chat-bubble icon (bottom-right), selecting 'Purchase Concern'",
+        "Explain the escalation team will contact the auctioneer on the bidder's behalf and set expectation of ~5 business days for a response",
+        "Look up the auction company in HiBid's directory and provide the phone number and email so the bidder can attempt direct contact first",
+        "Confirm the bidder has been charged, capture the auction company name, and note the ticket so a manager can follow up via email",
+        "Advise contacting the credit-card company or bank to dispute the charge / file a chargeback if the auctioneer remains unresponsive",
+        "Suggest BBB or Google reviews as a last-resort pressure tactic and warn that HiBid cannot act on purchases older than 90 days"
+      ]
+    },
+    {
+      "rank": 3,
+      "label": "Login / password reset / account locked",
+      "description": "Bidder cannot sign in to HiBid: forgotten password, reset link not arriving or expiring, account locked after too many failed attempts, session-timeout loops, or 'something unexpected happened' on the sign-in page.",
+      "total_count": 765,
+      "approx_percent": 10.8,
+      "sample_ids": ["18766703-1766974006411", "23109604-1768005095894", "29535017-1774384285487", "16350029-1766972205920", "16300259-1766972174229", "25904276-1770841886615"],
+      "resolutions": [
+        "Send a fresh password-reset link from the agent's management system and have the bidder click only the most recent link (Gmail bundles them)",
+        "Direct the bidder to check spam/junk/promotions folders and to clear any older expired reset emails before retrying",
+        "Advise waiting the ~1-hour auto-unlock period after too many failed attempts, then retry with a password of 8+ characters",
+        "Manually unsuspend/unlock the account on the back end after verifying the bidder's identity by email",
+        "Recommend switching to Microsoft Edge or Google Chrome, clearing cache/cookies, disabling VPN, and turning off password auto-fill",
+        "If the old email is inaccessible for the reset code, instruct the bidder to create a brand-new account with a working email"
+      ]
+    },
+    {
+      "rank": 4,
+      "label": "Missing invoice / 'may have won' status confusion",
+      "description": "Bidder won lots but never received an invoice, settlement, or pickup instructions; or the past-bids page shows 'may have won' / 'price realized not uploaded' and the bidder is unsure whether they actually won.",
+      "total_count": 665,
+      "approx_percent": 9.4,
+      "sample_ids": ["16401757-1766972251415", "23823934-1768854689597", "18509549-1766973812752", "18856267-1766974069003", "27626279-1772569876873", "18077895-1766973517050"],
+      "resolutions": [
+        "Explain that invoices are sent directly by the auctioneer (not HiBid), typically within 24-48 hours of auction close",
+        "Tell the bidder to check spam/junk/promotions folders since invoice emails often come from a non-HiBid domain",
+        "Direct the bidder to hibid.com > Past Bids, then click the lot to view the auction company name and contact info",
+        "Explain 'may have won' means a hidden reserve may not have been met or the auction was simulcast across multiple platforms",
+        "Look up the auction company and read out the phone number/email so the bidder can request the invoice directly",
+        "If 5+ business days have passed with no invoice and the auctioneer is unresponsive, walk the bidder through filing a Purchase Concern ticket"
+      ]
+    },
+    {
+      "rank": 5,
+      "label": "Auctioneer contact info / pickup & shipping arrangements",
+      "description": "Bidder needs to coordinate pickup time/location, arrange shipping, update a delivery address, or ask about a specific lot but does not know the auction company's phone number, email, or address. Many callers do not realize HiBid is only a software platform.",
+      "total_count": 640,
+      "approx_percent": 9.0,
+      "sample_ids": ["24689480-1769704274446", "28307802-1773174697095", "17462055-1766973045551", "20074911-1766988553800", "19915010-1766988500793", "29629342-1774456273145"],
+      "resolutions": [
+        "Look up the auction company in HiBid's internal directory and read out the phone number and email",
+        "Walk the bidder through hibid.com > Past Bids > click the lot image to surface the auctioneer's name, phone, and email on the lot page",
+        "Explain HiBid is only the platform; each auctioneer independently handles pickup, shipping, and payment logistics on their own terms",
+        "Tell the bidder the shipping address registered at auction time is locked in; the auctioneer (not HiBid) must update or re-route it",
+        "Suggest forwarding the paid invoice to a friend/relative who will pick up the item as proof of purchase",
+        "If the auctioneer is unreachable for several days, walk the bidder through filing a Purchase Concern ticket for escalation team follow-up"
+      ]
+    },
+    {
+      "rank": 6,
+      "label": "Registration pending / bids not approved by auctioneer",
+      "description": "Bidder's registration or bids return 'pending', 'not approved', 'you do not have permission to bid', or 'contact auctioneer for more details'. Bidder is bounced between auctioneer and HiBid trying to figure out why.",
+      "total_count": 545,
+      "approx_percent": 7.7,
+      "sample_ids": ["26636568-1771547486844", "26852552-1771893064621", "22345849-1767198670301", "22710915-1767731474042", "16063119-1766971977210", "29670233-1774470694288"],
+      "resolutions": [
+        "Explain that approving/declining bidders is 100% on the auctioneer's side and HiBid cannot override the pending status",
+        "Look up the auction company and provide the direct phone number/email so the bidder can request manual approval",
+        "Look up the bidder's score and explain that negative scores default to pending status across most auctioneers",
+        "Suggest the bidder also email the auctioneer (newer accounts often need manual vetting and email gives a paper trail)",
+        "Offer to call the auctioneer to walk them through how to approve in their software if they say they don't know how",
+        "Check for any unpaid invoices or auctioneer-review marks on the account that may be triggering the block",
+        "Recommend filing a Purchase Concern ticket if the auctioneer is unresponsive to approval requests"
+      ]
+    },
+    {
+      "rank": 7,
+      "label": "Counterfeit / damaged / not-as-described item disputes",
+      "description": "Bidder received an item that is fake (gold, coins, Pokemon cards, watches, jewelry), damaged, missing parts, or materially different from the listing description. Wants a refund or replacement; auctioneer is slow, refusing, or claims 'as-is, no returns'.",
+      "total_count": 540,
+      "approx_percent": 7.6,
+      "sample_ids": ["17130204-1766972830177", "30674751-1775493067969", "26143919-1771029069117", "24589679-1769632265934", "16366072-1766972221306", "24432256-1769473903921"],
+      "resolutions": [
+        "Instruct the bidder to first contact the auctioneer directly with photos and documentation to request a refund or replacement",
+        "Walk the bidder through filing a Purchase Concern ticket at help.hibid.com (chat bubble, 'Purchase Concerns') if the auctioneer is unresponsive or refuses",
+        "Explain HiBid does not hold the items or money and cannot force a refund, but the escalation team will pressure the auctioneer",
+        "Log the complaint against the auctioneer for management review — repeat complaints can lead to fines or platform removal",
+        "Advise disputing the charge with the credit-card company or bank as a parallel/last-resort option",
+        "Note that auctioneer terms (e.g. 'as-is, no returns', restocking fees) may legally apply and set realistic expectations"
+      ]
+    },
+    {
+      "rank": 8,
+      "label": "Negative bidder score / auctioneer review marks",
+      "description": "Bidder discovers a negative bidder score (e.g., -4, -17) on their account that is blocking them from new auctions and putting bids into pending status. They want to know who left the mark and how to clear it.",
+      "total_count": 320,
+      "approx_percent": 4.5,
+      "sample_ids": ["21571008-1766989523358", "29259353-1774038696643", "16996381-1766972705370", "19729571-1766988382906", "22430385-1767371477490", "27534511-1772497868698"],
+      "resolutions": [
+        "Explain the 0-to-+100 / 0-to--100 bidder-score system and that negative scores default bids to pending across most auctioneers",
+        "Tell the bidder HiBid agents cannot see or remove auctioneer-review notes — only the auctioneer who left the mark can remove it",
+        "Instruct the bidder to contact any auctioneer in their past bids to identify which auction house left the negative remark",
+        "Have the bidder resolve the underlying issue (pay outstanding invoice, complete a missed pickup) with that specific auctioneer",
+        "Suggest asking auctioneers with whom the bidder has good rapport to leave positive feedback to offset the negative",
+        "Acknowledge that a bidder-visible review system is being worked on but has not rolled out; meanwhile a new account may be the only practical workaround for permanent negatives"
+      ]
+    },
+    {
+      "rank": 9,
+      "label": "Account email / shipping address update issues",
+      "description": "Bidder needs to change the email, shipping address, or phone number on their HiBid profile but cannot access the old email to receive the 6-digit verification code, or the account was created via Apple/Google/Facebook sign-in which locks the email field.",
+      "total_count": 295,
+      "approx_percent": 4.2,
+      "sample_ids": ["29097865-1773937866348", "24579995-1769617874698", "29956401-1774729870511", "21128293-1766989250611", "29059206-1773880281946", "30419654-1775147474487"],
+      "resolutions": [
+        "Walk the bidder through hibid.com > Account Info and send the 6-digit verification code to the email currently on file",
+        "Explain HiBid agents cannot edit account email on the back end — bidder must verify via the old inbox or create a new account",
+        "For Apple-ID/Google/Facebook sign-in accounts, explain the email field is permanently locked and a brand-new account is the only option",
+        "Send the bidder the help.hibid.com link to submit an account-deletion request (45-day processing) for the old account",
+        "Tell the bidder that for auctions already registered with the old info, they must contact each auctioneer separately to update the record",
+        "Walk through deleting the old card and re-entering the new payment method when address-on-card changes are involved"
+      ]
+    },
+    {
+      "rank": 10,
+      "label": "Account suspended / locked by HiBid",
+      "description": "Bidder logs in and sees 'your account has been suspended, contact support', or is auto-locked after repeated card-entry attempts, an expired card on file, login from a new location, or long inactivity. Needs reactivation to bid.",
+      "total_count": 295,
+      "approx_percent": 4.2,
+      "sample_ids": ["20823101-1766989048658", "30497186-1775176274396", "20283947-1766988692950", "21820182-1766989663720", "16887149-1766972611191", "21906463-1766989703393"],
+      "resolutions": [
+        "Look up the account by email, verify identity, and manually unsuspend on the back end (takes ~5 minutes to take effect)",
+        "Explain suspension is a security flag (expired card, too many failed login or card-add attempts, new location) and not a punishment",
+        "Have the bidder delete the expired/old card under hibid.com > Payment Methods and re-enter the new card to avoid retriggering the lock",
+        "Send a fresh password-reset link in case the bidder also needs to update credentials after unsuspension",
+        "Confirm billing-address details match the bank exactly before the bidder re-attempts card entry",
+        "Advise waiting ~1 hour after unsuspend before retrying login, and clearing cache/cookies on Edge or Chrome"
+      ]
+    }
+  ],
+  "notes": "Synthesis methodology: clustered overlapping themes across all 5 chunk files by intent rather than label and summed counts. Records analyzed: ~7,080 bidder calls across 5 chunks. Cluster #4 (invoice/may-have-won) merges the separate 'missing invoice' and 'may have won / hidden reserve' themes. Cluster #5 (auctioneer contact / pickup-shipping) merges the contact-info lookup theme with the shipping-logistics theme. Cluster #7 (counterfeit/damaged) folds in chunk-03's 'refund request' theme since most refund requests stemmed from damaged or misrepresented items. Some count inflation is possible because a single call can touch multiple themes, so absolute totals should be treated as upper bounds and percentages as approximate. Mis-classified auctioneer-side records were intentionally excluded. Sub-top-10 themes worth noting: Browser errors (~275), Wrong-department transfers (~250), Purchase-concern ticket follow-ups (~255), Bid retraction requests (~235), Fraud/scam vetting (~175), $1 verification-hold questions (~70)."
+}

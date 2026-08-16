@@ -1,0 +1,344 @@
+{
+  "team": {
+    "repCount": 8,
+    "goals": {
+      "newSellers": {
+        "actual": 215,
+        "target": 520,
+        "attainmentPct": 0.41346153846153844,
+        "elapsedPct": 0.5274725274725275,
+        "status": "behind",
+        "repsAhead": 0,
+        "repsOnPace": 2,
+        "repsBehind": 6
+      },
+      "softwareMRR": {
+        "actual": 22414.989999999998,
+        "target": 44720,
+        "attainmentPct": 0.5012296511627906,
+        "elapsedPct": 0.5274725274725275,
+        "status": "onpace",
+        "repsAhead": 4,
+        "repsOnPace": 1,
+        "repsBehind": 3
+      },
+      "monthlyGMV": {
+        "actual": 5319500,
+        "target": 10000000,
+        "attainmentPct": 0.53195,
+        "elapsedPct": 0.5274725274725275,
+        "status": "onpace",
+        "repsAhead": 4,
+        "repsOnPace": 0,
+        "repsBehind": 4
+      },
+      "payments": {
+        "actual": 3685500,
+        "target": 4800000,
+        "attainmentPct": 0.7678125,
+        "elapsedPct": 0.5274725274725275,
+        "status": "ahead",
+        "repsAhead": 4,
+        "repsOnPace": 2,
+        "repsBehind": 2
+      },
+      "advertising": {
+        "actual": 262960,
+        "target": 520000,
+        "attainmentPct": 0.5056923076923077,
+        "elapsedPct": 0.5274725274725275,
+        "status": "onpace",
+        "repsAhead": 4,
+        "repsOnPace": 0,
+        "repsBehind": 4
+      }
+    },
+    "pipelineHealth": {
+      "openCount": 354,
+      "openAmountSum": 30795,
+      "openExpectedSum": 6767501,
+      "staleCount": 226,
+      "stalePct": 0.6384180790960452,
+      "winRate30": {
+        "won": 129,
+        "lost": 162,
+        "rate": 0.44329896907216493
+      },
+      "winRate90": {
+        "won": 370,
+        "lost": 265,
+        "rate": 0.5826771653543307
+      },
+      "winRateTrend": "decelerating",
+      "coverage": {
+        "newSellers": {
+          "openValue": 354,
+          "remaining": 305,
+          "ratio": 1.160655737704918,
+          "status": "low"
+        },
+        "softwareMRR": {
+          "openValue": 30795,
+          "remaining": 22305.010000000002,
+          "ratio": 1.3806315262804185,
+          "status": "low"
+        },
+        "monthlyGMV": {
+          "openValue": 6767501,
+          "remaining": 4705000,
+          "ratio": 1.4383636556854411,
+          "status": "low"
+        }
+      }
+    },
+    "activity": {
+      "totalOpen": 354,
+      "touchedThisWeek": 103,
+      "noContact7": 274,
+      "noContact14": 247,
+      "zeroActivityWinsCount": 270,
+      "createdQTDTotal": 991
+    }
+  },
+  "exceptions": {
+    "atRisk": [
+      {
+        "rep": "Ryan Schommer",
+        "slug": "ryan-schommer",
+        "behindCount": 4,
+        "behindCategories": [
+          "newSellers",
+          "softwareMRR",
+          "monthlyGMV",
+          "payments"
+        ]
+      },
+      {
+        "rep": "Trevor Dey",
+        "slug": "trevor-dey",
+        "behindCount": 4,
+        "behindCategories": [
+          "newSellers",
+          "softwareMRR",
+          "monthlyGMV",
+          "advertising"
+        ]
+      }
+    ],
+    "decelerating": [
+      {
+        "rep": "Jenny Tran",
+        "slug": "jenny-tran",
+        "delta": -0.22704081632653061,
+        "rate30": 0.23214285714285715,
+        "rate90": 0.45918367346938777,
+        "closedCount30": 56
+      },
+      {
+        "rep": "Trevor Dey",
+        "slug": "trevor-dey",
+        "delta": -0.2156794425087108,
+        "rate30": 0.34146341463414637,
+        "rate90": 0.5571428571428572,
+        "closedCount30": 41
+      },
+      {
+        "rep": "Ramsey Nitzel",
+        "slug": "ramsey-nitzel",
+        "delta": -0.1542457091237579,
+        "rate30": 0.24390243902439024,
+        "rate90": 0.39814814814814814,
+        "closedCount30": 41
+      },
+      {
+        "rep": "Brittany Mosier",
+        "slug": "brittany-mosier",
+        "delta": -0.12139175257731954,
+        "rate30": 0.425,
+        "rate90": 0.5463917525773195,
+        "closedCount30": 40
+      },
+      {
+        "rep": "Dalton Schmitt",
+        "slug": "dalton-schmitt",
+        "delta": -0.10833333333333328,
+        "rate30": 0.625,
+        "rate90": 0.7333333333333333,
+        "closedCount30": 32
+      }
+    ],
+    "noCoverage": [
+      {
+        "rep": "Ian Wilshusen",
+        "slug": "ian-wilshusen",
+        "ratio": 0.5666666666666667,
+        "remaining": 30,
+        "openValue": 17
+      },
+      {
+        "rep": "Trevor Dey",
+        "slug": "trevor-dey",
+        "ratio": 0.6530612244897959,
+        "remaining": 49,
+        "openValue": 32
+      },
+      {
+        "rep": "Ryan Schommer",
+        "slug": "ryan-schommer",
+        "ratio": 0.6862745098039216,
+        "remaining": 51,
+        "openValue": 35
+      },
+      {
+        "rep": "Ramsey Nitzel",
+        "slug": "ramsey-nitzel",
+        "ratio": 0.7368421052631579,
+        "remaining": 38,
+        "openValue": 28
+      }
+    ],
+    "stalePileup": [
+      {
+        "rep": "Trevor Dey",
+        "slug": "trevor-dey",
+        "stalePct": 0.875,
+        "staleCount": 28,
+        "openCount": 32
+      }
+    ]
+  },
+  "perRepSnapshot": [
+    {
+      "name": "Evan Connell",
+      "slug": "evan-connell",
+      "newSellersActual": 37,
+      "newSellersPct": 0.5692307692307692,
+      "paymentsActual": 335000,
+      "paymentsPct": 0.5583333333333333,
+      "advertisingActual": 15460,
+      "advertisingPct": 0.23784615384615385,
+      "winRate30": 0.8518518518518519,
+      "closed30": 27,
+      "openCount": 31,
+      "staleCount": 22,
+      "behindCount": 2
+    },
+    {
+      "name": "Ian Wilshusen",
+      "slug": "ian-wilshusen",
+      "newSellersActual": 35,
+      "newSellersPct": 0.5384615384615384,
+      "paymentsActual": 127000,
+      "paymentsPct": 0.21166666666666667,
+      "advertisingActual": 42425,
+      "advertisingPct": 0.6526923076923077,
+      "winRate30": 0.875,
+      "closed30": 24,
+      "openCount": 17,
+      "staleCount": 15,
+      "behindCount": 2
+    },
+    {
+      "name": "Brittany Mosier",
+      "slug": "brittany-mosier",
+      "newSellersActual": 29,
+      "newSellersPct": 0.4461538461538462,
+      "paymentsActual": 532000,
+      "paymentsPct": 0.8866666666666667,
+      "advertisingActual": 23625,
+      "advertisingPct": 0.36346153846153845,
+      "winRate30": 0.425,
+      "closed30": 40,
+      "openCount": 59,
+      "staleCount": 29,
+      "behindCount": 2
+    },
+    {
+      "name": "Ryan Schommer",
+      "slug": "ryan-schommer",
+      "newSellersActual": 14,
+      "newSellersPct": 0.2153846153846154,
+      "paymentsActual": 286000,
+      "paymentsPct": 0.4766666666666667,
+      "advertisingActual": 43120,
+      "advertisingPct": 0.6633846153846154,
+      "winRate30": 0.36666666666666664,
+      "closed30": 30,
+      "openCount": 35,
+      "staleCount": 14,
+      "behindCount": 4
+    },
+    {
+      "name": "Dalton Schmitt",
+      "slug": "dalton-schmitt",
+      "newSellersActual": 31,
+      "newSellersPct": 0.47692307692307695,
+      "paymentsActual": 290000,
+      "paymentsPct": 0.48333333333333334,
+      "advertisingActual": 30210,
+      "advertisingPct": 0.46476923076923077,
+      "winRate30": 0.625,
+      "closed30": 32,
+      "openCount": 56,
+      "staleCount": 40,
+      "behindCount": 2
+    },
+    {
+      "name": "Trevor Dey",
+      "slug": "trevor-dey",
+      "newSellersActual": 16,
+      "newSellersPct": 0.24615384615384617,
+      "paymentsActual": 451000,
+      "paymentsPct": 0.7516666666666667,
+      "advertisingActual": 10880,
+      "advertisingPct": 0.16738461538461538,
+      "winRate30": 0.34146341463414637,
+      "closed30": 41,
+      "openCount": 32,
+      "staleCount": 28,
+      "behindCount": 4
+    },
+    {
+      "name": "Ramsey Nitzel",
+      "slug": "ramsey-nitzel",
+      "newSellersActual": 27,
+      "newSellersPct": 0.4153846153846154,
+      "paymentsActual": 767500,
+      "paymentsPct": 1.2791666666666666,
+      "advertisingActual": 57115,
+      "advertisingPct": 0.8786923076923077,
+      "winRate30": 0.24390243902439024,
+      "closed30": 41,
+      "openCount": 28,
+      "staleCount": 9,
+      "behindCount": 1
+    },
+    {
+      "name": "Jenny Tran",
+      "slug": "jenny-tran",
+      "newSellersActual": 26,
+      "newSellersPct": 0.4,
+      "paymentsActual": 897000,
+      "paymentsPct": 1.495,
+      "advertisingActual": 40125,
+      "advertisingPct": 0.6173076923076923,
+      "winRate30": 0.23214285714285715,
+      "closed30": 56,
+      "openCount": 96,
+      "staleCount": 69,
+      "behindCount": 2
+    }
+  ],
+  "date": "2026-05-15",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 20,
+    "weekOfQuarter": 7,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 48,
+    "totalDays": 91,
+    "elapsedPct": 0.5274725274725275
+  }
+}

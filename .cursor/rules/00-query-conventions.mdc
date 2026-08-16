@@ -1,0 +1,33 @@
+---
+description: Standard query conventions for revenue reporting
+alwaysApply: true
+---
+
+# Query Conventions
+
+## Date Filter
+- Use `inv.created_dt` (integer `YYYYMMDD` format)
+- Weeks run **Sunday → Saturday** (inclusive both ends)
+- Example: week of 2026-04-12 → `inv.created_dt BETWEEN 20260412 AND 20260418`
+
+## Amount Field
+- Always use `ci.net_cents / 100`
+- This is **pre-tax, pre-discount**
+- Never use `gross_cents` or post-discount fields for revenue reporting
+
+## Required Exclusions
+Every revenue query MUST include:
+```sql
+WHERE ci.voided_flag  = false
+  AND ci.deleted_flag = false
+  AND inv.deleted_flag = false
+```
+
+## Filters NOT to Apply
+- ❌ NO invoice status filter — include `paid`, `payment_due`, `not_paid`
+- ❌ NO `capped_flag` filter
+
+## Currency
+- Default reporting currency: USD
+- Convert via `amount / fx.usd_rate`
+- For currencies coded `CAN`, `CDN`, or `CND`, use the **CAD** rate from `fact.currency_latest`

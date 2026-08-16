@@ -1,0 +1,82 @@
+---
+description: Weekly snapshot/copy convention for the investor-facing quarterly pipeline workbook
+globs: ["Executive Agent/weekly-pipeline/**"]
+---
+
+# Weekly Investor Pipeline Snapshot
+
+## Workflow
+Each Sunday (or Monday) the user updates the live quarterly workbook `Executive Agent/weekly-pipeline/<YYYY>Q<N>_Weekly Pipeline.xlsx` and saves a dated, week-numbered snapshot under `Executive Agent/weekly-pipeline/snapshots/`.
+
+The workbook is sent to investors as a quarterly revenue + pipeline update. It tracks targets, progress against targets, and coverage for four sections: **Payments, Software, Customers, Advertising**. Each section has a Pipeline tab and a YTD monthly breakdown tab.
+
+## File Naming Convention
+```
+<YYYYMMDD>_Weekly Sales Report_<weekNum>.xlsx
+```
+
+| Token | Meaning |
+|---|---|
+| `YYYYMMDD` | The Sunday on which the snapshot is being saved (i.e., today, when the user runs the snapshot) |
+| `weekNum` | The week number of the **just-ended** Sun–Sat week (the week ending yesterday) |
+
+**Examples:**
+- Run on Sun 5/17/2026 → snapshot `20260517_Weekly Sales Report_20.xlsx` (week 20 = 5/10 → 5/16)
+- Run on Sun 5/24/2026 → snapshot `20260524_Weekly Sales Report_21.xlsx` (week 21 = 5/17 → 5/23)
+
+## Week Numbering Rule
+**Week 1** of any year = the week (Sun–Sat) containing **Jan 1** of that year. Week N starts (N − 1) × 7 days after week 1's Sunday.
+
+For 2026: week 1 starts **Sun 12/28/2025** (the Sunday on or before Jan 1, 2026). This matches the convention in `Executive Agent/revenue/spreadsheets/weekly-comparisons.xlsx` row 69 (column B = 12/28/2025 = week 1).
+
+### Computing the week number in PowerShell
+```powershell
+$today = Get-Date  # or a specific Sunday
+$priorWeekStart = $today.AddDays(-7)
+$year = $priorWeekStart.AddDays(6).Year
+$jan1 = Get-Date "$year-01-01"
+$daysToSubtract = [int]$jan1.DayOfWeek
+$week1Start = $jan1.AddDays(-$daysToSubtract)
+$weekNum = [int][Math]::Floor(($priorWeekStart - $week1Start).TotalDays / 7) + 1
+```
+
+## Snapshot Workflow Steps
+When the user says **"Save this week's investor snapshot"** (or similar), the agent should:
+
+1. Confirm "today" is a Sunday (warn but proceed if not).
+2. Compute the Sunday's `YYYYMMDD` date prefix.
+3. Compute the just-ended week's number per the rule above.
+4. Build the target name `<date>_Weekly Sales Report_<weekNum>.xlsx`.
+5. Resolve the live workbook: prefer `<YYYY>Q<N>_Weekly Pipeline.xlsx` matching the just-ended week's quarter; fall back to any `<YYYY>Q<N>*.xlsx` and warn.
+6. Verify the file exists and is not currently open in Excel.
+7. Copy it to `Executive Agent/weekly-pipeline/snapshots/<target name>`.
+8. Confirm the file was created (size matches source).
+
+**Do not modify the live workbook during the snapshot step** — the user updates it manually. The agent only copies.
+
+## Quarter Definition (13-week quarters)
+
+| Quarter | Week numbers | First week starts (2026) | Last week ends (2026) |
+|---|---|---|---|
+| Q1 | 1–13 | Sun 12/28/2025 | Sat 3/28/2026 |
+| Q2 | 14–26 | Sun 3/29/2026 | Sat 6/27/2026 |
+| Q3 | 27–39 | Sun 6/28/2026 | Sat 9/26/2026 |
+| Q4 | 40–52 | Sun 9/27/2026 | Sat 12/26/2026 |
+
+Week-aligned, not calendar-aligned.
+
+### Quarter from week number
+```powershell
+$quarter = [Math]::Ceiling($weekNum / 13.0)
+```
+
+## Quarter Rollover
+
+The live workbook is named `<YYYY>Q<N>_Weekly Pipeline.xlsx` (e.g., `2026Q2_Weekly Pipeline.xlsx`). When the just-ended week's quarter changes:
+
+1. The user copies `templates/investor-pipeline-template.xlsx` to a new `<YYYY>Q<N>_Weekly Pipeline.xlsx` and fills in the new quarter's targets.
+2. `save-snapshot.mjs` auto-detects the matching quarter file. If only a stale-quarter file exists, the script warns.
+3. Prior quarters' live workbooks stay in place as historical reference; the last week of the prior quarter is preserved in `snapshots/`.
+
+## Year Rollover
+Week-1 anchor and filename pattern auto-derive (`2027Q1_Weekly Pipeline.xlsx`, etc.).

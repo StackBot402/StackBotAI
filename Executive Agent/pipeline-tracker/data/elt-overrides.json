@@ -1,0 +1,5 @@
+{
+  "_comment": "Manual ELT tiles. Edit these; npm run build copies them onto slide 1. Leave null/blank for an em dash placeholder.",
+  "supportAnswerPct": null,
+  "customerSentiment": null
+}

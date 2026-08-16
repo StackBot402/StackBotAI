@@ -1,0 +1,7 @@
+{
+  "_comment": "Frozen H1 2026 + 2025 from the Payments YTD sheet (1b), captured 2026-08-14. Unit is $k ARR at 85 bps. Weekly refresh must not overwrite these; Q3+ months come from HubSpot MPV × 12 × 0.0085.",
+  "source": "1b. Payments YTD sheet",
+  "unit": "$k ARR",
+  "year2026FrozenK": [242.1, 225.8, 262.2, 273.0, 174.7, 127.5, null, null, null, null, null, null],
+  "year2025K": [98.1, 147.0, 142.4, 157.6, 50.3, 121.7, 132.9, 230.8, 190.7, 260.4, 124.8, null]
+}

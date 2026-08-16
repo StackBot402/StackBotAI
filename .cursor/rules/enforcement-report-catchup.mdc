@@ -1,0 +1,53 @@
+---
+description: Catch-up runner for the weekly Seller Enforcement Report
+alwaysApply: true
+---
+
+# Weekly Enforcement Report — Catch-up
+
+This is **not** a background job. Cursor idle (app open, no agent chat) does nothing. Catch-up runs at the **start of an agent chat** in this workspace after the scheduled time has passed.
+
+## Schedule
+
+- Config: `Support Ops/purchase-concerns/data/schedule.json`
+- Default: **Monday 09:00 America/Chicago**, `catch_up: true`
+- Last successful period: `Support Ops/purchase-concerns/data/output/last_run.json` (gitignored)
+
+## Every new agent chat — cheap check first
+
+Before other work, run:
+
+```
+cd "Support Ops/purchase-concerns"
+.\venv\Scripts\python.exe -m enforcement_report.due
+```
+
+- Exit `0` / `"due": false` → do not mention the report; continue with the user's request.
+- Exit `10` / `"due": true` → this week's run was missed or is now due. **Catch up before (or alongside) the user's request.** Tell them in one sentence that you are running the weekly enforcement report because the scheduled time passed.
+
+## When due, produce a dry-run report
+
+1. Trailing-90-day Purchase Concern **tickets** from Intercom (token in `Support Ops/purchase-concerns/.env`). Lot attribute is `Lot #` (quote it in `.env`; `#` is a comment otherwise).
+2. Warehouse lots / TTM GMV / VIP via **`run_query` on `user-hibid-mcp`** (do **not** require `WAREHOUSE_DSN` unless it is actually set). Join `dim.company` on Auctioneer Customer ID; lots and GMV from `fact.snapshot_daily_auction`. Flag coverage if >10% of IDs miss `dim.company`.
+3. Dedup same bidder + same lot; apply policy triggers.
+4. HubSpot **company owners** via the **`user-hubspot` MCP** — do **not** require `HUBSPOT_PRIVATE_APP_TOKEN`. After flagged sellers exist:
+   1. Search companies with `customerid` IN the flagged ChargeBee IDs (unique). Misses: search `crmid` EQ the same ID, then exact `name`. On duplicate names, prefer the record whose `domain` ends with `.hibid.com`. If exact name misses, try a distinctive token (`TrustBid` for `TrustBid Inc.`).
+   2. Read `hubspot_owner_id`. Empty owner → `None assigned`.
+   3. Resolve owner IDs to names using `Support Ops/purchase-concerns/data/hubspot_owner_id_map.json`. The HubSpot MCP has no owners/users endpoint. If an ID is missing from the map, search Slack `#team-sales-hubspot-slack` for `Team HubSpot owner IDs` and update the map. Still unknown → `None assigned` (never a raw owner ID).
+   4. Write `{chargebee_id: owner_name}` to `Support Ops/purchase-concerns/data/output/hubspot_owners.json`.
+   5. Rebuild with `--owners-json data/output/hubspot_owners.json` (token lookup is skipped when this flag is set).
+5. Write CSV + HTML under `Support Ops/purchase-concerns/data/output/`.
+6. **Do not email or Slack** unless the user explicitly asked to send.
+7. Only after a successful file write, stamp the period:
+
+```
+.\venv\Scripts\python.exe -m enforcement_report.due stamp
+```
+
+Do not stamp if the run failed. Do not catch up twice in the same period.
+
+## Do not
+
+- Do not wait for the purchase-concerns folder to be open; this rule is always on so catch-up works from any chat in this workspace.
+- Do not run just because Cursor launched with no chat.
+- Do not treat unique auction-company **names** as seller identity; use Auctioneer Customer ID.

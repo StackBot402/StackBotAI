@@ -1,0 +1,55 @@
+{
+  "_comment": "HubSpot pipeline + stage IDs for the Q3 pipeline tracker. Copied from the investor mapping; this project does not write the old workbook.",
+  "pipelines": {
+    "newSeller": {
+      "id": "default",
+      "label": "New Seller Pipeline",
+      "stages": {
+        "discovery": "qualifiedtobuy",
+        "freeTrial": "presentationscheduled",
+        "proposal": "decisionmakerboughtin",
+        "onboarding": "1052383553",
+        "closedWon": "closedwon",
+        "closedLost": "closedlost"
+      },
+      "openStages": ["qualifiedtobuy", "presentationscheduled", "decisionmakerboughtin", "1052383553"]
+    },
+    "restarts": {
+      "id": "720603561",
+      "label": "Restarts Pipeline",
+      "stages": {
+        "closedWon": "1052367984"
+      }
+    },
+    "globalPayments": {
+      "id": "721766976",
+      "label": "Global Payments Pipeline",
+      "stages": {
+        "engagement": "1052383395",
+        "statements": "1052383396",
+        "rateAnalysis": "1052383397",
+        "onboarding": "1052383398",
+        "installation": "1052383399",
+        "closedWon": "1052383400",
+        "closedLost": "1052383401"
+      },
+      "openStages": ["1052383395", "1052383396", "1052383397", "1052383398", "1052383399"]
+    }
+  },
+  "properties": {
+    "dealStage": "dealstage",
+    "closeDate": "closedate",
+    "amount": "amount",
+    "monthlyProcessingVolume": "estimated_monthly_credit_card_volume",
+    "monthlyGmvPotential": "expected_revenue",
+    "pipeline": "pipeline",
+    "dealname": "dealname"
+  },
+  "conversion": {
+    "paymentsArrFromMpv": {
+      "_formula": "ARR = estimated_monthly_credit_card_volume * monthsPerYear * takeRate. Do not use amount.",
+      "monthsPerYear": 12,
+      "takeRate": 0.0085
+    }
+  }
+}

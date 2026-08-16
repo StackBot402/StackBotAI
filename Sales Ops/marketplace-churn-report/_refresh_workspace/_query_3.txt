@@ -1,0 +1,1 @@
+SELECT inv.customer_id, COUNT(*)::int AS n FROM fact.charge_invoice inv WHERE inv.deleted_flag = false AND inv.pay_fail_amt > 0 AND inv.created_dt BETWEEN 20260408 AND 20260606 GROUP BY inv.customer_id ORDER BY inv.customer_id

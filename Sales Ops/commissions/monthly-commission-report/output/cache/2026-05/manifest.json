@@ -1,0 +1,30 @@
+{
+  "month": "2026-05",
+  "monthLabel": "May 2026",
+  "monthStartDt": 20260501,
+  "monthEndDt": 20260531,
+  "dateOfAnalysis": "2026-05-31",
+  "payoutWeeks": 5,
+  "payoutWeeksNote": "May 2026 commissions are paid every Friday across June 2026 = 5 Fridays.",
+  "source": "HiBid warehouse via run_query MCP (full month, all customers)",
+  "pulledUtc": "2026-05-31",
+  "billingsSource": "C:\\Users\\NathanStack\\.claude\\projects\\c--StackAI\\cb640e9d-0954-441f-b2ff-911ef9977a13\\tool-results\\mcp-hibid-mcp-run_query-1780243877426.txt",
+  "creditsSource": "C:\\Users\\NathanStack\\.claude\\projects\\c--StackAI\\cb640e9d-0954-441f-b2ff-911ef9977a13\\tool-results\\mcp-hibid-mcp-run_query-1780245932924.txt",
+  "billingsLocal": "billings_full.json",
+  "creditsLocal": "credits_cat.json",
+  "accountsFile": "../accounts.json",
+  "manualCredits": [
+    {
+      "id": "732417-GMV-Correction",
+      "customer_id": "001PP00001GIg3tYAD",
+      "company": "Coin Rolls, LLC",
+      "amount": 43959.00,
+      "category": "Marketplace",
+      "isGmv": true,
+      "date": 20260430,
+      "description": "732417 - GMV Correction (issued 4/30, consumed on May invoice) — one-off pulled into May"
+    }
+  ],
+  "manualCreditsNote": "One-off: GMV correction credit was dated 4/30 but applied to the large May Coin Rolls invoice, so it is accounted for in May this month. Going forward, date-based credit pulls handle this automatically.",
+  "notes": "billings/credits = ALL May 2026 line items (no rep filter), classified in SQL. Rep + tier tag are attributed from the Chargebee 'Sold By' export in ../../input/ (authoritative), joined by customer id then company; warehouse soldby_rep is the fallback when the export has no entry. Only the 10 plan reps end up in the report."
+}

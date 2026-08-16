@@ -1,0 +1,166 @@
+00:00:00 Speaker 1
+Today, when I meet with her
+00:00:01 Nate
+If you talk to her since David's out, let's ask them about new customers signing up. Can we automatically find a way so that they automatically have the option to try the new experience? Just like these beta users were turning on in the releases? Can we set that up so it automatically runs for everyone? We don't want to have to go back to them a week later. We don't want to have to go back a couple of days later. It needs to be programmatic so that it's a smooth transition or it's going to be a weird experience for them. But I think we're ready. We got it. We got to do it. It's time.
+00:00:45 Speaker 1
+I don't know that we want to just turn it on for everybody, since some of the issues are still out there.
+00:00:51 Nate
+But maybe not existing, but these new people at least?
+00:00:54 Speaker 1
+Exactly. That's what I am thinking. Even people that want the trial, because if they don't realize the capabilities we have with that trial, I don't know. I've been just pondering that.
+00:01:09 Nate
+That's a good point. What's the point of turning it on at sign up if they haven't used it during the free trial? Can we all new free trials just be set up with this? That's probably the right thing. I feel like we're ready to do that. We've got several hundred people with the option, it's not getting adoption and attract as much as we wanted. Let's get it on for all the new people and go.
+00:01:36 Speaker 1
+And we were discussing moving the buttons on that pop up for the new experience. We're going to get those moved to the top.
+00:01:46 Nate
+Good, I brought that up to David. I don't know that it sunk in. So if Morgan, I showed her
+00:01:53 Speaker 1
+She didn't understand the ticket, and so I showed it too. She said, oh. She said, yeah, that's not good. Can you when you talk to her today
+00:02:02 Nate
+Can you also bring up a button on the left panel for get started here? How to access the training guide information instead of the little i icon. The information icon at the bottom that no one knows is the training guide for this. Let's have a button.
+00:02:26 Nate
+We've talked about that before. That's good.
+00:02:40 Speaker 1
+We're just having some really weird ones like the ones within the last week. Rocky made a lot of one thousand and they just put an image in there saying this lot's not for sale. They couldn't change it to a thousand. They couldn't change the title, they couldn't change the description, and everything failed. I put a ticket in and found out there was a quantity of nine hundred and eighty seven of them. But that came from inventory, so why can't moving it from inventory work?
+00:03:22 Speaker 1
+Allow us to change that information. So that's what Miranda had said yesterday: it was duplicated from inventory and inventory shows this. That shouldn't have anything to do with editing a lot. And I've got another company, Broke Gals, having the same issue. They can't edit lots once they put them into inventory. So I've got tickets out on both of those.
+00:03:51 Nate
+I haven't. Let me know what you hear on that one, or I'll try to track that one too. I think what you're saying makes sense. You've got to be able to edit whether if you might have a thousand of something, and you put one of them into a lot in an auction. That one might have a defect and you need to edit it after it's been assigned to an auction. I don't know there's so many scenarios there. So we got a handful of bugs, things you're all over. I think sounds like you're on top of all of that, which is great. Keep doing that. I think you're doing everything you can to get the tickets in and work with the team. So that's good.
+00:04:36 Speaker 1
+I was noticing the sales support. If an email comes in, there were two of them that weren't being assigned. If an email comes in or if support makes a ticket, and it's transferred to us from bidder support, it came as if it was reassigned. It was assigned to me directly.
+00:05:06 Nate
+I am perplexed. I have looked at the settings in there, and it should be assigning it. The second that a conversation is created.
+00:05:15 Speaker 1
+Maybe that's it because they're not conversations, they're tickets or emails. Does that make a difference? I don't know. That's where we've got the issue.
+00:05:25 Nate
+Let me look real quick. Maybe it is a ticket that I didn't look here to recap real quick. I am going to tap for my notes here. We're going to set up a biweekly meeting with you, Anthony Maria. So I am going to follow up and schedule something for our calendars. Got some ongoing bugs with Rocky that we're working through. We need to meet with the sales team and coordinate a team launch of the onboarding success fee. We want to talk through turning on the new cataloging experience for all new free trials. Think we're ready.
+00:06:17 Nate
+And then I'm looking at the intercom for the sales support box.
+00:06:33 Speaker 3
+We're going to have a good to-do list. Just a little.
+00:06:39 Nate
+It's all right. When we start a ticket when a ticket is created.
+00:07:03 Nate
+Sales Support request, assigned to sales support. It says it's assigning it to the inbox. Anything that goes into the inbox should get assigned to a team.
+00:07:24 Speaker 1
+There, like a help center that we could reach out to or I'd be happy to reach out.
+00:07:32 Nate
+Maybe.
+00:07:33 Speaker 1
+Do what I can do.
+00:07:35 Nate
+Can you grab a couple of example tickets or emails or whatever conversations, anything where it doesn't assign when it comes in. Let me go look at the logs first and see if it's missed somewhere. If not, that will give us a couple of examples to send to their team to help us troubleshoot. Let's start there.
+00:08:10 Speaker 1
+I mean Maria to anytime they got a ticket or they saw something in the inbox to make a note on our team meetings. That way we can track it. I didn't look at it yesterday though.
+00:08:27 Nate
+That sounds good. I did, I don't know if you got a chance to look. It might be lost in our chat a little bit now. I put together.
+00:08:44 Nate
+Like a weekly update template.
+00:08:48 Speaker 1
+I didn't.
+00:08:49 Nate
+I am gonna put it back in here. Seeing that, we were caught up in a bunch of stuff that day, and it might have lost it. We could start with week twenty on this thing. This is a sample of, I don't know that this is the best way to do it, but it gets us started each week. We go in and everybody just rebuilds their page, copies it over, creates a new one. And it gives us a place to store these. And if you click into one of them. It's just top three priorities for the week: beta training feedback, sales support feedback, first auction review feedback. Any blockers like anything that they're waiting on me or product or anybody for? And then any other feedback notes suggestions.
+00:09:38 Nate
+Just a way to make sure we're hearing what's going on. It doesn't have to follow this exactly, but it was just a template, a quick easy template I put together.
+00:09:48 Speaker 1
+I like it. Morgan and I are going to start meeting regularly and she's going to start tracking more feedback. Not necessarily, she's obviously following the bugs, but we're going to start following feedback and not just putting them into that list that goes nowhere. I love that.
+00:10:14 Nate
+Good. She's been really, really helpful here. Really good. That's great.
+00:10:18 Speaker 1
+It'll be nice to have somebody. David was obviously amazing, but he's just way too thin.
+00:10:27 Nate
+Now, this is good. I'm excited to hear that part of it. Can we kick this off for this week? By the end of the week, everybody fills out their journal and then copies a new blank one over to the next week, and we keep a running one. I like to go read all the sales ones on Sunday. It's my time to do my reading, catch up and hear what's going on for the coming week.
+00:10:54 Speaker 1
+And then just keep it right in here this weekly success journal?
+00:11:01 Nate
+I think so. If there is something you guys feel is missing or should be different in the template of this, let me know. I am not like this isn't how it has to be. It's just what I put together to get it started.
+00:11:16 Speaker 1
+I understand. We kind of just got to make sure everything looks good. And you know, maybe just fill out what we can on it.
+00:11:28 Nate
+At some point we'll want to get to where we're. We've got a dashboard or a view or some sort of a report weekly for just the volume of sales support. How many first option reviews are we doing? How much of this stuff is there so we know capacity. Are you guys able to take on more? Do we need more people? What does it look like just to get a better view of it all. That makes sense. And I'd love to track.
+00:12:01 Nate
+How many customers are posting a second sale after they go through onboarding success versus not, and I think this is going to be really effective. I think it's going to be a really good program.
+00:12:15 Speaker 1
+It's just exciting starting something new here and you know what we can do with it. That's the whole thing.
+00:12:24 Speaker 3
+Yeah okay.
+00:12:27 Speaker 1
+Let's see what.
+00:12:30 Speaker 1
+I thought, sorry. We.
+00:12:36 Nate
+We're talking about Morgan feedback product. Some of that was related to that?
+00:12:43 Speaker 1
+Probably, but that's all right. It might not have been that important.
+00:12:51 Nate
+Let me unless you think of it here.
+00:12:55 Speaker 1
+No, I do have one other question about this, but on the churn report.
+00:13:01 Nate
+You have the term 'risk,' but then you also have a tab that says 'term log.' The term log is supposed to be customers that have actually left.
+00:13:14 Speaker 1
+Turned. Are those ones that you're wanting us to follow up with as well?
+00:13:20 Nate
+If we have time, I would love to go through and get a reason they left, try to win them back. Anything there is helpful. We could add the loss reason if we can get a hold of them and get good feedback and start to understand why they left us.
+00:13:39 Speaker 1
+I just wanted to verify that you wanted us to check in with them.
+00:13:44 Nate
+The timely ones are the ones we haven't lost yet that I want to make sure we try to save. I would love to be working through both of those. As we talked about, the first couple of weeks will be the most. Then they should be recurring. It will be who's new to the list this week versus last week, and it'll be more manageable.
+00:14:06 Speaker 1
+Did you find anything with that MRR about what they're changing? Like if their MRR is going down.
+00:14:17 Nate
+Let me add that to the to do list. We ran the report Sunday and I totally forgot about that. We want to get.
+00:14:27 Nate
+If one of the secondary triggers is a decrease in software MRR, what was the user level change for Option Flex so that you can call them and be like, 'Hey, we saw that you dropped from five down to one. We just want to check in. Are you in a slow time? Is something wrong? Can we help?' Anything like that gives you a good reason to be calling, right?
+00:14:47 Speaker 1
+Exactly. So I mean the GMV, we're just trying to figure out how to bring that up. The MRR is an easy conversation because it's a number.
+00:15:08 Nate
+It's right there.
+00:15:11 Speaker 1
+How do we go about saying, "Well, we noticed that your GMV is down 40% in the last 90 days?"
+00:15:19 Nate
+I wouldn't do that. There's a couple of ways, and you might just have to try some things to see what works.
+00:15:30 Speaker 1
+I thought about talking with Tyler too if he's got some good pointers for us on that.
+00:15:36 Nate
+You it could even be as simple as, "Hey customer, this is Lisa calling from HyBid. This is a courtesy call. I wanted to check in and see how you are doing. We have a new customer success team that we're building, and we're looking for feedback. How is your year going?" Like just how are you doing? And it's a great feel good thing to introduce them to a new team that is here to help make them successful.
+00:16:12 Speaker 3
+And then get feedback to put in that form.
+00:16:29 Speaker 1
+Cool. Let me put that together for the. That'll be great. I like that. Oh I was going to ask you also. So if I mean when I go to Lincoln, I don't know how things are set up because working on a laptop is going to be kind of difficult. And now that I have to have my foot elevated, I bought one of those laptop screen extenders. Nice. Didn't know if I could get reimbursed for that since I didn't end up getting any monitors from you guys. I just use my own monitors.
+00:17:13 Nate
+We didn't send you any monitors?
+00:17:17 Nate
+No, which one did you get? I'm curious. I haven't got one of those.
+00:17:20 Speaker 1
+I've thought about it well, I got it yesterday. So it's the first time I'm using it here. It's the double one. It's kind of different, just sitting here because I have to keep my foot elevated. But yeah, I don't have six monitors. I'll send you a link to it. Send me a link. I think it was two, forty-two, twenty-one of those two for the thing.
+00:17:50 Nate
+Send me a link. I want to know how you like it. Once you get using it, send receipt. What it is over to me and Kendall. Do you know Kendall? Kendall Jones. And we'll see if we can get you reimbursed for that one. I didn't realize we didn't send you any monitors, but that's right because you were down in Texas.
+00:18:13 Speaker 3
+And I brought my own monitors with me.
+00:18:18 Nate
+I think that's probably fine. Let's do it.
+00:18:22 Speaker 1
+And then that way I don't have to have I can when I come to Lincoln. All set up.
+00:18:27 Nate
+Monitor tier two you don't have to bring that if you don't want. There is all sorts of monitors floating around that you can use here.
+00:18:39 Speaker 3
+Cool. 
+00:18:41 Speaker 1
+I'll send that over to you and Kendall.
+00:18:44 Nate
+And then I've got a nice list of action items to take away here for myself that I am going to consolidate, and I'll shoot the notes over to you so that we have a running list. I am going to try and do better at that from week to week so that we can track them going forward.
+00:19:04 Speaker 1
+Are you now working on getting a new program where it's going to start recording stuff instead of teams?
+00:19:14 Nate
+I haven't got it; haven't got it yet. I am waiting,
+00:19:19 Speaker 1
+But I want us, I think we should all have it.
+00:19:30 Speaker 1
+You Can.
+00:19:54 Speaker 1
+Amazing.
+00:19:56 Nate
+We'll have it soon. I know everybody's itching for it, so we'll get it. Cool. Sounds good. Lisa, good catching up with you. Feel better. Take care. Don't go get licked by any more tanks.
+00:20:20 Speaker 3
+All right? See you later.

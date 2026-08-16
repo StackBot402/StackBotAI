@@ -1,0 +1,562 @@
+{
+  "rep": {
+    "name": "Ian Wilshusen",
+    "ownerId": "81112274",
+    "slug": "ian-wilshusen"
+  },
+  "today": "2026-05-15T00:00:00.000Z",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 20,
+    "weekOfQuarter": 7,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 48,
+    "totalDays": 91,
+    "elapsedPct": 0.5274725274725275
+  },
+  "goals": {
+    "newSellers": {
+      "actual": 35,
+      "target": 65,
+      "attainmentPct": 0.5384615384615384,
+      "elapsedPct": 0.5274725274725275,
+      "status": "onpace",
+      "note": "35 of 65 deals"
+    },
+    "softwareMRR": {
+      "actual": 3455,
+      "target": 5590,
+      "attainmentPct": 0.6180679785330948,
+      "elapsedPct": 0.5274725274725275,
+      "status": "ahead"
+    },
+    "monthlyGMV": {
+      "actual": 510000,
+      "target": 1250000,
+      "attainmentPct": 0.408,
+      "elapsedPct": 0.5274725274725275,
+      "status": "behind"
+    },
+    "payments": {
+      "actual": 127000,
+      "target": 600000,
+      "attainmentPct": 0.21166666666666667,
+      "elapsedPct": 0.5274725274725275,
+      "status": "behind",
+      "note": "12 deals closed-won"
+    },
+    "advertising": {
+      "actual": 42425,
+      "target": 65000,
+      "attainmentPct": 0.6526923076923077,
+      "elapsedPct": 0.5274725274725275,
+      "status": "ahead",
+      "note": "58 deals closed-won"
+    }
+  },
+  "pipelineHealth": {
+    "winRate30": {
+      "won": 21,
+      "lost": 3,
+      "rate": 0.875
+    },
+    "winRate90": {
+      "won": 57,
+      "lost": 16,
+      "rate": 0.7808219178082192
+    },
+    "winRateTrend": "accelerating",
+    "coverage": {
+      "newSellers": {
+        "openValue": 17,
+        "remaining": 30,
+        "ratio": 0.5666666666666667,
+        "status": "low"
+      },
+      "softwareMRR": {
+        "openValue": 815,
+        "remaining": 2135,
+        "ratio": 0.38173302107728335,
+        "status": "low"
+      },
+      "monthlyGMV": {
+        "openValue": 1118500,
+        "remaining": 740000,
+        "ratio": 1.5114864864864865,
+        "status": "low"
+      }
+    },
+    "stale": [
+      {
+        "id": 39631745833,
+        "name": "\"I Should Have Bought It When I Saw It\" Professional Estate Sale Liquidator-",
+        "stage": "Discovery",
+        "daysInStage": 315,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 49778947080,
+        "name": "Farnsworth Auctions - Proxi Prospect",
+        "stage": "Discovery",
+        "daysInStage": 174,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54360218985,
+        "name": "Bud Greenup Real Estate & Auctions - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 111,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54615996217,
+        "name": "Lawson Company Auctioneers - New Deal",
+        "stage": "Proposal",
+        "daysInStage": 108,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53886911581,
+        "name": "Bullion Breaks - New Deal",
+        "stage": "Proposal",
+        "daysInStage": 107,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53500297650,
+        "name": "Junk Fam - New Deal",
+        "stage": "Proposal",
+        "daysInStage": 107,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53500475185,
+        "name": "Armstong Antiques Shop - New Deal",
+        "stage": "Proposal",
+        "daysInStage": 107,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 57397260443,
+        "name": "Pay Way Less - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 73,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58208878392,
+        "name": "Bid Venues - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 55,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58634279067,
+        "name": "Titus Wholesale Group - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 44,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58634316130,
+        "name": "The Brand Auctions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 43,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58634192269,
+        "name": "Tech Recovery Solutions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 43,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58986849923,
+        "name": "Southern Fine Art - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 36,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 58986217309,
+        "name": "Kiss My Texas Grits - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 36,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59186261155,
+        "name": "Paragon Auctions and Liquidations - GP",
+        "stage": "Free Trial",
+        "daysInStage": 28,
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      }
+    ],
+    "staleCount": 15,
+    "trialExpiring": [
+      {
+        "id": 58634279067,
+        "name": "Titus Wholesale Group - New Deal",
+        "daysInStage": 44
+      },
+      {
+        "id": 58634316130,
+        "name": "The Brand Auctions - New Deal",
+        "daysInStage": 43
+      },
+      {
+        "id": 58634192269,
+        "name": "Tech Recovery Solutions - New Deal",
+        "daysInStage": 43
+      },
+      {
+        "id": 58986849923,
+        "name": "Southern Fine Art - New Deal",
+        "daysInStage": 36
+      },
+      {
+        "id": 58986217309,
+        "name": "Kiss My Texas Grits - New Deal",
+        "daysInStage": 36
+      },
+      {
+        "id": 59186261155,
+        "name": "Paragon Auctions and Liquidations - GP",
+        "daysInStage": 28
+      }
+    ],
+    "openCount": 17,
+    "openAmountSum": 815,
+    "openExpectedSum": 1118500,
+    "stageCounts": {
+      "discovery": 5,
+      "freeTrial": 7,
+      "proposal": 5,
+      "onboarding": 0
+    }
+  },
+  "activity": {
+    "touchedThisWeek": 2,
+    "touchedPct": 0.11764705882352941,
+    "noContact7": 15,
+    "noContact14": 14,
+    "noContactList": [
+      {
+        "id": 59186261155,
+        "name": "Paragon Auctions and Liquidations - GP",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": null
+      },
+      {
+        "id": 54615996217,
+        "name": "Lawson Company Auctioneers - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "daysSinceContact": null
+      },
+      {
+        "id": 39631745833,
+        "name": "\"I Should Have Bought It When I Saw It\" Professional Estate Sale Liquidator-",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "daysSinceContact": null
+      },
+      {
+        "id": 54360218985,
+        "name": "Bud Greenup Real Estate & Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "daysSinceContact": 111
+      },
+      {
+        "id": 53886911581,
+        "name": "Bullion Breaks - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "daysSinceContact": 107
+      },
+      {
+        "id": 53500475185,
+        "name": "Armstong Antiques Shop - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "daysSinceContact": 107
+      },
+      {
+        "id": 49778947080,
+        "name": "Farnsworth Auctions - Proxi Prospect",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "daysSinceContact": 91
+      },
+      {
+        "id": 53500297650,
+        "name": "Junk Fam - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "daysSinceContact": 51
+      },
+      {
+        "id": 58634192269,
+        "name": "Tech Recovery Solutions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 43
+      },
+      {
+        "id": 58634279067,
+        "name": "Titus Wholesale Group - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 43
+      },
+      {
+        "id": 58208878392,
+        "name": "Bid Venues - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "daysSinceContact": 31
+      },
+      {
+        "id": 58986217309,
+        "name": "Kiss My Texas Grits - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 14
+      },
+      {
+        "id": 58634316130,
+        "name": "The Brand Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 14
+      },
+      {
+        "id": 57397260443,
+        "name": "Pay Way Less - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "daysSinceContact": 14
+      },
+      {
+        "id": 58986849923,
+        "name": "Southern Fine Art - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 60182335642,
+        "name": "Fairlook Antiques - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Proposal",
+        "daysSinceContact": 2
+      },
+      {
+        "id": 60182296193,
+        "name": "Archeology Estates - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "daysSinceContact": -1
+      }
+    ],
+    "zeroActivityWins": [
+      {
+        "id": 60275596057,
+        "name": "Davis & Bell Auction Services LLC. - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60254166098,
+        "name": "Kracke Auctions - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60252821309,
+        "name": "Tex Auctions New Braunfels - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60177597700,
+        "name": "Idaho Liquidators - New Deal",
+        "pipeline": "New Seller",
+        "amount": 95,
+        "expectedRevenue": 45000
+      },
+      {
+        "id": 60142073512,
+        "name": "Davis & Bell Auction Services LLC. - STBN",
+        "pipeline": "Ads",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60083591217,
+        "name": "Davis & Bell Auction Services LLC. - STBN",
+        "pipeline": "Ads",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60142038626,
+        "name": "Davis & Bell Auction Services LLC. - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 60076939424,
+        "name": "Kracke Auctions - Restart",
+        "pipeline": "720603561",
+        "amount": 95,
+        "expectedRevenue": 20000
+      },
+      {
+        "id": 60033747093,
+        "name": "Timbeaus - New Deal",
+        "pipeline": "New Seller",
+        "amount": 95,
+        "expectedRevenue": 8000
+      },
+      {
+        "id": 60019820310,
+        "name": "U-1 Auctions - New Deal",
+        "pipeline": "New Seller",
+        "amount": 95,
+        "expectedRevenue": 11000
+      },
+      {
+        "id": 59915171379,
+        "name": "Fairbanks Auction Co. - Restart",
+        "pipeline": "New Seller",
+        "amount": 95,
+        "expectedRevenue": 15000
+      },
+      {
+        "id": 59680308081,
+        "name": "Estate Transitions - NSP",
+        "pipeline": "Ads",
+        "amount": 500,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59418974294,
+        "name": "Tex Auctions - Buda - CBE",
+        "pipeline": "Ads",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369339269,
+        "name": "Downs Auction - STBN",
+        "pipeline": "Ads",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59369897267,
+        "name": "Downs Auction - CBE",
+        "pipeline": "Ads",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186339846,
+        "name": "Downs Auction - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186399030,
+        "name": "Downs Auction - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59186205813,
+        "name": "Osprey Ordinance - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59225095223,
+        "name": "Elliott Sales - New Deal",
+        "pipeline": "New Seller",
+        "amount": 85,
+        "expectedRevenue": 6000
+      },
+      {
+        "id": 59171656705,
+        "name": "Professional Real Estate Group Auction Division - New Deal",
+        "pipeline": "720603561",
+        "amount": 95,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59153671432,
+        "name": "Shores Auction Service - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 59151390527,
+        "name": "Tex Auctions - Buda - CBE",
+        "pipeline": "Ads",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58906023609,
+        "name": "Tex Auctions - Buda - CBE",
+        "pipeline": "Ads",
+        "amount": 1000,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58902450492,
+        "name": "Tex Auctions - Buda - CBA",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 58630672708,
+        "name": "Tex Auctions - Buda - CBA (5th sale)",
+        "pipeline": "Ads",
+        "amount": 595,
+        "expectedRevenue": 0
+      }
+    ],
+    "lostLast7": [],
+    "createdQTDTotal": 126
+  }
+}

@@ -1,0 +1,290 @@
+---
+description: Investor weekly pipeline workbook — per-tab cell mapping, data sources, and computation rules
+globs: ["Executive Agent/weekly-pipeline/**"]
+---
+
+# Investor Weekly Pipeline — Cell Mapping & Source Reference
+
+Live workbook: `Executive Agent/weekly-pipeline/<YYYY>Q<N>_Weekly Pipeline.xlsx`
+Snapshot naming + week math: see `.cursor/rules/investor-weekly-snapshot.mdc`
+
+## Workbook layout
+
+| # | Tab | Purpose | Visible |
+|---|---|---|---|
+| 1 | `Summary` | Exec overview, references all section tabs | Yes |
+| 2 | `1. PAYMENTS>>` | section divider | Yes |
+| 3 | `1a. Payments Pipeline` | Q weekly pipeline, $ARR | Yes |
+| 4 | `1b. Payments YTD` | Monthly YTD, $k ARR | Yes |
+| 5 | `1c. Payments Pipeline Created` | Pipeline creation tracker | Hidden |
+| 6 | `2. SOFTWARE>>` | section divider | Yes |
+| 7 | `2a. Software Pipeline` | Q weekly pipeline, $MRR | Yes |
+| 8 | `2b. Software YTD` | Monthly YTD, $k MRR | Yes |
+| 9 | `2c. Software Pipeline Created` | Pipeline creation tracker | Hidden |
+| 10 | `3. CUSTOMERS>>` | section divider | Yes |
+| 11 | `3a. Customer Pipeline` | Q weekly pipeline, counts | Yes |
+| 12 | `3b. Customers - YTD` | Monthly YTD, counts | Yes |
+| 13 | `3c. Customers Pipeline Created` | Pipeline creation tracker, inbound counts | Hidden |
+| 14 | `4. ADS>>` | section divider | Yes |
+| 15 | `4a. Ads Results` | Q weekly revenue actuals, $k | Yes |
+| 16 | `4b. Ads YTD Results` | Monthly YTD, $k | Yes |
+| 17 | `4c. Ads Pipeline Created` | (scaffold; not yet active) | Hidden |
+
+## Cross-cutting conventions
+
+- Week numbering: Sun–Sat weeks, week 1 of year = week containing Jan 1 (matches `weekly-comparisons.xlsx`).
+- Quarter = 13 weeks. Q1 = year weeks 1–13, Q2 = 14–26, Q3 = 27–39, Q4 = 40–52.
+- Weekly tabs (Xa) use **quarter-week 1–13** as column headers, with D = Week 1.
+- YTD tabs (Xb) use **calendar months Jan–Dec**.
+- **Pipeline-stage cells** (rows under "Pipeline by Stage" on each Xa tab) are **HubSpot weekly snapshots**. They reflect open pipeline at the moment of the snapshot and **must not be back-filled retroactively** — HubSpot does not retain historical stage data per week.
+
+## Computation rules
+
+### MPV → $ARR (Payments)
+`$ARR = projected_MPV × 12 × 0.0085` (85 bps take rate)
+Used on 1a, 1b, 1c. Source property = HubSpot deal `projected_MPV` (or equivalent — verify at discovery).
+
+### Implied Forecast (1a / 2a / 3a)
+For week column N in the quarter (1..13):
+`Forecast(N) = cumulative_closed_won_through_week_N / N × 13`
+- 1a Row 20 references 1a Row 10 (Closed Won, cumulative). Native Excel formulas: `=D10/1*13`, `=E10/2*13`, …, `=P10/13*13`.
+- 2a Row 22 references 2a Row 10 (Net New Closed Won only — not Total). Excludes Restarts intentionally.
+- 3a Row 23 references 3a Row 11 (Net New count only).
+
+### Week → month bucketing (Xb tabs derived from Xa weekly data)
+**Rule:** Thursday-anchor — a Sun–Sat week belongs to the calendar month containing its **Thursday**.
+(Aligns with ISO week convention; differs from strict "majority of days" only in the edge case where Wed is in month M and Thu is in month M+1.)
+Implemented in `scripts/lib/month-bucketing.mjs`. Applies uniformly to 1b Row 8, 2b Row 8/9, 3b Row 8/9, 4b Row 8.
+
+## HubSpot pipelines used
+
+| Pipeline | Drives | Stages (visible to investor report) |
+|---|---|---|
+| **Global Payments Pipeline** (`721766976`) | 1a, 1b, 1c | Engagement (`1052383395`), Statements (`1052383396`), Rate Analysis (`1052383397`), Onboarding (`1052383398`), Closed Won (`1052383400`), Closed Lost (`1052383401`) |
+| **New Seller Pipeline** (`default`) | 2a Row 10, 2b Row 8, 2c, 3a Row 11, 3b Row 8, 3c | Discovery (`qualifiedtobuy`), Free Trial (`presentationscheduled`), Proposal (`decisionmakerboughtin`), Onboarding (`1052383553`), Closed Won (`closedwon`), Closed Lost (`closedlost`) |
+| **Restarts Pipeline** (`720603561`) | 2a Row 11, 2b Row 9, 3a Row 12, 3b Row 9 | Closed Won (`1052367984`) — only stage we query |
+| **Ads Pipeline** (`721662475`) | 4c (when activated) | Closed Won (`1052365936`). 4a/4b revenue actuals NOT from HubSpot — use `weekly-comparisons.xlsx`. |
+
+**Pull only deals in these named pipelines.** Full IDs in `Executive Agent/weekly-pipeline/hubspot-mapping.json`.
+
+**Deal properties used:**
+- `amount` — $MRR for Software/Customers (New Seller + Restarts pipelines)
+- `estimated_monthly_credit_card_volume` — MPV for Payments (Global Payments pipeline); convert to $ARR via `× 12 × 0.0085`
+- `expected_revenue` — "Monthly GMV Potential" (Summary Row 12 metric on Global Payments deals)
+- `createdate` — for 1c/2c/3c "Pipeline Created" monthly grouping
+- `closedate` — for closed-won YTD-in-quarter filtering
+- `pipeline`, `dealstage` — pipeline/stage filtering
+
+**3c scope:** ALL New Seller pipeline deals created per month (no inbound filter — subtitle says "Inbound Free Trial and Seller Leads" but data is unfiltered). Subtitle text should be updated when 1c/2c/3c restructure happens.
+
+## Per-tab cell mapping
+
+### `1a. Payments Pipeline` ($ARR, 13-week)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| D5 | Manual target | Quarterly $ARR budget (set once per quarter) |
+| D8 | Manual anchor | Week 1 start date (Sunday); E8:P8 = `=prev+7` |
+| **D10:P10** | DATA cumulative | HubSpot **Global Payments** — sum of $ARR for deals closed-won where `closedate ≤ week-end Saturday`, summed YTD-in-quarter |
+| D13:P16 | DATA snapshot | HubSpot **Global Payments** open deals by stage. Engagement (13), Statements (14), Rate Analysis (15), Onboarding (16). **No back-fill.** |
+| D17:P17 | Formula | `=IF(SUM(D13:D16)=0,"",SUM(D13:D16))` |
+| **D20:P20** | Formula | `=X10/<week#>*13` (Implied Forecast — cumulative closed / weeks × 13) |
+| D21:P21 | Formula | `=D20/$D$5` |
+| D25:P25 | Formula | `=$D$5` (Q2 Plan; constant target across weeks) |
+| D26:P26 | Formula | `=IF(D10="","",D10)` (Booked mirror) |
+| D27:P27 | Formula | `=IF(SUM(D26)=0,"",SUM(D25-D26))` (To-Go) |
+| D31:P31 | Formula | `=IF(D17="","",D17)` |
+| D32:P32 | Formula | `=IF(D27="","",D27)` |
+| D33:P33 | Formula | `=IFERROR(D31/D32,"")` (Coverage) |
+| D36 | Formula | `=D17` (CQ Pipeline summary) |
+
+### `1b. Payments YTD` ($k ARR, monthly)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| D7 | Manual target | Monthly budget ($k); E7:O7 = `=$D$7` |
+| **D8:O8** | DATA monthly | Derived from 1a Row 10 weekly data by week→month bucketing |
+| D9:O9 | Formula | `=IF((D8/D7)=0,"",D8/D7)` |
+| D12:O12 | Formula | `=D8` (mirror) |
+| **D13:O13** | Static historical | 2025 monthly bookings, $k ARR. Entered once at start of 2026; not refreshed. |
+| D14:O14 | Formula | `=D12/D13` (YoY) |
+| D17:O17 | Formula | Cumulative budget (`=D17+E7`, etc.) |
+| D18:O18 | Formula | `=IF(X8="","",SUM($D$8:X8))` cumulative bookings |
+| D19:O19 | Formula | `=X18/X17` cumulative % |
+
+### `1c. Payments Pipeline Created` (hidden, $k ARR; restructured per walkthrough)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| Row 5 | Headers | Jan 2024 → Dec 2026 (36 month cols) |
+| **Row 7 (2026 cols)** | DATA | HubSpot **Global Payments** — sum of `projected_MPV × 12 × 0.0085` for deals with `createdate` in that month, all stages |
+| Row 8 (TTM) | Formula | `=SUM(prev_12_months_of_row_7)` rolling |
+| Row 11 | Formula | mirror of Row 7 for 2026 cols |
+| Row 12 | Static | 2025 monthly pipeline created |
+| Row 13 | Static | 2024 monthly pipeline created (preserved from prior tracking) |
+| Row 14 | Formula | `=(Row11 - Row12)/Row12` YoY vs '25 |
+
+### `2a. Software Pipeline` ($MRR, 13-week)
+
+Same skeleton as 1a, key differences:
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| D5 | Manual target | Quarterly $MRR budget |
+| **D10:P10** | DATA cumulative | HubSpot **New Seller** — sum of $MRR for deals closed-won, cumulative through week-end |
+| **D11:P11** | DATA cumulative | HubSpot **Restarts** — sum of $MRR for deals closed-won, cumulative through week-end |
+| D12:P12 | Formula | `=SUM(D10:D11)` |
+| D15:P18 | DATA snapshot | HubSpot **New Seller** open deals by stage — Discovery (15), Free Trial (16), Proposal (17), Onboarding (18). **New Seller only — not Restarts. No back-fill.** |
+| D19:P19 | Formula | `=IF(SUM(D15:D18)=0,"",SUM(D15:D18))` |
+| **D22:P22** | Formula | `=X10/<week#>*13` (Implied Forecast — Net New only, not Total) |
+| D27:P27 | Formula | `=$D$5` |
+| (Rest of structure parallel to 1a) | | |
+
+### `2b. Software YTD` ($k MRR, monthly)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| **D7:O7** | Manual targets | Varies by month (Jan–Mar = 13.65, Apr–Oct = 14.3, Nov–Dec = 11.7). **Not flat — preserve as 12 entries.** |
+| **D8:O8** | DATA monthly | Net New: derived from 2a Row 10 by week→month bucketing |
+| **D9:O9** | DATA monthly | Restarts: derived from 2a Row 11 by week→month bucketing |
+| D10:O10 | Formula | `=SUM(D8)` (Net New only — Restarts treated separately). Label: "2026 Bookings - Net New Total". |
+| Rows 14, 19, 20, 21 | Formulas | Cumulative + YoY (Net New only) |
+| **D15:O15** | Static historical | 2025 monthly Net New, $k MRR |
+
+### `2c. Software Pipeline Created` (hidden, $k MRR; restructured)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| Row 5 | Headers | Jan 2024 → Dec 2026 |
+| **Row 7 (2026 cols)** | DATA | HubSpot **New Seller only** — sum of $MRR for deals with `createdate` in month, all stages |
+| Other rows | Same pattern as 1c | |
+
+### `3a. Customer Pipeline` (integer counts, 13-week)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| D4 | Manual target | Quarterly customer count target |
+| **D11:P11** | DATA cumulative | HubSpot **New Seller** — count of deals closed-won, cumulative through week-end |
+| **D12:P12** | DATA cumulative | HubSpot **Restarts** — count of deals closed-won, cumulative through week-end |
+| D13:P13 | Formula | `=SUM(D11:D12)` |
+| D16:P19 | DATA snapshot | HubSpot **New Seller** open deals by stage — same stages as 2a (Discovery/Free Trial/Proposal/Onboarding) |
+| D20:P20 | Formula | `=IF(SUM(D16:D19)=0,"",SUM(D16:D19))` |
+| **D23:P23** | Formula | `=X11/<week#>*13` (Net New count only) |
+| D28:P28 | Formula | `=$D$4` |
+
+### `3b. Customers - YTD` (counts, monthly)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| **D7:O7** | Manual targets | Varies by month (Q1=105, Q2=110, Nov–Dec=90) |
+| **D8:O8** | DATA monthly | Net New: derived from 3a Row 11 weekly counts by week→month bucketing |
+| **D9:O9** | DATA monthly | Restarts: derived from 3a Row 12 |
+| D10:O10 | Formula | `=SUM(D8)` — Net New only. Label: "2026 Bookings - Net New Total". |
+| **D15:O15** | Static historical | 2025 monthly Net New counts |
+
+### `3c. Customers Pipeline Created` (hidden, integer counts; restructured)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| Row 5 | Headers | Jan 2024 → Dec 2026 + Q5:T5 quarter totals (extended through Q4'26) |
+| **Row 7 (2026 cols)** | DATA | HubSpot **New Seller** — count of deals with `createdate` in month, filtered to **inbound sources** (Free Trial + HB Seller Leads) |
+| Subtitle | | "(Inbound Free Trial and Seller Leads)" |
+
+### `4a. Ads Results` ($k weekly revenue)
+
+**Source is NOT HubSpot.** Reads from `Executive Agent/revenue/spreadsheets/weekly-comparisons.xlsx`.
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| D9:P9 | Manual targets | Varies by week |
+| **D10:P10** | DATA weekly (NOT cumulative) | `weekly-comparisons.xlsx` 2026 block — Featured Ad Sales weekly value for matching week |
+| **D11:P11** | DATA weekly (NOT cumulative) | `weekly-comparisons.xlsx` 2026 block — Fixed Ad Sales / Advertising weekly value |
+| D12:P12 | Formula | `=SUM(D10:D11)` |
+| D17:P17 | Static historical | Q2 2025 weekly |
+| R17 | Formula | `='4b. Ads YTD Results'!Q13` (cross-tab) |
+| D22:P24 | Formulas | Cumulative sums |
+
+### `4b. Ads YTD Results` ($k, monthly)
+
+| Cell range | Type | Source / Formula |
+|---|---|---|
+| D7:O7 | Manual targets | Varies by month |
+| **D8:O8** | DATA monthly | Derived from 4a Row 12 weekly data by week→month bucketing |
+| D9:O9 | Formula | `=IF((D8/D7)=0,"",D8/D7)` |
+| D12:O12 | Formula | `=D8` mirror |
+| **D13:O13** | Static historical | 2025 monthly Ads bookings |
+| D14:O14 | Formula | `=D8/D13-1` (relative YoY growth) |
+
+### `Summary` (exec overview)
+
+| Cell | Type | Source / Formula |
+|---|---|---|
+| E2 | Formula | `=TODAY()` |
+| E3 | Formula | `=MOD(WEEKNUM(TODAY(),1)-1, 13) + 1` (quarter-week 1–13) |
+| E4 | Formula | % of quarter complete |
+| **E10** | Sync-written | `'3a. Customer Pipeline'!Net-New-Closed-Won-current-week` |
+| **E11** | Sync-written | `'2a. Software Pipeline'!Row10-current-week / 1000` ($k) |
+| **E12** | Sync-written | Cumulative QTD MPV (Payments — raw MPV, not annualized) |
+| **E13** | Sync-written | `'1a. Payments Pipeline'!Row10-current-week / 1000` ($k ARR) |
+| **E14** | Sync-written | `'4a. Ads Results'!R12` ($k cumulative Q2) |
+| **E15** | Sync-written | Cumulative Featured = SUM('4a'!D10:current_week_col) |
+| **E16** | Sync-written | Cumulative Fixed = SUM('4a'!D11:current_week_col) |
+| **F10:F16** | Sync-written | Targets from each section's D5/D4 |
+| G10:I16 | Formulas | `=E/F`, `=E/$E$3*13`, `=H/F` |
+| J10:J16 | Manual | Status text ("On Track", "Watch", etc.) |
+| **L10:L16** | Sync-written | Current-week Total Pipeline from each section. L14:L16 = "-" (Ads has no pipeline). |
+| M10:M16 | Formulas | `=F-E` |
+| N10:N16 | Formulas | `=L/M` |
+| P10:R16 | Manual / formulas | Monthly Coverage text + cross-tab formulas referencing X8 cells |
+| **U10:W16** | Sync-written or manual | Monthly Pipeline snapshots |
+
+## Build-phase resolved items (2026-05-14)
+
+1. **HubSpot pipeline IDs.** ✓ Discovered. See table above + `hubspot-mapping.json`.
+2. **HubSpot field names.** ✓ Resolved:
+   - Payments MPV: `estimated_monthly_credit_card_volume`
+   - Software/Customers $MRR: `amount` (standard deal Amount)
+   - 3c filter: NONE — include all New Seller deals (subtitle is misleading, will update with 1c/2c/3c restructure)
+3. **Week → month bucketing rule.** ✓ Majority of days (Wednesday-containing month).
+4. **Summary Row 12 (Monthly GMV Potential).** Source: HubSpot `expected_revenue` property on Global Payments open-pipeline deals (literally labeled "Monthly GMV Potential" in HubSpot).
+
+## Still TBD
+
+- **HubSpot private app token** for unattended Sunday runs. Create a HubSpot private app → grant `crm.objects.deals.read` scope → put token in `Executive Agent/weekly-pipeline/scripts/.env` as `HUBSPOT_ACCESS_TOKEN=...`. Without this, the sync only runs interactively (during a Claude session).
+
+## Refresh policy (parallels `revenue-weekly-workflow.mdc`)
+
+- Run cadence: Sunday or Monday, after the user updates manual cells (status text, narrative).
+- Two-pass refresh per run:
+  1. **Target week** (just-ended Sun–Sat) — primary update.
+  2. **Prior week** — refresh to catch late-arriving deal closes / data corrections.
+- **Formula preservation:** Never overwrite a cell whose existing content starts with `=`. Print preserved cells in the review output.
+- **Pipeline-by-stage snapshots:** Write the current-week column only. Do not touch prior weeks' stage values (they're frozen snapshots).
+- **Closed Won (cumulative rows D10/D11 etc.):** Always re-write the current week and prior week with fresh queries. Deltas should be small unless HubSpot stage history was corrected.
+- **Change summary:** After each run, print: changed cells, preserved formulas, anomalies (>20% week-over-week deltas), reconciliation flags.
+
+## Quarter rollover
+
+At Q2 → Q3 transition (week 27 just ended):
+1. User copies `templates/investor-pipeline-template.xlsx` → `2026Q3_Weekly Pipeline.xlsx`.
+2. User updates D5 / D4 quarterly targets, D8 (Week 1 date) on each Xa tab.
+3. Static historical rows (e.g., 1b Row 13) carry forward unchanged.
+4. `save-snapshot.mjs` auto-detects the new quarter file.
+5. `sync-pipeline.mjs` reads new quarter file, writes data for current week.
+
+## Year rollover
+
+At year end:
+1. New `2027Q1_Weekly Pipeline.xlsx` created from template.
+2. The "2025 Bookings" historical rows roll forward to "2026 Bookings" (using just-finished year's actuals).
+3. YoY labels update (e.g., "vs. '25" → "vs. '26").
+4. 1c/2c/3c date headers extend through Dec 2027.
+
+## Cleanup applied (2026-05-14 walkthrough)
+
+For audit/history:
+- Renamed: `4a. Ads Q3 Results` → `4a. Ads Results`; `2c. Software Pipline Created` → `2c. Software Pipeline Created`
+- Deleted: `1d. Ent. Pipeline` (stale)
+- Added: `4c. Ads Pipeline Created` (empty scaffold)
+- Restructured: `1c`, `2c`, `3c` (extended to 2026, fixed labels, added 2026 tracking row)
+- Cell-level fixes: see batch list in walkthrough notes (formulas, label corrections, typo fixes, formula simplifications)

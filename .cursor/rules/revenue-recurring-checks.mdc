@@ -1,0 +1,90 @@
+---
+description: Recurring data-quality checks for revenue reporting weekly updates
+globs: ["Executive Agent/revenue/**"]
+---
+
+# Recurring Checks
+
+Run these checks on every weekly revenue update and include results in the change-review summary.
+
+## 1st-of-Month: James G Murphy Co. Fixed Fees
+
+**Customer:** `James G Murphy Co.` (exact Chargebee name, with the period)
+
+**Expected on the 1st of every month — two separate Chargebee invoices:**
+
+| Line item | Account ID | Account label | Amount | Maps to |
+|---|---|---|---|---|
+| HiBid - Gross Merchandise Value Fee | **43** | "GMV Fee - Fixed" (parent=5) | **$9,250.00** | daily col 7 (HB GMV) + weekly HiBid bucket |
+| Auction Flex Cloud Seat OP | **137** | "AFX Cloud - Outright Purchase" | **$750.00** | daily col 4 (AFCloud) + weekly Auction Flex bucket |
+
+**Confirmed historical invoices (2026):**
+| Month | $9,250 Invoice | $750 Invoice |
+|---|---|---|
+| Jan 1 | 217371 | 217168 |
+| Feb 1 | 223822 | 223628 |
+| Mar 1 | 230298 | 230100 |
+| Apr 1 | 237278 | 237084 |
+
+### When to run the check
+On every weekly update where the target week or prior week contains the 1st of any month, OR proactively whenever inspecting a 1st-of-month row.
+
+### Check logic (deterministic — no guessing required)
+
+For each "1st of month" date in scope, run this query against the warehouse:
+
+```sql
+SELECT ca.id, ROUND(SUM(ci.net_cents)::numeric/100, 2) AS usd, COUNT(*) AS line_items
+FROM fact.charge_item ci
+JOIN fact.charge_invoice inv ON ci.invoice_id = inv.id
+JOIN dim.charge_account ca ON ci.account_id = ca.id
+WHERE inv.created_dt = <YYYYMMDD>
+  AND ci.voided_flag = false AND ci.deleted_flag = false AND inv.deleted_flag = false
+  AND ca.id IN (43, 137)
+  AND ci.net_cents IN (925000, 75000)
+GROUP BY ca.id;
+```
+
+Then evaluate each of the two expected line items independently:
+
+| Result | Interpretation | Action |
+|---|---|---|
+| Both line items present (account 43 = $9,250 AND account 137 = $750) | ✅ Murphy fees are flowing automatically. | Apply standard refresh policy. If the cell still has a manual `=9250+...` formula, **flag as redundant override** (warehouse has caught up). |
+| Account 43 line item missing (no $9,250) | ⚠️ HB GMV will be short by $9,250. | Flag for user. Suggest adding manual override: `=9250+<warehouse_value>` to cell G[row]. |
+| Account 137 line item missing (no $750) | ⚠️ AFCloud will be short by $750. | Flag for user. Suggest adding manual override to cell D[row]. |
+| Both missing | ⚠️ Murphy invoices not yet posted. | Flag prominently. Add both manual overrides. |
+| Wrong amount on either invoice | ⚠️ Pricing change? | Flag for user investigation — do not auto-adjust. |
+
+### Date → Row mapping in `daily-revenue-detail.xlsx` 2026 sheet
+- Jan 1 → row 2 (G2 = HB GMV, D2 = AFCloud)
+- Feb 1 → row 33
+- Mar 1 → row 61
+- Apr 1 → row 92
+- May 1 → row 122
+- Jun 1 → row 153
+- Jul 1 → row 183
+- Aug 1 → row 214
+- Sep 1 → row 245
+- Oct 1 → row 275
+- Nov 1 → row 306
+- Dec 1 → row 336
+
+(In future year sheets, recompute from Jan 1 = row 2.)
+
+### Redundant-override cleanup policy
+When a cell has a formula like `=9250+<value>` AND the warehouse SUM already equals that cell value:
+- Default: **leave the formula in place** (preserves audit trail of the original manual addition)
+- On user request: simplify to a literal equal to the warehouse value
+- Always log "redundant override detected" in the review output so the user can decide
+
+---
+
+## How to Add New Recurring Checks
+
+When the user identifies a new recurring data-quality concern (specific customer, specific cell, specific period), add a section to this file with:
+
+1. **Customer / business rule** in plain English
+2. **Confirmed account IDs and amounts** (look these up in Chargebee + warehouse, don't speculate)
+3. **Trigger condition** (when to run)
+4. **Check logic** (precise SQL + decision matrix)
+5. **Action** (auto-fix vs flag for review)

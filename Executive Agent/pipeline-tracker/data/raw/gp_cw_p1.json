@@ -1,0 +1,1809 @@
+{
+  "results": [
+    {
+      "id": "61129533456",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-28T15:56:44.066Z",
+        "createdate": "2026-06-17T15:58:12.422Z",
+        "dealname": "Grubaugh Auction Service - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "35000",
+        "expected_revenue": "400000",
+        "hs_lastmodifieddate": "2026-07-09T02:54:02.156Z",
+        "hs_object_id": "61129533456",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-17T15:58:12.422Z",
+      "updatedAt": "2026-07-09T02:54:02.156Z",
+      "archived": false
+    },
+    {
+      "id": "61113540481",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-29T18:49:44.583Z",
+        "createdate": "2026-06-15T20:21:22.857Z",
+        "dealname": "Last Call Liquidations - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-07-30T14:13:17.252Z",
+        "hs_object_id": "61113540481",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-15T20:21:22.857Z",
+      "updatedAt": "2026-07-30T14:13:17.252Z",
+      "archived": false
+    },
+    {
+      "id": "61465699601",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-29T23:26:49.463Z",
+        "createdate": "2026-06-24T18:39:22.629Z",
+        "dealname": "Anything and everything - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-10T15:26:52.313Z",
+        "hs_object_id": "61465699601",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-24T18:39:22.629Z",
+      "updatedAt": "2026-08-10T15:26:52.313Z",
+      "archived": false
+    },
+    {
+      "id": "45968821160",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-30T13:51:12.377Z",
+        "createdate": "2025-10-15T14:31:29.839Z",
+        "dealname": "Johnnys Auction - Lake Havasu - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "40000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-07-18T01:14:38.735Z",
+        "hs_object_id": "45968821160",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-10-15T14:31:29.839Z",
+      "updatedAt": "2026-07-18T01:14:38.735Z",
+      "archived": false
+    },
+    {
+      "id": "53354442565",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-30T13:51:36.001Z",
+        "createdate": "2026-01-06T20:16:57.887Z",
+        "dealname": "Honey Bee Estate Sales - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-12T11:48:06.883Z",
+        "hs_object_id": "53354442565",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-01-06T20:16:57.887Z",
+      "updatedAt": "2026-08-12T11:48:06.883Z",
+      "archived": false
+    },
+    {
+      "id": "52218235440",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-30T13:52:08.822Z",
+        "createdate": "2025-12-19T15:17:09.603Z",
+        "dealname": "Cox Auction and Realty - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "2000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-18T00:31:30.851Z",
+        "hs_object_id": "52218235440",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-12-19T15:17:09.603Z",
+      "updatedAt": "2026-07-18T00:31:30.851Z",
+      "archived": false
+    },
+    {
+      "id": "52556955908",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-30T13:52:35.201Z",
+        "createdate": "2025-12-30T20:13:07.811Z",
+        "dealname": "Thompson Auction & Real Estate Services LLC - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "35000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-08-03T13:07:01.300Z",
+        "hs_object_id": "52556955908",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-12-30T20:13:07.811Z",
+      "updatedAt": "2026-08-03T13:07:01.300Z",
+      "archived": false
+    },
+    {
+      "id": "57553724160",
+      "properties": {
+        "amount": "250",
+        "closedate": "2026-06-30T13:54:07.957Z",
+        "createdate": "2026-03-04T21:51:04.029Z",
+        "dealname": "Canning Auction Service - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-07-16T17:04:11.875Z",
+        "hs_object_id": "57553724160",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-03-04T21:51:04.029Z",
+      "updatedAt": "2026-07-16T17:04:11.875Z",
+      "archived": false
+    },
+    {
+      "id": "60330302776",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-30T19:00:10.225Z",
+        "createdate": "2026-05-18T15:44:25.851Z",
+        "dealname": "GP 6/18- Tn 1501 Inc.",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-08-11T22:16:07.450Z",
+        "hs_object_id": "60330302776",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-18T15:44:25.851Z",
+      "updatedAt": "2026-08-11T22:16:07.450Z",
+      "archived": false
+    },
+    {
+      "id": "60962203931",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-30T19:01:45.715Z",
+        "createdate": "2026-06-08T18:26:16.586Z",
+        "dealname": "GP 6/8 - NEXBID",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-10T13:10:37.908Z",
+        "hs_object_id": "60962203931",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-08T18:26:16.586Z",
+      "updatedAt": "2026-08-10T13:10:37.908Z",
+      "archived": false
+    },
+    {
+      "id": "60239688285",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-30T19:02:30.705Z",
+        "createdate": "2026-05-13T19:35:24.531Z",
+        "dealname": "GP 6/10 - Clover Coin & Bullion, LLC",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "60000",
+        "expected_revenue": "60000",
+        "hs_lastmodifieddate": "2026-08-10T21:06:43.408Z",
+        "hs_object_id": "60239688285",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-13T19:35:24.531Z",
+      "updatedAt": "2026-08-10T21:06:43.408Z",
+      "archived": false
+    },
+    {
+      "id": "60036798506",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-06-30T19:15:40.858Z",
+        "createdate": "2026-05-05T19:29:45.588Z",
+        "dealname": "402 Liquidation - Malone Luiken Liquidation - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-04T16:05:39.956Z",
+        "hs_object_id": "60036798506",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-05T19:29:45.588Z",
+      "updatedAt": "2026-08-04T16:05:39.956Z",
+      "archived": false
+    },
+    {
+      "id": "61873025152",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-01T13:21:45.696Z",
+        "createdate": "2026-07-01T13:30:27.997Z",
+        "dealname": "Treasure Depot - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-16T04:15:00.180Z",
+        "hs_object_id": "61873025152",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-01T13:30:27.997Z",
+      "updatedAt": "2026-08-16T04:15:00.180Z",
+      "archived": false
+    },
+    {
+      "id": "62044504226",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-01T16:39:04.931Z",
+        "createdate": "2026-07-01T16:38:22.787Z",
+        "dealname": "NJX Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-12T21:30:57.692Z",
+        "hs_object_id": "62044504226",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-01T16:38:22.787Z",
+      "updatedAt": "2026-08-12T21:30:57.692Z",
+      "archived": false
+    },
+    {
+      "id": "60714069640",
+      "properties": {
+        "amount": "",
+        "closedate": "2026-07-01T18:53:45.473Z",
+        "createdate": "2026-05-29T17:14:37.930Z",
+        "dealname": "Delta Mike Resale, LLC - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "7000",
+        "expected_revenue": "7000",
+        "hs_lastmodifieddate": "2026-07-18T02:25:21.759Z",
+        "hs_object_id": "60714069640",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-29T17:14:37.930Z",
+      "updatedAt": "2026-07-18T02:25:21.759Z",
+      "archived": false
+    },
+    {
+      "id": "62044634527",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-01T19:27:29.368Z",
+        "createdate": "2026-07-01T19:28:14.196Z",
+        "dealname": "Rockstar Bids - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "40000",
+        "expected_revenue": "75000",
+        "hs_lastmodifieddate": "2026-07-09T02:54:01.962Z",
+        "hs_object_id": "62044634527",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-01T19:28:14.196Z",
+      "updatedAt": "2026-07-09T02:54:01.962Z",
+      "archived": false
+    },
+    {
+      "id": "61024875145",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-01T21:43:14.839Z",
+        "createdate": "2026-06-10T18:40:28.255Z",
+        "dealname": "WilHaven Estate Sales - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "4000",
+        "expected_revenue": "4000",
+        "hs_lastmodifieddate": "2026-08-05T23:48:26.743Z",
+        "hs_object_id": "61024875145",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-10T18:40:28.255Z",
+      "updatedAt": "2026-08-05T23:48:26.743Z",
+      "archived": false
+    },
+    {
+      "id": "62090381460",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-02T13:18:53.925Z",
+        "createdate": "2026-07-02T13:18:36.396Z",
+        "dealname": "Pallet Pull Liquidators - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-07-27T13:28:15.358Z",
+        "hs_object_id": "62090381460",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-02T13:18:36.396Z",
+      "updatedAt": "2026-07-27T13:28:15.358Z",
+      "archived": false
+    },
+    {
+      "id": "62121533549",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-02T20:02:04.439Z",
+        "createdate": "2026-07-02T20:02:47.634Z",
+        "dealname": "Zanger Auctions and Estate Sales - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T15:25:54.926Z",
+        "hs_object_id": "62121533549",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-02T20:02:47.634Z",
+      "updatedAt": "2026-08-06T15:25:54.926Z",
+      "archived": false
+    },
+    {
+      "id": "61750877515",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-02T21:06:21.485Z",
+        "createdate": "2026-06-29T18:15:28.332Z",
+        "dealname": "Texas Treasure Finds Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-10T14:34:51.225Z",
+        "hs_object_id": "61750877515",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-29T18:15:28.332Z",
+      "updatedAt": "2026-08-10T14:34:51.225Z",
+      "archived": false
+    },
+    {
+      "id": "61355716395",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-03T16:07:22.344Z",
+        "createdate": "2026-06-22T18:29:35.666Z",
+        "dealname": "Hwy 126 Feed Lot - GP - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-07-13T18:35:46.988Z",
+        "hs_object_id": "61355716395",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-22T18:29:35.666Z",
+      "updatedAt": "2026-07-13T18:35:46.988Z",
+      "archived": false
+    },
+    {
+      "id": "61205767556",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-03T16:08:23.594Z",
+        "createdate": "2026-06-17T20:45:57.401Z",
+        "dealname": "C.H.E. Inc. - GP - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-12T20:13:14.578Z",
+        "hs_object_id": "61205767556",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-17T20:45:57.401Z",
+      "updatedAt": "2026-08-12T20:13:14.578Z",
+      "archived": false
+    },
+    {
+      "id": "60717276518",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-03T16:09:05.397Z",
+        "createdate": "2026-05-29T21:24:57.752Z",
+        "dealname": "Tiger Real Estate & Auction - GP - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-11T19:52:28.920Z",
+        "hs_object_id": "60717276518",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-29T21:24:57.752Z",
+      "updatedAt": "2026-08-11T19:52:28.920Z",
+      "archived": false
+    },
+    {
+      "id": "61138832999",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-03T16:10:03.425Z",
+        "createdate": "2026-06-16T19:10:20.176Z",
+        "dealname": "Kentucky Online Auction - GP - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-07-09T02:54:07.516Z",
+        "hs_object_id": "61138832999",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-16T19:10:20.176Z",
+      "updatedAt": "2026-07-09T02:54:07.516Z",
+      "archived": false
+    },
+    {
+      "id": "60857699901",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-04T13:54:17.772Z",
+        "createdate": "2026-06-04T13:54:53.112Z",
+        "dealname": "Nebraska Market - GP - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "7000",
+        "expected_revenue": "7000",
+        "hs_lastmodifieddate": "2026-08-13T22:34:57.790Z",
+        "hs_object_id": "60857699901",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-04T13:54:53.112Z",
+      "updatedAt": "2026-08-13T22:34:57.790Z",
+      "archived": false
+    },
+    {
+      "id": "60781505578",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-06T13:29:30.046Z",
+        "createdate": "2026-06-01T15:17:39.789Z",
+        "dealname": "Connie's Estate Sales - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-07-18T01:32:01.578Z",
+        "hs_object_id": "60781505578",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-01T15:17:39.789Z",
+      "updatedAt": "2026-07-18T01:32:01.578Z",
+      "archived": false
+    },
+    {
+      "id": "57980221753",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-06T18:35:25.307Z",
+        "createdate": "2026-03-13T15:52:56.667Z",
+        "dealname": "GP 3/13 - Coco's Corner",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-07-18T03:08:43.933Z",
+        "hs_object_id": "57980221753",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-03-13T15:52:56.667Z",
+      "updatedAt": "2026-07-18T03:08:43.933Z",
+      "archived": false
+    },
+    {
+      "id": "61292753307",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-06T18:36:07.479Z",
+        "createdate": "2026-06-18T20:13:28.798Z",
+        "dealname": "GP 6/18 - GET SOLD WORLDWIDE LLC.",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-08-14T19:19:55.216Z",
+        "hs_object_id": "61292753307",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-18T20:13:28.798Z",
+      "updatedAt": "2026-08-14T19:19:55.216Z",
+      "archived": false
+    },
+    {
+      "id": "61352428842",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-06T18:37:14.796Z",
+        "createdate": "2026-06-19T18:17:57.513Z",
+        "dealname": "GP 6/19 Buntrock Auction Service",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-07-09T02:54:04.062Z",
+        "hs_object_id": "61352428842",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-19T18:17:57.513Z",
+      "updatedAt": "2026-07-09T02:54:04.062Z",
+      "archived": false
+    },
+    {
+      "id": "61024607052",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-06T18:38:24.723Z",
+        "createdate": "2026-06-09T19:17:57.290Z",
+        "dealname": "GP 6/9 - Prime Auctions (Formerly Prime Auction Company)",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "30000",
+        "expected_revenue": "30000",
+        "hs_lastmodifieddate": "2026-07-09T01:09:30.635Z",
+        "hs_object_id": "61024607052",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-09T19:17:57.290Z",
+      "updatedAt": "2026-07-09T01:09:30.635Z",
+      "archived": false
+    },
+    {
+      "id": "61763919414",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-06T21:38:50.332Z",
+        "createdate": "2026-06-29T21:33:42.735Z",
+        "dealname": " DealzUnlimited LLC - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-08-05T03:08:27.695Z",
+        "hs_object_id": "61763919414",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-29T21:33:42.735Z",
+      "updatedAt": "2026-08-05T03:08:27.695Z",
+      "archived": false
+    },
+    {
+      "id": "61209488730",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-06T23:24:59.257Z",
+        "createdate": "2026-06-17T23:59:55.682Z",
+        "dealname": "BidHub - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-07-14T14:32:08.571Z",
+        "hs_object_id": "61209488730",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-17T23:59:55.682Z",
+      "updatedAt": "2026-07-14T14:32:08.571Z",
+      "archived": false
+    },
+    {
+      "id": "61129594969",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-06T23:25:40.531Z",
+        "createdate": "2026-06-17T15:37:04.014Z",
+        "dealname": "One Community Real Estate and Auction - GP (Submitted by Kira)",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "70000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T15:25:04.390Z",
+        "hs_object_id": "61129594969",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-17T15:37:04.014Z",
+      "updatedAt": "2026-08-15T15:25:04.390Z",
+      "archived": false
+    },
+    {
+      "id": "61872699681",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-07T17:55:42.559Z",
+        "createdate": "2026-06-30T15:39:13.519Z",
+        "dealname": "FLASH BIDS - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "75000",
+        "expected_revenue": "75000",
+        "hs_lastmodifieddate": "2026-08-14T17:21:14.313Z",
+        "hs_object_id": "61872699681",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-30T15:39:13.519Z",
+      "updatedAt": "2026-08-14T17:21:14.313Z",
+      "archived": false
+    },
+    {
+      "id": "61507399947",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-08T03:51:35.186Z",
+        "createdate": "2026-06-23T20:28:57.792Z",
+        "dealname": "Smokey Mountain Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-07-27T19:07:07.523Z",
+        "hs_object_id": "61507399947",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-23T20:28:57.792Z",
+      "updatedAt": "2026-07-27T19:07:07.523Z",
+      "archived": false
+    },
+    {
+      "id": "61625314440",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-08T15:54:05.173Z",
+        "createdate": "2026-06-25T21:47:03.868Z",
+        "dealname": "Hobby Oaks Trading Ltd - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "7000",
+        "expected_revenue": "7000",
+        "hs_lastmodifieddate": "2026-08-14T18:43:07.739Z",
+        "hs_object_id": "61625314440",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-25T21:47:03.868Z",
+      "updatedAt": "2026-08-14T18:43:07.739Z",
+      "archived": false
+    },
+    {
+      "id": "61625186995",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-08T18:45:37.059Z",
+        "createdate": "2026-06-25T19:37:06.139Z",
+        "dealname": "The Mystery Box CO - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "30000",
+        "expected_revenue": "30000",
+        "hs_lastmodifieddate": "2026-07-09T02:54:01.942Z",
+        "hs_object_id": "61625186995",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-25T19:37:06.139Z",
+      "updatedAt": "2026-07-09T02:54:01.942Z",
+      "archived": false
+    },
+    {
+      "id": "51515327276",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-08T18:46:25.627Z",
+        "createdate": "2025-12-10T15:42:42.405Z",
+        "dealname": "Y&G Scientific - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "7500",
+        "expected_revenue": "7500",
+        "hs_lastmodifieddate": "2026-07-17T23:01:20.749Z",
+        "hs_object_id": "51515327276",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-12-10T15:42:42.405Z",
+      "updatedAt": "2026-07-17T23:01:20.749Z",
+      "archived": false
+    },
+    {
+      "id": "55200017293",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-09T22:04:22.882Z",
+        "createdate": "2026-02-02T06:08:17.403Z",
+        "dealname": "Weiner Junkies Estate Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "12000",
+        "expected_revenue": "12000",
+        "hs_lastmodifieddate": "2026-08-16T02:51:59.128Z",
+        "hs_object_id": "55200017293",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-02-02T06:08:17.403Z",
+      "updatedAt": "2026-08-16T02:51:59.128Z",
+      "archived": false
+    },
+    {
+      "id": "46557949359",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-10T16:29:40.852Z",
+        "createdate": "2025-10-20T14:27:50.999Z",
+        "dealname": "400 market north - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-11T23:24:54.257Z",
+        "hs_object_id": "46557949359",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-10-20T14:27:50.999Z",
+      "updatedAt": "2026-08-11T23:24:54.257Z",
+      "archived": false
+    },
+    {
+      "id": "61054011437",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-10T16:43:33.611Z",
+        "createdate": "2026-06-12T21:11:35.023Z",
+        "dealname": "Texas Premier Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-05T02:45:41.700Z",
+        "hs_object_id": "61054011437",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-12T21:11:35.023Z",
+      "updatedAt": "2026-08-05T02:45:41.700Z",
+      "archived": false
+    },
+    {
+      "id": "62115218256",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-10T16:46:51.320Z",
+        "createdate": "2026-07-02T20:20:01.867Z",
+        "dealname": "Caring Transitions of Valdosta - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-07-21T17:01:05.231Z",
+        "hs_object_id": "62115218256",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-02T20:20:01.867Z",
+      "updatedAt": "2026-07-21T17:01:05.231Z",
+      "archived": false
+    },
+    {
+      "id": "59915117187",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-10T19:57:28.557Z",
+        "createdate": "2026-05-04T21:16:13.223Z",
+        "dealname": "Rockey Auctions - Global Payments",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "1100000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-09T23:22:36.646Z",
+        "hs_object_id": "59915117187",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-04T21:16:13.223Z",
+      "updatedAt": "2026-08-09T23:22:36.646Z",
+      "archived": false
+    },
+    {
+      "id": "61763920051",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-13T19:49:59.442Z",
+        "createdate": "2026-06-29T22:08:05.374Z",
+        "dealname": "We Do It 4 Less LLC - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-07-24T03:23:55.308Z",
+        "hs_object_id": "61763920051",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-29T22:08:05.374Z",
+      "updatedAt": "2026-07-24T03:23:55.308Z",
+      "archived": false
+    },
+    {
+      "id": "62045490235",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-13T20:06:32.296Z",
+        "createdate": "2026-07-01T21:54:17.863Z",
+        "dealname": "GP 7/2 - Elias Auctions",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-12T18:57:55.403Z",
+        "hs_object_id": "62045490235",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-01T21:54:17.863Z",
+      "updatedAt": "2026-08-12T18:57:55.403Z",
+      "archived": false
+    },
+    {
+      "id": "62121918124",
+      "properties": {
+        "amount": "0",
+        "closedate": "2026-07-13T20:31:23.298Z",
+        "createdate": "2026-07-06T21:52:23.432Z",
+        "dealname": "Red Bird Farmstead - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "12500",
+        "expected_revenue": "12500",
+        "hs_lastmodifieddate": "2026-08-03T00:25:57.107Z",
+        "hs_object_id": "62121918124",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-06T21:52:23.432Z",
+      "updatedAt": "2026-08-03T00:25:57.107Z",
+      "archived": false
+    },
+    {
+      "id": "60897499665",
+      "properties": {
+        "amount": "0",
+        "closedate": "2026-07-13T20:39:02.049Z",
+        "createdate": "2026-06-05T21:57:23.647Z",
+        "dealname": "ToyTexx - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "65000",
+        "expected_revenue": "65000",
+        "hs_lastmodifieddate": "2026-08-10T15:14:41.165Z",
+        "hs_object_id": "60897499665",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-05T21:57:23.647Z",
+      "updatedAt": "2026-08-10T15:14:41.165Z",
+      "archived": false
+    },
+    {
+      "id": "61873007431",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-13T21:34:59.351Z",
+        "createdate": "2026-06-30T20:34:55.649Z",
+        "dealname": "AK PRESTIGE AUCTIONS - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-06T14:10:32.453Z",
+        "hs_object_id": "61873007431",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-30T20:34:55.649Z",
+      "updatedAt": "2026-08-06T14:10:32.453Z",
+      "archived": false
+    },
+    {
+      "id": "61764905858",
+      "properties": {
+        "amount": "",
+        "closedate": "2026-07-13T21:44:56.499Z",
+        "createdate": "2026-06-29T22:42:41.328Z",
+        "dealname": "Arizona Pick'n - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "6000",
+        "expected_revenue": "6000",
+        "hs_lastmodifieddate": "2026-07-27T19:44:33.578Z",
+        "hs_object_id": "61764905858",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-29T22:42:41.328Z",
+      "updatedAt": "2026-07-27T19:44:33.578Z",
+      "archived": false
+    },
+    {
+      "id": "62622523026",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-14T02:43:47.678Z",
+        "createdate": "2026-07-14T02:44:23.152Z",
+        "dealname": "Magic Gavel Auctions - GP (ACH)",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "35000",
+        "expected_revenue": "35000",
+        "hs_lastmodifieddate": "2026-07-15T07:55:47.115Z",
+        "hs_object_id": "62622523026",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-14T02:44:23.152Z",
+      "updatedAt": "2026-07-15T07:55:47.115Z",
+      "archived": false
+    },
+    {
+      "id": "62115499314",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-14T21:22:10.544Z",
+        "createdate": "2026-07-07T14:56:33.622Z",
+        "dealname": "Sparks Auction LLC - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "100000",
+        "expected_revenue": "100000",
+        "hs_lastmodifieddate": "2026-08-15T18:38:50.472Z",
+        "hs_object_id": "62115499314",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-07T14:56:33.622Z",
+      "updatedAt": "2026-08-15T18:38:50.472Z",
+      "archived": false
+    },
+    {
+      "id": "45491369587",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-14T21:24:05.781Z",
+        "createdate": "2025-10-08T21:20:36.781Z",
+        "dealname": "CSL Auctions - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "2500",
+        "expected_revenue": "2500",
+        "hs_lastmodifieddate": "2026-07-16T15:44:33.865Z",
+        "hs_object_id": "45491369587",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-10-08T21:20:36.781Z",
+      "updatedAt": "2026-07-16T15:44:33.865Z",
+      "archived": false
+    },
+    {
+      "id": "62121720359",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-14T21:26:36.552Z",
+        "createdate": "2026-07-02T20:42:14.730Z",
+        "dealname": "The Artifact Bureau - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-07-16T22:06:54.977Z",
+        "hs_object_id": "62121720359",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-02T20:42:14.730Z",
+      "updatedAt": "2026-07-16T22:06:54.977Z",
+      "archived": false
+    },
+    {
+      "id": "61024635995",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-15T13:24:17.389Z",
+        "createdate": "2026-06-09T20:50:31.487Z",
+        "dealname": "Miles Creek Collective - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-07T02:14:44.620Z",
+        "hs_object_id": "61024635995",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-09T20:50:31.487Z",
+      "updatedAt": "2026-08-07T02:14:44.620Z",
+      "archived": false
+    },
+    {
+      "id": "61209605014",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-15T18:10:19.668Z",
+        "createdate": "2026-06-17T19:23:00.516Z",
+        "dealname": "TaDa Hot Deals - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-14T16:59:53.352Z",
+        "hs_object_id": "61209605014",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-17T19:23:00.516Z",
+      "updatedAt": "2026-08-14T16:59:53.352Z",
+      "archived": false
+    },
+    {
+      "id": "61873383238",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-15T18:11:36.422Z",
+        "createdate": "2026-06-30T16:17:47.881Z",
+        "dealname": "Pink Hill Auction Company LLC - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-10T13:11:28.493Z",
+        "hs_object_id": "61873383238",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-30T16:17:47.881Z",
+      "updatedAt": "2026-08-10T13:11:28.493Z",
+      "archived": false
+    },
+    {
+      "id": "62661100438",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-15T19:15:19.480Z",
+        "createdate": "2026-07-15T19:16:04.646Z",
+        "dealname": "Evan Back - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-07-29T19:21:32.222Z",
+        "hs_object_id": "62661100438",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-15T19:16:04.646Z",
+      "updatedAt": "2026-07-29T19:21:32.222Z",
+      "archived": false
+    },
+    {
+      "id": "62616621074",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-15T19:21:39.557Z",
+        "createdate": "2026-07-13T14:21:46.797Z",
+        "dealname": "Lucky Auction Company Inc - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-11T20:04:18.221Z",
+        "hs_object_id": "62616621074",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-13T14:21:46.797Z",
+      "updatedAt": "2026-08-11T20:04:18.221Z",
+      "archived": false
+    },
+    {
+      "id": "61111846977",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-15T19:24:52.935Z",
+        "createdate": "2026-06-15T17:04:11.319Z",
+        "dealname": "DealFW Stockyard Co. - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-10T13:10:35.719Z",
+        "hs_object_id": "61111846977",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-15T17:04:11.319Z",
+      "updatedAt": "2026-08-10T13:10:35.719Z",
+      "archived": false
+    },
+    {
+      "id": "61872761196",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-16T21:26:28.862Z",
+        "createdate": "2026-06-30T17:14:19.573Z",
+        "dealname": "This & That Flea Market & More - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "4000",
+        "expected_revenue": "4000",
+        "hs_lastmodifieddate": "2026-07-28T16:15:26.227Z",
+        "hs_object_id": "61872761196",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-30T17:14:19.573Z",
+      "updatedAt": "2026-07-28T16:15:26.227Z",
+      "archived": false
+    },
+    {
+      "id": "62412768272",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-16T22:01:04.438Z",
+        "createdate": "2026-07-08T15:15:43.502Z",
+        "dealname": "Estate Services of Florida - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-05T16:44:35.517Z",
+        "hs_object_id": "62412768272",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-08T15:15:43.502Z",
+      "updatedAt": "2026-08-05T16:44:35.517Z",
+      "archived": false
+    },
+    {
+      "id": "62121467574",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-17T22:00:18.163Z",
+        "createdate": "2026-07-02T17:58:54.658Z",
+        "dealname": "World One Import Inc - GP - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-04T12:58:35.545Z",
+        "hs_object_id": "62121467574",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-02T17:58:54.658Z",
+      "updatedAt": "2026-08-04T12:58:35.545Z",
+      "archived": false
+    },
+    {
+      "id": "59812434040",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-17T22:00:56.418Z",
+        "createdate": "2026-04-29T21:05:48.180Z",
+        "dealname": "PB Direct LLC - GP - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-07-17T22:01:00.820Z",
+        "hs_object_id": "59812434040",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-04-29T21:05:48.180Z",
+      "updatedAt": "2026-07-17T22:01:00.820Z",
+      "archived": false
+    },
+    {
+      "id": "62045190153",
+      "properties": {
+        "amount": "0",
+        "closedate": "2026-07-20T15:30:21.755Z",
+        "createdate": "2026-07-01T18:31:01.679Z",
+        "dealname": "Jim Reisz Auctioneer - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "4500",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-11T18:08:31.062Z",
+        "hs_object_id": "62045190153",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-01T18:31:01.679Z",
+      "updatedAt": "2026-08-11T18:08:31.062Z",
+      "archived": false
+    },
+    {
+      "id": "62045489683",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-20T20:03:03.035Z",
+        "createdate": "2026-07-01T21:29:41.780Z",
+        "dealname": "High Grove Estate Appraisals Inc - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "18000",
+        "expected_revenue": "8000",
+        "hs_lastmodifieddate": "2026-07-29T15:54:36.413Z",
+        "hs_object_id": "62045489683",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-01T21:29:41.780Z",
+      "updatedAt": "2026-07-29T15:54:36.413Z",
+      "archived": false
+    },
+    {
+      "id": "62853599908",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-20T21:35:28.915Z",
+        "createdate": "2026-07-20T21:36:06.079Z",
+        "dealname": "Ultimate Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "40000",
+        "expected_revenue": "40000",
+        "hs_lastmodifieddate": "2026-07-28T19:10:23.267Z",
+        "hs_object_id": "62853599908",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-20T21:36:06.079Z",
+      "updatedAt": "2026-07-28T19:10:23.267Z",
+      "archived": false
+    },
+    {
+      "id": "61750691092",
+      "properties": {
+        "amount": "",
+        "closedate": "2026-07-20T21:38:53.541Z",
+        "createdate": "2026-06-29T17:21:54.933Z",
+        "dealname": "Eastern Iowa Auction House - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "17000",
+        "expected_revenue": "17000",
+        "hs_lastmodifieddate": "2026-08-15T23:52:53.289Z",
+        "hs_object_id": "61750691092",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-29T17:21:54.933Z",
+      "updatedAt": "2026-08-15T23:52:53.289Z",
+      "archived": false
+    },
+    {
+      "id": "61244359767",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-21T18:38:51.009Z",
+        "createdate": "2026-06-18T17:08:14.500Z",
+        "dealname": "GP 6/18 - 2764273 ALBERTA LTD.",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "60000",
+        "expected_revenue": "60000",
+        "hs_lastmodifieddate": "2026-08-12T16:33:38.197Z",
+        "hs_object_id": "61244359767",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-18T17:08:14.500Z",
+      "updatedAt": "2026-08-12T16:33:38.197Z",
+      "archived": false
+    },
+    {
+      "id": "61873008717",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-22T19:14:25.537Z",
+        "createdate": "2026-06-30T21:08:00.646Z",
+        "dealname": "Warren Inc. - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-11T16:32:12.392Z",
+        "hs_object_id": "61873008717",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-30T21:08:00.646Z",
+      "updatedAt": "2026-08-11T16:32:12.392Z",
+      "archived": false
+    },
+    {
+      "id": "62045119530",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-22T19:22:32.215Z",
+        "createdate": "2026-07-01T14:55:20.455Z",
+        "dealname": "ORANGE COUNTY SURPLUS AUCTIONS - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-13T00:53:53.083Z",
+        "hs_object_id": "62045119530",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-01T14:55:20.455Z",
+      "updatedAt": "2026-08-13T00:53:53.083Z",
+      "archived": false
+    },
+    {
+      "id": "62634494356",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-24T13:54:04.645Z",
+        "createdate": "2026-07-14T13:36:16.196Z",
+        "dealname": "Foothills Auction & Realty - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-12T15:26:58.635Z",
+        "hs_object_id": "62634494356",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-14T13:36:16.196Z",
+      "updatedAt": "2026-08-12T15:26:58.635Z",
+      "archived": false
+    },
+    {
+      "id": "63083886392",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-24T17:44:32.770Z",
+        "createdate": "2026-07-24T17:45:07.941Z",
+        "dealname": "Canvora Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-14T18:38:51.880Z",
+        "hs_object_id": "63083886392",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-24T17:45:07.941Z",
+      "updatedAt": "2026-08-14T18:38:51.880Z",
+      "archived": false
+    },
+    {
+      "id": "61024925017",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-24T18:29:06.928Z",
+        "createdate": "2026-06-10T21:11:31.414Z",
+        "dealname": "Country Road Home and Garden - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "3000",
+        "expected_revenue": "3000",
+        "hs_lastmodifieddate": "2026-08-06T20:13:56.373Z",
+        "hs_object_id": "61024925017",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-10T21:11:31.414Z",
+      "updatedAt": "2026-08-06T20:13:56.373Z",
+      "archived": false
+    },
+    {
+      "id": "62115552518",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-27T18:09:39.776Z",
+        "createdate": "2026-07-07T22:22:28.003Z",
+        "dealname": "GP 7/7 - The Crows Nest",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-07T02:53:03.057Z",
+        "hs_object_id": "62115552518",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-07T22:22:28.003Z",
+      "updatedAt": "2026-08-07T02:53:03.057Z",
+      "archived": false
+    },
+    {
+      "id": "61873756840",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-27T18:10:16.295Z",
+        "createdate": "2026-06-30T18:48:43.113Z",
+        "dealname": "GP 7/10 - CMB sales llc",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T23:59:48.234Z",
+        "hs_object_id": "61873756840",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-30T18:48:43.113Z",
+      "updatedAt": "2026-08-06T23:59:48.234Z",
+      "archived": false
+    },
+    {
+      "id": "62115359914",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-07-27T19:37:50.426Z",
+        "createdate": "2026-07-06T14:59:34.473Z",
+        "dealname": "Ironwood Auction And Holdings Company - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-14T15:31:32.909Z",
+        "hs_object_id": "62115359914",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-06T14:59:34.473Z",
+      "updatedAt": "2026-08-14T15:31:32.909Z",
+      "archived": false
+    },
+    {
+      "id": "63027768660",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-03T16:12:32.704Z",
+        "createdate": "2026-07-22T18:34:49.217Z",
+        "dealname": "GP 7/22 - Vintage Vibes",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "8000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-06T16:12:42.951Z",
+        "hs_object_id": "63027768660",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-22T18:34:49.217Z",
+      "updatedAt": "2026-08-06T16:12:42.951Z",
+      "archived": false
+    },
+    {
+      "id": "61625335829",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-03T16:49:01.602Z",
+        "createdate": "2026-06-26T17:24:18.587Z",
+        "dealname": "LaMereVeilleuse - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-10T22:56:23.579Z",
+        "hs_object_id": "61625335829",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-26T17:24:18.587Z",
+      "updatedAt": "2026-08-10T22:56:23.579Z",
+      "archived": false
+    },
+    {
+      "id": "48476784792",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-04T14:01:51.041Z",
+        "createdate": "2025-11-06T17:44:38.611Z",
+        "dealname": "More Life Liquidation - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-08-15T15:03:39.926Z",
+        "hs_object_id": "48476784792",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2025-11-06T17:44:38.611Z",
+      "updatedAt": "2026-08-15T15:03:39.926Z",
+      "archived": false
+    },
+    {
+      "id": "63125411348",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-04T14:11:35.807Z",
+        "createdate": "2026-07-27T17:33:28.560Z",
+        "dealname": "AK Lots LLC - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-04T14:11:43.367Z",
+        "hs_object_id": "63125411348",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-27T17:33:28.560Z",
+      "updatedAt": "2026-08-04T14:11:43.367Z",
+      "archived": false
+    },
+    {
+      "id": "63027582264",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-04T20:13:03.519Z",
+        "createdate": "2026-07-22T18:23:13.043Z",
+        "dealname": "Crazy deals - GP - New Deal",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-14T20:30:50.302Z",
+        "hs_object_id": "63027582264",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-22T18:23:13.043Z",
+      "updatedAt": "2026-08-14T20:30:50.302Z",
+      "archived": false
+    },
+    {
+      "id": "60275559321",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-06T15:18:05.190Z",
+        "createdate": "2026-05-15T17:42:38.522Z",
+        "dealname": "Echoes of a Dusty Key - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "12000",
+        "expected_revenue": "12000",
+        "hs_lastmodifieddate": "2026-08-12T16:04:00.310Z",
+        "hs_object_id": "60275559321",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-15T17:42:38.522Z",
+      "updatedAt": "2026-08-12T16:04:00.310Z",
+      "archived": false
+    },
+    {
+      "id": "54010904227",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-06T15:26:30.202Z",
+        "createdate": "2026-01-15T22:55:42.746Z",
+        "dealname": "Dimitris Deliyannis Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "100000",
+        "expected_revenue": "120000",
+        "hs_lastmodifieddate": "2026-08-06T17:10:06.051Z",
+        "hs_object_id": "54010904227",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-01-15T22:55:42.746Z",
+      "updatedAt": "2026-08-06T17:10:06.051Z",
+      "archived": false
+    },
+    {
+      "id": "62853228076",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-06T15:47:56.504Z",
+        "createdate": "2026-07-20T22:13:28.426Z",
+        "dealname": "Store Value of Treasures - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "12000",
+        "expected_revenue": "12000",
+        "hs_lastmodifieddate": "2026-08-10T15:20:14.381Z",
+        "hs_object_id": "62853228076",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-20T22:13:28.426Z",
+      "updatedAt": "2026-08-10T15:20:14.381Z",
+      "archived": false
+    },
+    {
+      "id": "63027344311",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-06T16:14:40.954Z",
+        "createdate": "2026-07-22T18:47:42.829Z",
+        "dealname": "GP 7/22 - North Fork",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": null,
+        "hs_lastmodifieddate": "2026-08-15T22:04:21.814Z",
+        "hs_object_id": "63027344311",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-22T18:47:42.829Z",
+      "updatedAt": "2026-08-15T22:04:21.814Z",
+      "archived": false
+    },
+    {
+      "id": "63361686073",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-06T16:48:14.717Z",
+        "createdate": "2026-07-31T21:59:57.179Z",
+        "dealname": "Pecan Ridge Group LLC - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-14T20:11:25.531Z",
+        "hs_object_id": "63361686073",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-31T21:59:57.179Z",
+      "updatedAt": "2026-08-14T20:11:25.531Z",
+      "archived": false
+    },
+    {
+      "id": "60142034302",
+      "properties": {
+        "amount": "",
+        "closedate": "2026-08-06T16:49:33.457Z",
+        "createdate": "2026-05-08T18:19:14.282Z",
+        "dealname": "Lazy Daisy Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-10T13:11:09.547Z",
+        "hs_object_id": "60142034302",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-08T18:19:14.282Z",
+      "updatedAt": "2026-08-10T13:11:09.547Z",
+      "archived": false
+    },
+    {
+      "id": "63222382955",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-06T16:51:09.815Z",
+        "createdate": "2026-07-28T17:17:39.078Z",
+        "dealname": "HONEST SHOP INC - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-11T19:04:44.673Z",
+        "hs_object_id": "63222382955",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T17:17:39.078Z",
+      "updatedAt": "2026-08-11T19:04:44.673Z",
+      "archived": false
+    },
+    {
+      "id": "60486920306",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-06T20:23:48.361Z",
+        "createdate": "2026-05-22T17:27:31.835Z",
+        "dealname": "Little Bird - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "5000",
+        "expected_revenue": "5000",
+        "hs_lastmodifieddate": "2026-08-14T02:43:42.254Z",
+        "hs_object_id": "60486920306",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-05-22T17:27:31.835Z",
+      "updatedAt": "2026-08-14T02:43:42.254Z",
+      "archived": false
+    },
+    {
+      "id": "63222235276",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-06T22:04:44.451Z",
+        "createdate": "2026-07-29T16:32:00.360Z",
+        "dealname": "Whoosjunkie - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "7000",
+        "expected_revenue": "7000",
+        "hs_lastmodifieddate": "2026-08-12T20:58:14.268Z",
+        "hs_object_id": "63222235276",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-29T16:32:00.360Z",
+      "updatedAt": "2026-08-12T20:58:14.268Z",
+      "archived": false
+    },
+    {
+      "id": "62416536880",
+      "properties": {
+        "amount": "0",
+        "closedate": "2026-08-10T15:38:10.097Z",
+        "createdate": "2026-07-08T15:42:57.030Z",
+        "dealname": "Agatha Gayle Art and Antiques - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "12500",
+        "expected_revenue": "12500",
+        "hs_lastmodifieddate": "2026-08-13T14:41:16.161Z",
+        "hs_object_id": "62416536880",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-08T15:42:57.030Z",
+      "updatedAt": "2026-08-13T14:41:16.161Z",
+      "archived": false
+    },
+    {
+      "id": "63327359517",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-10T15:39:35.360Z",
+        "createdate": "2026-07-31T15:53:08.938Z",
+        "dealname": "Castle Manor Corporation - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "45000",
+        "expected_revenue": "45000",
+        "hs_lastmodifieddate": "2026-08-11T20:26:32.196Z",
+        "hs_object_id": "63327359517",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-31T15:53:08.938Z",
+      "updatedAt": "2026-08-11T20:26:32.196Z",
+      "archived": false
+    },
+    {
+      "id": "61872827829",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-10T16:12:09.021Z",
+        "createdate": "2026-06-30T18:54:30.929Z",
+        "dealname": "GP 7/1- Topshelf Treasures",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-14T16:11:32.177Z",
+        "hs_object_id": "61872827829",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-06-30T18:54:30.929Z",
+      "updatedAt": "2026-08-14T16:11:32.177Z",
+      "archived": false
+    },
+    {
+      "id": "63222195718",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-10T16:13:05.783Z",
+        "createdate": "2026-07-28T16:20:25.898Z",
+        "dealname": "GP 7/28 - GadgetPass INC",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "15000",
+        "expected_revenue": "15000",
+        "hs_lastmodifieddate": "2026-08-12T19:37:25.122Z",
+        "hs_object_id": "63222195718",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-28T16:20:25.898Z",
+      "updatedAt": "2026-08-12T19:37:25.122Z",
+      "archived": false
+    },
+    {
+      "id": "62616622651",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-10T21:05:29.925Z",
+        "createdate": "2026-07-13T14:30:50.617Z",
+        "dealname": "Diamond Palm Auctions - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-12T13:07:06.257Z",
+        "hs_object_id": "62616622651",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-13T14:30:50.617Z",
+      "updatedAt": "2026-08-12T13:07:06.257Z",
+      "archived": false
+    },
+    {
+      "id": "63436337845",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-11T13:32:33.727Z",
+        "createdate": "2026-08-03T18:42:44.897Z",
+        "dealname": "Syrios Gifts LLC - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "10000",
+        "expected_revenue": "10000",
+        "hs_lastmodifieddate": "2026-08-12T19:36:31.459Z",
+        "hs_object_id": "63436337845",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-03T18:42:44.897Z",
+      "updatedAt": "2026-08-12T19:36:31.459Z",
+      "archived": false
+    },
+    {
+      "id": "62045184880",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-11T13:35:08.838Z",
+        "createdate": "2026-07-01T16:14:17.953Z",
+        "dealname": "West Coast Legacy Sales - Global",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "25000",
+        "expected_revenue": "25000",
+        "hs_lastmodifieddate": "2026-08-14T20:55:37.829Z",
+        "hs_object_id": "62045184880",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-01T16:14:17.953Z",
+      "updatedAt": "2026-08-14T20:55:37.829Z",
+      "archived": false
+    },
+    {
+      "id": "63433636658",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-11T17:49:51.664Z",
+        "createdate": "2026-08-03T21:54:06.178Z",
+        "dealname": "Panayur LLC - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "22500",
+        "expected_revenue": "22500",
+        "hs_lastmodifieddate": "2026-08-11T17:49:58.413Z",
+        "hs_object_id": "63433636658",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-03T21:54:06.178Z",
+      "updatedAt": "2026-08-11T17:49:58.413Z",
+      "archived": false
+    },
+    {
+      "id": "63027306014",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-11T19:53:57.566Z",
+        "createdate": "2026-07-22T16:10:24.246Z",
+        "dealname": "WM Auction Services LLC - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "50000",
+        "expected_revenue": "50000",
+        "hs_lastmodifieddate": "2026-08-11T19:54:09.480Z",
+        "hs_object_id": "63027306014",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-07-22T16:10:24.246Z",
+      "updatedAt": "2026-08-11T19:54:09.480Z",
+      "archived": false
+    },
+    {
+      "id": "63434207832",
+      "properties": {
+        "amount": null,
+        "closedate": "2026-08-11T20:02:13.570Z",
+        "createdate": "2026-08-07T14:12:33.127Z",
+        "dealname": "Arkansas Valley Auction & Realty - GP",
+        "dealstage": "1052383400",
+        "estimated_monthly_credit_card_volume": "20000",
+        "expected_revenue": "20000",
+        "hs_lastmodifieddate": "2026-08-11T20:17:55.417Z",
+        "hs_object_id": "63434207832",
+        "pipeline": "721766976"
+      },
+      "createdAt": "2026-08-07T14:12:33.127Z",
+      "updatedAt": "2026-08-11T20:17:55.417Z",
+      "archived": false
+    }
+  ],
+  "paging": {
+    "next": {
+      "after": "100"
+    }
+  }
+}

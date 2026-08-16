@@ -1,0 +1,32 @@
+{
+  "name": "payments-reporting",
+  "version": "1.0.0",
+  "description": "Monthly Global Payments volume, adoption, and customer reports",
+  "main": "run-monthly.js",
+  "scripts": {
+    "monthly": "node run-monthly.js",
+    "fetch:gmv": "node fetch-gmv.js",
+    "build:combined": "node build-combined-volume.js",
+    "update:global": "node update-global-payments-volume.js",
+    "rollup:volume": "node rollup-volume.js",
+    "rollup:adoption": "node adoption-report.js",
+    "rollup:growth": "node growth-report.js",
+    "rollup:customer-volume": "node customer-volume-report.js",
+    "validate:volume": "node validate-volume.js",
+    "ppt:exec": "node make-exec-summary-ppt.js",
+    "summary:slack": "node exec-summary.js",
+    "incentive:specialist": "node payments-specialist-incentive.js",
+    "inspect:xlsx": "node inspect-xlsx.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "exceljs": "^4.4.0",
+    "pptxgenjs": "^4.0.1",
+    "xlsx": "^0.18.5"
+  }
+}

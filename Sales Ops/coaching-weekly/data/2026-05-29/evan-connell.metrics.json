@@ -1,0 +1,636 @@
+{
+  "rep": {
+    "name": "Evan Connell",
+    "ownerId": "83728744",
+    "slug": "evan-connell"
+  },
+  "today": "2026-05-29T00:00:00.000Z",
+  "quarter": {
+    "quarter": 2,
+    "year": 2026,
+    "weekNum": 22,
+    "weekOfQuarter": 9,
+    "startDate": "2026-03-29T00:00:00.000Z",
+    "endDate": "2026-06-27T23:59:59.999Z",
+    "daysElapsed": 62,
+    "totalDays": 91,
+    "elapsedPct": 0.6813186813186813
+  },
+  "goals": {
+    "newSellers": {
+      "actual": 46,
+      "target": 65,
+      "attainmentPct": 0.7076923076923077,
+      "elapsedPct": 0.6813186813186813,
+      "status": "onpace",
+      "note": "46 of 65 deals"
+    },
+    "softwareMRR": {
+      "actual": 5495,
+      "target": 5590,
+      "attainmentPct": 0.983005366726297,
+      "elapsedPct": 0.6813186813186813,
+      "status": "ahead"
+    },
+    "monthlyGMV": {
+      "actual": 552000,
+      "target": 1250000,
+      "attainmentPct": 0.4416,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind"
+    },
+    "payments": {
+      "actual": 405000,
+      "target": 600000,
+      "attainmentPct": 0.675,
+      "elapsedPct": 0.6813186813186813,
+      "status": "onpace",
+      "note": "29 deals closed-won"
+    },
+    "advertising": {
+      "actual": 17055,
+      "target": 65000,
+      "attainmentPct": 0.2623846153846154,
+      "elapsedPct": 0.6813186813186813,
+      "status": "behind",
+      "note": "16 deals closed-won"
+    }
+  },
+  "pipelineHealth": {
+    "winRate30": {
+      "won": 18,
+      "lost": 12,
+      "rate": 0.6
+    },
+    "winRate90": {
+      "won": 55,
+      "lost": 18,
+      "rate": 0.7534246575342466
+    },
+    "winRateTrend": "decelerating",
+    "coverage": {
+      "newSellers": {
+        "openValue": 27,
+        "remaining": 19,
+        "ratio": 1.4210526315789473,
+        "status": "low"
+      },
+      "softwareMRR": {
+        "openValue": 2615,
+        "remaining": 95,
+        "ratio": 27.526315789473685,
+        "status": "healthy"
+      },
+      "monthlyGMV": {
+        "openValue": 300020,
+        "remaining": 698000,
+        "ratio": 0.42982808022922636,
+        "status": "low"
+      }
+    },
+    "stale": [
+      {
+        "id": 49758957854,
+        "name": "Potts Auctions Inc - New Deal",
+        "stage": "Discovery",
+        "daysInStage": 189,
+        "cap": 60,
+        "motion": "outbound",
+        "source": "Prospecting",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 52983700494,
+        "name": "The Auld Barn - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 148,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 53268125202,
+        "name": "Bintastic - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 143,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 54223509926,
+        "name": "Betty Venom Vintage - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 128,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55682298549,
+        "name": "US Collectibles NE - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 111,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55662834545,
+        "name": "RockOnDepot - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 111,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55663270789,
+        "name": "Epic Auctionz - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 111,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55663208473,
+        "name": "LV Antiques - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 111,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55649278350,
+        "name": "Shelley Ondrejka - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 111,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 55922586431,
+        "name": "G-n-S AuctionService - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 106,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59174186042,
+        "name": "Fromanotherday Vintage - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 44,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59369449494,
+        "name": "Inveterate Company Auctions - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 37,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59419281291,
+        "name": "2-Ez-2 Pleasy Auction House - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 36,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 59729801748,
+        "name": "DUST, RUST & TIME AUCTION & ESTATE SERVICE - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 29,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED+OVER-CAP"
+      },
+      {
+        "id": 60142281857,
+        "name": "Liquidate LLC - New Deal",
+        "stage": "Free Trial",
+        "daysInStage": 20,
+        "cap": 21,
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "isStalled": true,
+        "flag": "STALLED"
+      }
+    ],
+    "staleCount": 15,
+    "trialExpiring": [
+      {
+        "id": 52983700494,
+        "name": "The Auld Barn - New Deal",
+        "daysInStage": 148
+      },
+      {
+        "id": 53268125202,
+        "name": "Bintastic - New Deal",
+        "daysInStage": 143
+      },
+      {
+        "id": 54223509926,
+        "name": "Betty Venom Vintage - New Deal",
+        "daysInStage": 128
+      },
+      {
+        "id": 55682298549,
+        "name": "US Collectibles NE - New Deal",
+        "daysInStage": 111
+      },
+      {
+        "id": 55662834545,
+        "name": "RockOnDepot - New Deal",
+        "daysInStage": 111
+      },
+      {
+        "id": 55663270789,
+        "name": "Epic Auctionz - New Deal",
+        "daysInStage": 111
+      },
+      {
+        "id": 55663208473,
+        "name": "LV Antiques - New Deal",
+        "daysInStage": 111
+      },
+      {
+        "id": 55649278350,
+        "name": "Shelley Ondrejka - New Deal",
+        "daysInStage": 111
+      },
+      {
+        "id": 55922586431,
+        "name": "G-n-S AuctionService - New Deal",
+        "daysInStage": 106
+      },
+      {
+        "id": 59174186042,
+        "name": "Fromanotherday Vintage - New Deal",
+        "daysInStage": 44
+      },
+      {
+        "id": 59369449494,
+        "name": "Inveterate Company Auctions - New Deal",
+        "daysInStage": 37
+      },
+      {
+        "id": 59419281291,
+        "name": "2-Ez-2 Pleasy Auction House - New Deal",
+        "daysInStage": 36
+      },
+      {
+        "id": 59729801748,
+        "name": "DUST, RUST & TIME AUCTION & ESTATE SERVICE - New Deal",
+        "daysInStage": 29
+      }
+    ],
+    "openCount": 27,
+    "openAmountSum": 2615,
+    "openExpectedSum": 300020,
+    "openByMotion": {
+      "inbound": 24,
+      "outbound": 3
+    },
+    "stageCounts": {
+      "discovery": 2,
+      "freeTrial": 25,
+      "proposal": 0,
+      "onboarding": 0
+    }
+  },
+  "activity": {
+    "touchedThisWeek": 7,
+    "touchedPct": 0.25925925925925924,
+    "noContact7": 20,
+    "noContact14": 11,
+    "noContactList": [
+      {
+        "id": 55649278350,
+        "name": "Shelley Ondrejka - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 136
+      },
+      {
+        "id": 49758957854,
+        "name": "Potts Auctions Inc - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "outbound",
+        "source": "Prospecting",
+        "daysSinceContact": 127
+      },
+      {
+        "id": 55682298549,
+        "name": "US Collectibles NE - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 113
+      },
+      {
+        "id": 55663270789,
+        "name": "Epic Auctionz - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 24
+      },
+      {
+        "id": 60142281857,
+        "name": "Liquidate LLC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 20
+      },
+      {
+        "id": 60177468734,
+        "name": "Hidden Treasures Estate Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 17
+      },
+      {
+        "id": 60177838688,
+        "name": "Atomic Attic Estate Sales - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 17
+      },
+      {
+        "id": 60234063030,
+        "name": "Crazy Squirrel Discounts - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "WHSL Market Week",
+        "daysSinceContact": 16
+      },
+      {
+        "id": 60353134873,
+        "name": "Vintage Time Travelers, Ltd., Co. - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 14
+      },
+      {
+        "id": 60254154071,
+        "name": "Vintage Time Travelers, Ltd., Co. - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 14
+      },
+      {
+        "id": 59729801748,
+        "name": "DUST, RUST & TIME AUCTION & ESTATE SERVICE - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 14
+      },
+      {
+        "id": 60349801257,
+        "name": "NEST INC - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 10
+      },
+      {
+        "id": 60347149367,
+        "name": "WRG Enterprise - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 10
+      },
+      {
+        "id": 60331558239,
+        "name": "Turtle Bay Exports Llc. - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 10
+      },
+      {
+        "id": 60252821770,
+        "name": "Harris Auction Services - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "outbound",
+        "source": "New Customer",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 53268125202,
+        "name": "Bintastic - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 9
+      },
+      {
+        "id": 59419281291,
+        "name": "2-Ez-2 Pleasy Auction House - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 55663208473,
+        "name": "LV Antiques - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 54223509926,
+        "name": "Betty Venom Vintage - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 52983700494,
+        "name": "The Auld Barn - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 8
+      },
+      {
+        "id": 60524956273,
+        "name": "Grizz Head Incorporated - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 59369449494,
+        "name": "Inveterate Company Auctions - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 59174186042,
+        "name": "Fromanotherday Vintage - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 55922586431,
+        "name": "G-n-S AuctionService - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 55662834545,
+        "name": "RockOnDepot - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": 6
+      },
+      {
+        "id": 60717262353,
+        "name": "Junk & Disorderly - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Free Trial",
+        "motion": "inbound",
+        "source": "AF Free Trial",
+        "daysSinceContact": -1
+      },
+      {
+        "id": 60715101770,
+        "name": "Back Rack exclusive - New Deal",
+        "pipeline": "New Seller",
+        "stage": "Discovery",
+        "motion": "inbound",
+        "source": "HiBid Seller Lead",
+        "daysSinceContact": -1
+      }
+    ],
+    "zeroActivityWins": [
+      {
+        "id": 59369353601,
+        "name": "Wickliff & Associates Auctioneers, Inc. - New Deal",
+        "pipeline": "Ads",
+        "source": "Existing Customer",
+        "amount": 195,
+        "expectedRevenue": 0
+      },
+      {
+        "id": 39627177554,
+        "name": "R & B Auctions - New Deal",
+        "pipeline": "New Seller",
+        "source": null,
+        "amount": 95,
+        "expectedRevenue": 15000
+      }
+    ],
+    "lostLast7": [
+      {
+        "id": 57021716912,
+        "name": "Grand Restaurant Equipment - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 86,
+        "numNotes": 6,
+        "closedate": "2026-05-22T18:47:07.462Z"
+      },
+      {
+        "id": 56443198864,
+        "name": "FT 3/17 - Just Auctions LLC ",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 94,
+        "numNotes": 6,
+        "closedate": "2026-05-22T17:23:46.105Z"
+      },
+      {
+        "id": 57746764918,
+        "name": "Odd Nest Collectibles - New Deal",
+        "source": "HiBid Seller Lead",
+        "daysInPipe": 76,
+        "numNotes": 7,
+        "closedate": "2026-05-22T17:18:08.741Z"
+      }
+    ],
+    "createdQTDTotal": 104
+  }
+}

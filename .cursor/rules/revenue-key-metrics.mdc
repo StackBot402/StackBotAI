@@ -1,0 +1,31 @@
+---
+description: GMV, THV, and FX rules for key metrics reporting (auction-based)
+globs: ["Executive Agent/revenue/**"]
+---
+
+# Key Metrics (GMV / THV)
+
+> **Important**: Key metrics come from auction tables, **not** invoice tables. Expect ~1–2% variance vs. Chargebee billing totals — this is normal and expected.
+
+## Source & Date Boundaries
+- Primary table: `dim.auction`
+- Use `close_dt` for week boundaries (Sunday → Saturday)
+- Lot-level data: `fact.auction_lot` joined to `dim.lot_category`
+
+## GMV (Gross Merchandise Value)
+- Field: `c_gmv_cents` (in cents)
+- **GMV excl RE** (excluding Real Estate):
+  ```sql
+  c_gmv_cents - c_re_gmv_cents
+  ```
+
+## THV (Total Hammer Value)
+- Aggregate from `fact.auction_lot` joined to `dim.lot_category`
+- **THV excl RE**: exclude lots where `lc.base_category_id = 40060` (Real Estate)
+
+## FX Conversion
+- Divide native amounts by `fx.usd_rate` for USD reporting
+- Currencies coded `CAN`, `CDN`, or `CND` → use the **CAD** rate from `fact.currency_latest`
+
+## Variance Disclosure
+When publishing key metrics alongside billing totals, note that the auction-sourced figures may vary by ~1–2% from Chargebee due to timing and rounding.

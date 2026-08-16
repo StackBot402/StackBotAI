@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Adoption Journey — HiBid Commercial Org</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f4f3ee; padding: 2rem; color: #1a1a1a; }
+  .deck { max-width: 780px; margin: 0 auto; }
+  .slide { background: #fff; border: 1px solid #e2e0d8; border-radius: 14px; padding: 2.5rem 2.75rem; margin-bottom: 1.5rem; page-break-inside: avoid; }
+  .slide-label { font-size: 11px; font-weight: 600; letter-spacing: .09em; color: #888; text-transform: uppercase; margin-bottom: .5rem; }
+  .slide-title { font-size: 26px; font-weight: 600; color: #111; margin-bottom: .4rem; line-height: 1.25; }
+  .slide-sub { font-size: 15px; color: #555; margin-bottom: 1.5rem; line-height: 1.65; }
+  .timeline { display: flex; gap: 0; margin: 1rem 0; }
+  .tl-phase { flex: 1; padding: 1rem 1.1rem; border-radius: 10px; position: relative; }
+  .tl-phase:not(:last-child)::after { content: '→'; position: absolute; right: -11px; top: 50%; transform: translateY(-50%); color: #aaa; font-size: 18px; z-index: 1; }
+  .tl-gray { background: #f1efe8; }
+  .tl-purple { background: #eeedfe; }
+  .tl-teal { background: #e1f5ee; }
+  .tl-label { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .07em; margin-bottom: 5px; }
+  .tl-label-gray { color: #5f5e5a; }
+  .tl-label-purple { color: #534ab7; }
+  .tl-label-teal { color: #0f6e56; }
+  .tl-text { font-size: 13px; line-height: 1.5; }
+  .tl-text-gray { color: #444; }
+  .tl-text-purple { color: #3c3489; }
+  .tl-text-teal { color: #085041; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+  .col-card { border: 1px solid #e2e0d8; border-radius: 10px; padding: 1rem 1.1rem; }
+  .col-card-title { font-size: 14px; font-weight: 600; color: #111; margin-bottom: .5rem; }
+  .col-card-body { font-size: 13px; color: #555; line-height: 1.6; }
+  .evo-steps { display: flex; flex-direction: column; gap: .6rem; margin-top: .75rem; }
+  .evo-step { display: flex; align-items: flex-start; gap: 13px; padding: .85rem 1.1rem; border-radius: 10px; border: 1px solid #e2e0d8; }
+  .evo-num { font-size: 13px; font-weight: 600; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .num-gray { background: #d3d1c7; color: #2c2c2a; }
+  .num-purple { background: #cecbf6; color: #26215c; }
+  .num-teal { background: #9fe1cb; color: #04342c; }
+  .evo-head { font-size: 14px; font-weight: 600; color: #111; margin-bottom: 3px; }
+  .evo-body { font-size: 13px; color: #555; line-height: 1.55; }
+  .honest-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .85rem; margin-top: .85rem; }
+  .hcard { border-radius: 10px; padding: 1rem 1.1rem; }
+  .hcard-coral { background: #faece7; border: 1px solid #f5c4b3; }
+  .hcard-teal { background: #e1f5ee; border: 1px solid #9fe1cb; }
+  .hcard-title { font-size: 13px; font-weight: 600; margin-bottom: .45rem; }
+  .hcard-title-coral { color: #712b13; }
+  .hcard-title-teal { color: #085041; }
+  .hcard-body { font-size: 13px; line-height: 1.6; }
+  .hcard-body-coral { color: #993c1d; }
+  .hcard-body-teal { color: #0f6e56; }
+  .callout { margin-top: 1.25rem; padding: 1rem 1.1rem; background: #f4f3ee; border-radius: 10px; }
+  .callout-label { font-size: 12px; font-weight: 600; color: #888; margin-bottom: 5px; }
+  .callout-text { font-size: 14px; color: #222; line-height: 1.65; font-style: italic; }
+  .close-slide { background: #eeedfe; border-color: #cecbf6; }
+  .close-title { font-size: 26px; font-weight: 600; color: #3c3489; margin-bottom: .5rem; }
+  .close-body { font-size: 15px; color: #534ab7; line-height: 1.75; }
+  .badge-row { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 1rem; }
+  .pill { display: inline-block; font-size: 12px; font-weight: 500; padding: 4px 11px; border-radius: 99px; }
+  .pill-gray { background: #f1efe8; color: #444; }
+  .pill-purple { background: #eeedfe; color: #3c3489; }
+  .pill-teal { background: #e1f5ee; color: #085041; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .slide { margin-bottom: 0; border-radius: 0; border: none; border-bottom: 1px solid #eee; page-break-after: always; }
+  }
+</style>
+</head>
+<body>
+<div class="deck">
+
+  <div class="slide">
+    <div class="slide-label">Slide 1 — Opening</div>
+    <div class="slide-title">How we're actually using AI — and what we've learned</div>
+    <div class="slide-sub">An honest look at our commercial org's journey from curiosity to operational integration, including what worked, what didn't, and where we're headed.</div>
+    <div class="timeline">
+      <div class="tl-phase tl-gray">
+        <div class="tl-label tl-label-gray">~18 months ago</div>
+        <div class="tl-text tl-text-gray">We knew it mattered. Wasn't really in use.</div>
+      </div>
+      <div class="tl-phase tl-purple">
+        <div class="tl-label tl-label-purple">~6–12 months ago</div>
+        <div class="tl-text tl-text-purple">Experimental. Tools up, teams learning, building momentum.</div>
+      </div>
+      <div class="tl-phase tl-teal">
+        <div class="tl-label tl-label-teal">Today</div>
+        <div class="tl-text tl-text-teal">Operational integrations. Automation in production. Discipline installed.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-label">Slide 2 — Context</div>
+    <div class="slide-title">Before AI could scale, we had to build the foundation</div>
+    <div class="slide-sub">The first phase wasn't AI adoption — it was infrastructure. Systems, tools, team structure. The boring stuff that makes the interesting stuff possible.</div>
+    <div class="two-col">
+      <div class="col-card">
+        <div class="col-card-title">What we were doing</div>
+        <div class="col-card-body">Migrating systems, establishing HubSpot, Chargebee, and Intercom as our core stack, defining team structure across Sales, CS, and Support.</div>
+      </div>
+      <div class="col-card">
+        <div class="col-card-title">The reality</div>
+        <div class="col-card-body">AI was on the radar but not in the workflow. We weren't using it — we were setting up the conditions to eventually use it well.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-label">Slide 3 — First steps</div>
+    <div class="slide-title">How we onboarded the sales team into AI</div>
+    <div class="slide-sub">Low friction, high visibility. Getting the whole team started — not just the early adopters.</div>
+    <div class="evo-steps">
+      <div class="evo-step">
+        <div class="evo-num num-gray">1</div>
+        <div><div class="evo-head">Set everyone up with Claude accounts</div><div class="evo-body">Access was the first unlock. Made it concrete, not theoretical.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-gray">2</div>
+        <div><div class="evo-head">Built it into weekly meetings</div><div class="evo-body">"How are you using it? What's working? What isn't?" — a standing agenda topic that normalized sharing and created lightweight accountability.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-gray">3</div>
+        <div><div class="evo-head">Peer learning over top-down mandates</div><div class="evo-body">Reps sharing what worked with each other moved adoption faster than any training. The weekly check-in became the knowledge loop.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-label">Slide 4 — Evolution</div>
+    <div class="slide-title">From prompts to projects to integrations</div>
+    <div class="slide-sub">Our usage matured from one-off prompts to structured tooling to actual production automation.</div>
+    <div class="evo-steps">
+      <div class="evo-step">
+        <div class="evo-num num-gray">1</div>
+        <div><div class="evo-head">Phase 1 — Individual prompting</div><div class="evo-body">Team members using Claude for drafting, research, prep. High variance in quality and consistency. Everyone finding their own style.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-purple">2</div>
+        <div><div class="evo-head">Phase 2 — Shared projects and artifacts</div><div class="evo-body">Claude Projects with shared context. Reusable artifacts. Standardized prompts for common workflows like deal reviews, email templates, and coaching prep.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-teal">3</div>
+        <div><div class="evo-head">Phase 3 — MCP server + Cursor integrations</div><div class="evo-body">Own MCP connector into our PostgreSQL warehouse. Powering reports like our marketplace churn analysis and commissions automations — Claude and Cursor querying real data, not working from exports.</div></div>
+      </div>
+    </div>
+    <div class="badge-row">
+      <span class="pill pill-gray">HubSpot</span>
+      <span class="pill pill-gray">Chargebee</span>
+      <span class="pill pill-gray">Intercom</span>
+      <span class="pill pill-purple">Claude Projects</span>
+      <span class="pill pill-teal">MCP / Cursor</span>
+      <span class="pill pill-teal">PostgreSQL warehouse</span>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-label">Slide 5 — ROI</div>
+    <div class="slide-title">Where we see the return</div>
+    <div class="slide-sub">We're not running formal ROI studies. But the signal is clear across four areas where time savings and revenue impact are measurable.</div>
+    <div class="evo-steps">
+      <div class="evo-step">
+        <div class="evo-num num-teal">$</div>
+        <div><div class="evo-head">Ad proposal generator → direct upsell</div><div class="evo-body">AI-generated campaign proposals create optionality reps wouldn't have built manually. One example: a $4k/week buyer moved to $6k after seeing a structured multi-option proposal. The tool generates the options; the rep closes the upgrade.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-teal">⏱</div>
+        <div><div class="evo-head">Prospecting + HubSpot entry — hours → minutes</div><div class="evo-body">Reps were spending significant time on research and manual CRM entry. AI handles the lookup and data structuring. Time saved goes directly back into selling activity.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-purple">⏱</div>
+        <div><div class="evo-head">Knowledge base lookup — search → instant</div><div class="evo-body">Digging through Confluence for product details, pricing, or process docs used to mean context-switching and lost momentum. AI puts the answer at the rep's fingertips in the moment they need it.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-purple">📊</div>
+        <div><div class="evo-head">Churn report → at-risk report → retention visibility</div><div class="evo-body">Was a multi-hour analyst task done quarterly. Now runs weekly. Identified two churned customers right away — didn't win them back, but we had a shot. Under the old cadence we wouldn't have known in time to try. The advantage is the window, not the guarantee.</div></div>
+      </div>
+    </div>
+    <div class="callout">
+      <div class="callout-label">How we frame ROI internally</div>
+      <div class="callout-text">Did this give a rep more time to sell, more confidence in a conversation, or more visibility into risk? Each of these does at least one of those things.</div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-label">Slide 6 — The honest part</div>
+    <div class="slide-title">What hasn't worked — and the corrections we made</div>
+    <div class="slide-sub">The experimental phase was necessary. But it surfaced some real patterns we had to actively redirect.</div>
+    <div class="honest-grid">
+      <div class="hcard hcard-coral">
+        <div class="hcard-title hcard-title-coral">Inconsistent delivery</div>
+        <div class="hcard-body hcard-body-coral">Great tools being built, but output quality and format varied across the team. Branding and consistency are still a work in progress.</div>
+      </div>
+      <div class="hcard hcard-coral">
+        <div class="hcard-title hcard-title-coral">Drifting from the target</div>
+        <div class="hcard-body hcard-body-coral">Team sometimes dove deep into dashboards and reporting tools — useful, but not what reps needed to hit their numbers. Easy to lose hours on interesting problems that don't move the needle.</div>
+      </div>
+      <div class="hcard hcard-teal">
+        <div class="hcard-title hcard-title-teal">The correction</div>
+        <div class="hcard-body hcard-body-teal">Pulled back as a group. Re-anchored around: does this help us close deals, retain customers, or reduce cost? If not, deprioritize — even if it's a great project.</div>
+      </div>
+      <div class="hcard hcard-teal">
+        <div class="hcard-title hcard-title-teal">The principle</div>
+        <div class="hcard-body hcard-body-teal">Experiment freely, but AI adoption has to be tethered to the commercial mission. Tools for reps, not just reports for leadership.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide">
+    <div class="slide-label">Slide 7 — Today</div>
+    <div class="slide-title">What's running in production</div>
+    <div class="slide-sub">These aren't experiments anymore. They're part of how we operate.</div>
+    <div class="evo-steps">
+      <div class="evo-step">
+        <div class="evo-num num-teal">✓</div>
+        <div><div class="evo-head">Marketplace churn / at-risk report</div><div class="evo-body">Automated, pulling from warehouse via MCP. Was a manual quarterly task — now runs weekly.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-teal">✓</div>
+        <div><div class="evo-head">Commissions automation</div><div class="evo-body">Built in Cursor. Replaces a slow, error-prone manual process across the sales team.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-teal">✓</div>
+        <div><div class="evo-head">Agent-based AI ops structure</div><div class="evo-body">Four domain agents (Sales Ops, Support Ops, Revenue/Exec, Industry Intel) owning recurring reports and automated workflows.</div></div>
+      </div>
+      <div class="evo-step">
+        <div class="evo-num num-purple">→</div>
+        <div><div class="evo-head">What's next</div><div class="evo-body">Closing consistency gaps, expanding automation to more manual work, keeping focus on rep-facing productivity tools.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slide close-slide">
+    <div class="slide-label" style="color:#534ab7;">Slide 8 — Close</div>
+    <div class="close-title">The takeaway for your teams</div>
+    <div class="close-body">You don't need a perfect plan to start. You need access, a feedback loop, and someone willing to pull the group back when the experiments drift from the mission.<br><br>The tools are real. The leverage is real. The discipline is what makes it compound.</div>
+  </div>
+
+</div>
+</body>
+</html>

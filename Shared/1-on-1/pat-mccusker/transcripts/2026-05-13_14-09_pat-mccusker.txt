@@ -1,0 +1,290 @@
+00:00:10 Nate
+Can you do it on your cell phone then? Oh, same thing then. Before we finalize, I don't know if you can on a phone call, but for a meeting that's what they're using.
+00:00:22 Speaker 2
+But it's a VeriFy V E R I F F is what we're using for sellers. Not doing it for everybody, but starting to do more of it and looking into maybe building it into the standard new seller deal pipeline.
+00:00:36 Nate
+The back to the global payments risk and fraud. Before we finalize a contract with Payrix, we should fight for a say in or having a voice before they freeze or lock someone out due to fraud and risk. Have you told Chris about this? Because that can be and I can't remember the two consultants he's been pulling in. I was on one of those calls and they said, historically, they have had full right to go shut down and do whatever they want with people. We should fight for some voice in that decision before they can do it. So might means a little more risk. It sounded like it was something that can be negotiated. So just flagging.
+00:01:23 Speaker 2
+That one agree That's a great point, And it should be like a yeah, maybe it's thirty six hours or something like give us a chance to sort it out before you start shooting people
+00:01:33 Nate
+Feel really strongly that they shouldn't be shut down. The risk transfers to us and we continue with it. Yeah, totally love it. Makes tons of sense. I just had such a bad experience with the firearms and payricks.
+00:01:46 Speaker 2
+got it good That's very very good to know.
+00:01:50 Nate
+We talked about three sixteen A F ten updates. So two OKR sum one was self guided, new seller onboarding. At least one new customer with no sales rep touch points in the quarter. We're not going to completely have no touch points. We've still got to get the agreement and go add the Salesforce contacts and all that stuff. The billing side is still the same, but the actual HubSpot pipeline we're working close. We're going to identify less than a thousand GMV to start with, so really small it won't.
+00:02:31 Nate
+It'll be in the same pipeline in HubSpot for the sales team. They'll see it and know they'll have an alert that this is a self guided lead. The rules change for them: it's send the documentation when needed. We have a series of sequences that trigger based on their activity from John and Audrey built in and calls to action and sign up. Sales reps will be taught to send the documentation that we have in the guides without doing an hour long demo call or whatever they might normally do. So we're getting close. Great. That is our just phase one starting point of this eventually that can be its own pipeline filtered out, no touch, one other person managing whatever we want to do there. But they'll still own it, take it through just less touch to start with.
+00:03:21 Speaker 2
+Love it makes total sense.
+00:03:22 Nate
+It's great. There's a lot more that goes into that than I ever expected, but we're getting there. We're making good progress. Awesome. This is one that I want to make sure you are on board with before we do it here. An implementation fee, you and John and I have talked about that one a few times. It's evolved a little bit. I think it's an onboarding success fee. Implementation.
+00:03:44 Speaker 2
+I can't remember where we landed on that. We were talking about it for a while and just can't remember where we landed.
+00:03:49 Nate
+Here is where we're at
+00:03:49 Speaker 2
+And we're about to go ahead.
+00:03:52 Nate
+We've landed on this: We add this fee; sales reps have the ability to waive it. If you are going to lose a customer, you can waive it. We don't want this to totally pull down our new seller numbers, but they are incentivized to add it because they're going to get their commission on it. It goes to our success team to have a first auction review, which should help make it successful for the sales rep long term as well. They'll get fewer.
+00:04:27 Nate
+New customer term better attention, you know everything for the first twelve months when they make commission. So, five hundred dollars we try we do our best to sell it. They get an email worth five hundred dollars and onboarding success first auction review and post auction follow up. So HubSpot.
+00:04:45 Speaker 2
+With Lisa and team
+00:04:46 Nate
+So follows normal pipeline stages. You get to closed one. We have closed one deal. They've signed up for Auctionplex, and they have their first auction added in three hundred and sixty. There is a handoff to Lisa and team. It creates what's called a project in HubSpot, goes to their dashboard, auto assigns one of them. They get equally distributed. They do an hour first auction review call, terms and conditions, company settings, pictures, categories just the basics. How are you feeling about all this? If sales rep hasn't done the criteria, we're going to require from them, then they send it back.
+00:05:22 Nate
+No, just dishing everything to the success rep to make the sale for you. Be very specific on that. They do the review, auctioneer holds the first sale, thirty minute post auction follow up just to see how things went. Did you collect payments? Did you have any trouble? Are you going to post another auction and then a hand back to the sales rep says back to you, go sell more ads. Awesome makes a ton of sense. I do too. There is a lot more to that that is basics I think we talk. We're going to leave support as is, but we probably pull new customer trainings out of the bookings link. We don't let anybody just go book that anymore. You got to pay for your onboarding success if you want it. But what level of support do we offer those people is an open question? Do we flag them as having waived this fee and we only send help?
+00:06:13 Speaker 2
+We certainly don't send the email. They didn't pay the fee.
+00:06:17 Nate
+The five hundred dollar email, right. That is only for the right. And onboarding success is only for those people. If somebody says, "I can do this myself; I don't want to pay the five hundred dollars," we send them our help center articles. If something's not in our help center articles, we help them and then we need to go past it. If something's too technical or a bug or broken, we help them. But your general questions—if they've waived that fee at some point—we say.
+00:06:48 Nate
+You waive the onboarding success, we can provide you help documentation here. If you'd like to go back, I can send it to your sales rep. You can buy that; we can take you through a full blown training.
+00:06:55 Speaker 2
+There's more and includes email marketing. I love it; that makes sense.
+00:07:00 Nate
+I think that's a fast follow up after we get it out the door. It's great, great, great. Hopefully a week from Monday. We can get the somewhat manual, but first version of this going. I had put we would take fifteen people through a first auction review in the quarter. And I didn't think about. We can't just tack this on to everybody at the finish line. We're going to have to start it first part of the. I don't know how quick we'll get adoption, so I am eager to get that moving now. Feel good about those two. We're having weekly meetings on them and there is a lot left to do, but we should be good. Good HubSpot phone. We have outbound phones set up with transcriptions and recorded. Now going okay, great inbound is the big question.
+00:07:48 Speaker 2
+Similar to the plot. How are we doing the compliance stuff?
+00:07:54 Nate
+They don't record or transcribe in states that don't allow it. HubSpot monitors that. If you are calling somebody in a state that has two party verification, it doesn't do it.
+00:08:07 Speaker 2
+Just on the area code that you are calling into. I think Eric could, I mean, it must be he's got those through Canada GPS on phone.
+00:08:16 Nate
+But they said they.
+00:08:19 Nate
+They that is built in, so thankfully that was one less thing. Good, thank you. HubSpot's inbound is terrible. We can't route round robin to a team. I don't know that routing round robin to a team of nine or ten is a good idea anyway. They get people that are we're gone, we're busy, we're on the other line or whatever and they get a voicemail, and that's terrible too. So.
+00:08:47 Nate
+John and I have a consultation call with Smith AI. They have a receptionist, like an AI receptionist. I am wondering if that can get good at Smith AI. I think you talked to a guy there for the board.
+00:09:00 Speaker 2
+Yes, that's exactly right. Let me see, if he's still involved. I still am talking to him. He's great. He's going to help me on this CTO search. He's a board member there.
+00:09:18 Speaker 2
+So, we can play that card if we need it, but I don't know if you talk to them.
+00:09:26 Nate
+Let's see where we get with them in fall.
+00:09:32 Speaker 2
+Love to experiment there. I mean, I think between sales and support, that's where it's going. Not immediately, but it's only going to get better.
+00:09:40 Nate
+It's like good now, and I know where it was last year and next year is really good.
+00:09:48 Nate
+Tyler was talking to a chatbot for Roomba, and he said he couldn't tell if it was there or not, really because he misspelled a word or something. So I think it was a real person, but I couldn't tell.
+00:09:58 Speaker 2
+Honest text chat. Cool, let's even if it's like we don't know for sure it's gonna work. If it doesn't require a bunch of pain and like implementation nonsense, like even if you have to pay a little bit, try it out. I am just inclined to learn.
+00:10:14 Nate
+I am trying to cut back on a ton of the calls that get sent from the support line to sales. It's somebody that wants to upgrade an account, get an activation key or restart - things we don't deal with. So I've updated our phone IVR on the support line to keep more of that on that side and funnel only good ones over to us. That way, we know when we get it, it's a legitimate lead. Then, we set up something like this, or in the interim to get off Teams. We forward it to a cell phone that rotates around the team, and if you are on inbound duty, anything you get is your lead.
+00:10:50 Nate
+so we're running on that. Great.
+00:10:52 Speaker 2
+What is Haystack?
+00:10:53 Nate
+Haystack this guy sells with us through a different company. They are like many fast scans for basketball cards collector cards mass, cataloging cards in the way that card collectors want it done, good quality corners, edging, all that like stuff but specialized to that industry. Works with eight of the top ten eBay sellers. Really wow! Once an API into Auction Flex says he can get them to sell on High Bid. It was I haven't talked to him; he called in a support, I shot him a message and I haven't heard back yet. But it was really interesting.
+00:11:39 Speaker 2
+I am first of all we can't do the API but this guy talk to him see what he sees I mean shit I'd give him a ten percent dig on the first twelve months of revenue if he brings some of these guys over
+00:11:50 Nate
+He just wants an easy way to get the inventory from their system into our system to sell.
+00:11:58 Speaker 2
+Everybody wants that. I just don't know if that's the best answer. And I also can't do it right now anyway. It's kind of an interesting strategic question, but it's not one.
+00:12:08 Nate
+We can answer at the moment.
+00:12:10 Speaker 2
+Or we have to because even if we said yeah, for sure, we need to do that we're not going to because we can't.
+00:12:16 Nate
+It is a tough one, cool. Stories and situations like this, let's do it. But I get the risk. If you let everybody in and open that up,
+00:12:26 Speaker 2
+Just could risk commoditizing the hell out of us. If you get the same cards on eBay as high bid, then I don't know. I like having the high friction if you want to really list a card. Across multiple things, you got to do webcasts, you got to figure out how to take all those bids in different places.
+00:12:46 Nate
+I'll talk to them.
+00:12:48 Speaker 2
+That's great. I love it. Shit, that's probably one hundred million in GMB.
+00:12:52 Nate
+You could get a quick way to go in and get inventory if we made the decision. We're like, hey, there, everybody and their dogs making a specialized inventory system out there. We can't be that for seventeen categories. We want to partner with seventeen of the best we could do it. Get inventory. We let many fast cans get in for liquidation stuff. We let a haystack in for this. We find another one for pawn shop stuff.
+00:13:15 Speaker 2
+API fees and I agree there's a potential path there, but not in the near term.
+00:13:24 Nate
+More of an interesting one. I'll just see what I can learn.
+00:13:29 Speaker 2
+great love it.
+00:13:31 Nate
+How's pricing going? I pulled what I could here. Things look fine. I don't think it's anything concerning. Overall call sentiment data was stable. Good. There were some people that called back or called in, had pushback questions. I think for the most part we handled it okay. A small number totaled it to five fifty eight hundred total per month, which I don't think we're going to lose all of that either.
+00:13:59 Speaker 2
+People who complained or what is that?
+00:14:01 Nate
+The people that complained or pushed back or asked questions in intercom.
+00:14:06 Speaker 2
+It's amazing that you were able to pull that data.
+00:14:08 Nate
+I question how accurate what it pulls from intercom is because there is so much that it goes and pulls sample sizes and not the full thing. I have to push back, and sometimes it'll tell me it can't. I think it's a good sample. There was nothing severely concerning because of that.
+00:14:28 Speaker 2
+Great man we had modeled ten percent churn. It sounds like going to be a new across software advertising in GMP from this.
+00:14:36 Nate
+We had GMV, ten percent churn. We should be fine. More I don't know if I have it here, but direct customer reactions: confusion and invoice questions. Small number of genuine pushback and churns call sentiment data doesn't show a negative spike.
+00:14:57 Speaker 2
+I feel good about it. People that saw it on their invoice didn't look at the email and wonder what's going on, which we expected. It's fantastic.
+00:15:05 Nate
+I was just gonna ask you how he was doing.
+00:15:07 Speaker 2
+I am inclined to take his temperature in person next week, but I think he's mentally disappointed.
+00:15:21 Nate
+He has not been around at all this week. It's only six minutes, but I just sense something's not good there. And if it's not good, he's not happy.
+00:15:35 Nate
+He's slow as can be. anyway. Maybe there's a.
+00:15:40 Speaker 2
+I agree with this. I agree with this dude. It drives me crazy.
+00:15:48 Nate
+I know. Follow up? Don't need to say anymore though, but.
+00:15:52 Speaker 2
+I hear you, man. I think. I don't want to do that abruptly, but maybe just say 'man let's just wind down here.'
+00:16:04 Speaker 2
+Controlled wind down, three months or something. Really like it.
+00:16:08 Nate
+Great to work like when you but just slow and if it's hard on the night, it doesn't feel like it is. This one you solved for me. I am just so excited! fucking game changer!
+00:16:25 Speaker 2
+The other thing on that MD file, which is like you can have a MD file in each of the folders. I have one for engineering, one for marketing, and one for sales. It has the basics for each of those functions in this context file. So if I start talking about something about our advertising strategy, it knows about featured. It knows where the data warehouse tables are from feature. It knows HubSpot and then you can have one in your root.
+00:16:57 Speaker 2
+Your cloud and D root, and that's where you can say things like this: 'where don't ask me for this all the time.' I am overseeing sales and support for Hybit. This is the basics on each of them. Like who you are, what you do. It just helps with.
+00:17:16 Nate
+I have that in my Sunday reports. It knows to go like it built it for that, but I don't have it like just big picture. That's a good idea.
+00:17:27 Nate
+And then it just knows.
+00:17:28 Speaker 2
+There is also this configuration thing that I don't really understand. Never seen cloud MD and configuration, but if you say, "Hey, make a macro setting to not ask me," like that's what I did. Don't ask me to confirm if I can go and check Confluence. As long as you are not writing anything to Confluence, just do it. Confirm with me if I am writing something to Confluence.
+00:17:48 Nate
+That's great. Something so small like that just opened up ten doors for me, and I just want to know what else I don't know. It feels like there is just.
+00:18:04 Speaker 2
+I think the skills have you been messing around with skills? It sounds like you have or some version of it.
+00:18:08 Nate
+It's building them into each of my folders, but I don't know that I am using it the right way for everything.
+00:18:14 Speaker 2
+If you hit slash right now, it should come up with your skills if you start typing in one of those skills.
+00:18:22 Nate
+I don't even know that I name them; I think. Maybe I'm not using them right then.
+00:18:26 Speaker 2
+You can create a skill. You don't want to do it now because you might screw up what your yeah, but you could. You can just say, create a new skill. I've got this marketplace metrics one. Skills.
+00:18:43 Nate
+And rules.
+00:18:45 Speaker 2
+So I think rules are a Pirsch thing. It's kind of like skills.
+00:18:50 Nate
+But then skills are a company thing that you could use one of my skills or I could use one of yours.
+00:18:54 Speaker 2
+Yeah, but we don't really have a good way to share those right now. I have one for marketplace metrics. I have one for researching a candidate, like an individual, and it does a super deep, more than LinkedIn. What do they do? Tell me about their company they work at. I've got one for profile company profile where I am just like tell me. Where they are, who their investors are, how long they've been around. Is there any way to figure out revenue? And I just do company profile like whatever that hey market tech or whatever. What else do I have? I don't know but you can create those skills and then call them.
+00:19:37 Nate
+I need to do better because then your skill can.
+00:19:43 Nate
+Work on any project instead of the one you are on.
+00:19:46 Speaker 2
+Exactly. It's like universal. Is the other one I want to do? I want to create. I don't know if they're agents or skills, but I want to create agents for, like Devin and Ron, how would a Devin and Ron take this? And then I want one for a new owner, like if somebody were to come and buy High Bid, how would they think about this trend?
+00:20:08 Nate
+I like doing that. I am like, now think if you are just evaluating my work, what is good and what is really bad.
+00:20:15 Speaker 2
+Oh man. I've got a whole nother project for engineering, where I've got all the code stuff, and I've said, like you are a world class CTO who deeply understands migrating from a legacy monolith to a modern cloud native, blah, blah, blah. But you are not overly technical, and you can summarize things in a way that a non-technical person can digest or whatever.
+00:20:42 Nate
+Feels like there is a lot of that that can be shared. And we just need to figure out how.
+00:20:48 Speaker 2
+Want to create a high bit AI academy, where we figure out all this kind of stuff. Then just have at least our leadership team using it this way.
+00:21:00 Nate
+Just like if we got on in each, if I just watched you use.
+00:21:05 Speaker 2
+And I watched you use it like we're all kind of learning together.
+00:21:08 Nate
+You got to learn some pretty good things that are minor tweaks but make a big difference. This cloud code here is just yeah.
+00:21:18 Speaker 2
+And I also man, one of the big criteria I keep telling our search guys is I want our CTO all in on this stuff. All in, this can get fully right the cool way wants to run this business. With agents, not people.
+00:21:34 Nate
+I think you have to have an AI person under him too, that standardizes all of this. Okay, we have the MCP server. I am going to help you guys set this up. Here is how you use it. Here is where you get the skills. Here is where they're stored because it could get really wild west really fast.
+00:21:52 Speaker 2
+It's moving so fast, like it's gonna be different in six months.
+00:21:56 Nate
+It's so fun though. I don't want to be reined in either because.
+00:22:05 Speaker 2
+I found it's weirdly exhausting where usually you're used to saying, 'Hey, can you go, Tyler? Can you go pull a report on this or something?' And then the next day he comes back and it's like an answer. Now it's like, 'Hey, pull this report,' and then they're like, 'Okay.' Now what do you want? It's like well I didn't really think here. You know what I mean? It's like your brain is coming to move a lot faster.
+00:22:29 Nate
+I just got done talking with him about that yesterday.
+00:22:33 Nate
+I've got my ten things I want that I do on Sunday. The new seller validation, the marketplace churn report, the numbers now. I can have them all ready. So I come in Monday and you just distribute and go. I can have Isaiah's stuff to him, Tyler's stuff to him, Lisa's things to her and we just go. Now, we need to think about what you need at your level because you are doing one on ones, you are doing coaching. You are looking at the pipeline a little bit more deeply than I am. Like what stage. Timelines, are we looking at who's got stale deals and how can we get them to take to everybody? It's a little overwhelming, but if you took just a week and drew out what that looks like, what the reports are, you build them, you automate them. You go down here, what the reports are, you build them, you automate them. You go down here and it can be really easy.
+00:23:32 Nate
+You just come in, you check your to do list. You send out what you get. You get the report back, and is it green or is it red? If it's red, why? You address it. If it's green, you just go golfing. Everything comes back green. We all go, whatever they come back. Red. We got some work to do, and we know we can actually do our job. Then instead of just build reports. That's where we're going.
+00:24:04 Nate
+I get overwhelmed thinking about that sometimes, but I started with some help from our friend. But like an operating cadence, and like what does it look like? What's the automation we want? But then, what are my reports and tasks every day? What are Tyler's every day? What are Isaiah's every day? And if we know, what reports do you need from me? I build them. I know what I need from them to build them, and we get them on what day and what time. And it does a health check; it's really straightforward. There is not a lot of gray at that point, but it's hard to get there because there are a lot of moving pieces.
+00:24:55 Speaker 2
+I mean, once we have more. We got an aircon and a house spot, but I mean once the
+00:25:03 Speaker 2
+We got the data warehousing. There is a lot there that we can tap into. Then, there is some structure around it.
+00:25:08 Nate
+Once you get the what reports from who and when, you automate them and the like the indicators: is it good, bad, does it need help? And you can just check those on the right dates and times every week, month, whatever. Then all your time is spent focusing on how can you guys be better? How do you get the leads? How do we get this OKR this new what like. You actually aren't focused on all of the administrative side of it. It's mind blowing. It really is. So, I had to sit down and draw this out for everybody because I am like, "I want to get everyone should know a what your role is." Let's define the role: what do you do? What's your job every day? What do you report up? But start from top down: what do we want to answer? And then go and I think we can get there.
+00:26:01 Speaker 2
+You should also make sure you have the no in cloud code. The Atlassian MCP, do you have all those connectors set up? Now that I am in my cloud, I should have everything. So you do slash MCP. They had to run Atlassian three sixty five.
+00:26:31 Speaker 2
+Intercom, I know your intercom. Good. I think there's some more if you scroll down.
+00:26:38 Nate
+I don't think Alan set me up with everything either.
+00:26:41 Speaker 2
+Well, then the hybrid MCP server.
+00:26:45 Nate
+I have that. I know I'm hooked to that, but I don't see it here.
+00:26:49 Speaker 2
+Maybe you just have it within Cursor. That could be. You can do that with the um What did. What did I do? I said, go out the confluence and find the configuration instructions for the MCP server, and it said, "Well, you have to do this, this, this." And I was like, "Okay, go do it." It just did. It was so cool.
+00:27:11 Nate
+I should have it in my cloud. Had a good look at my Outlook calendar.
+00:27:20 Speaker 2
+It's like just Steve's so great. All right. I want to get back to the crew here.
+00:27:27 Nate
+Those were the big ones I had, Customer support and Ben Taylor. I am building weekly journals like we have sales. That man is doing well, he's eager, he's going, he's telling some stuff. So we're good. He's a lot, and he may not be as put together as I might have thought. He would be little wilder. He's moving and selling stuff with them. They're going to start doing weekly journals. The success team though Lisa Anthony Maria.
+00:27:58 Nate
+They have a ton of really good product feedback already from inventory and beta, and I don't want their voice to get lost. So, I want their journal. I think you should read them and set a reminder to read them like you do with sales. And then, I think the product team should read those every week.
+00:28:16 Speaker 2
+Send me the links to what they are and where they are. We should also get they're just starting it.
+00:28:20 Nate
+This week, we should also get them set up with granola. They want the recording tool for their trainings with customers, so they can summarize it and get Lisa's been asking for granola. So I would do that. This is cool, so hold on, share it real quick. I took the call data from Intercom and we have.
+00:28:52 Nate
+All calls light blue is auctioneer calls dark blue is bidder calls. Cost per call, I am assuming twenty five dollars an hour or ten dollars an hour for benefits on top of it. We can adjust that here and agent utilization say it's at one hundred percent because they're doing other things besides calls too.
+00:29:08 Speaker 2
+But so that's just kind of meaning we're getting fewer calls, isn't it?
+00:29:13 Nate
+They're shorter. We're handling them better. Everything is looking really good. Answer percentage has gone up from fifty to eighty five. Team's just doing good. That's great man. Call volume down has made it manageable. They're doing better. People are happier. Chat is red, so you can see it's picked up over the year. Especially for bidders.
+00:29:49 Nate
+So great, and just support work in general. I still haven't done anything there; I don't know what to do with it.
+00:29:57 Speaker 2
+Was Isaiah going down there? I think just get Isaiah down there. Maybe you get down there too when he's down there in the next few weeks. And just being there, you'll get a little bit better sense.
+00:30:09 Nate
+Oh, I am going to wait;
+00:30:14 Nate
+He does okay. He's doing better. He's putting more through Claude and getting better answers that are not misspelled. That's better; it looks better, it's more professional. But he still does some things that are just like bizarre out there. Someone sent me one today; somebody had eye goobers and couldn't see straight, and I am like, I don't care; tell him to go home.
+00:30:45 Speaker 2
+You should tell him to create a fraud agent. Teach him how to be a boss.
+00:30:50 Nate
+Kind of go ask it before you send anything. I am sending this as a ticket to engineering. Is this what it should say? Just ask him and he's doing it and it's helping.
+00:31:00 Speaker 2
+Before I ask me, should I what should I do about the person with the eye boogers? What do you think I should do?
+00:31:10 Nate
+That said, he has too many people. That he is trying to do weekly check twenty people like it's not manageable. Either we need to bring in every other week, which is what he does still too many, but a layer of people beneath him or somebody alongside him at some point, if you want to do this better.
+00:31:33 Speaker 2
+Well, look at me, even with those stats. It doesn't feel like the organization is trending in the wrong direction.
+00:31:38 Nate
+As I pulled those and I took a step back, I looked at the changes we've made and how he's done. Being a coach instead of trying to solve everything, he's doing a good job. So, some coaching management training that you sent over. You want to do that for him and Tyler? Is that like I just don't want him to go with Arseny? He could probably get there. All right, I'll reply to Devin and CCU then.
+00:32:14 Nate
+Thank you. That's great. Something there at some point we need to do, and he's working hard; he wants it. We need to give him. We need to help him when we do that.
+00:32:23 Speaker 2
+I would tell them and make sure they feel that we are investing in them. This isn't like 'hey, we got a problem, got to solve,' but like 'we believe in you; you've got a long ceiling here.' We're going to spend some money to help develop you.
+00:32:39 Nate
+If we do that, assume he doesn't. Crash and burning or quit. We need to move him to a manager title at some point and do it. That's what he wants, and he's working hard.
+00:32:54 Speaker 2
+Well, maybe have him go through that. And then on the other side,
+00:32:57 Nate
+It's time to do that.
+00:32:59 Speaker 2
+And we don't have to wait till next year.
+00:33:01 Nate
+I don't know if it's a location manager or it is the of the team, and we have some help alongside him, but something there to keep things up cool.
+00:33:11 Speaker 2
+I'll get that rolling with Devon. I think that's great. And I like the idea of investing in other guys. They're both young, they're learning, and it's a nice little way to hopefully be helpful. But also just like send a signal of hey, we're supporting you. And I think he's
+00:33:25 Nate
+He's growing. He's getting better. He can get better. I got to spend more time. I've been pulling him in and being like you weren't thinking like a manager here, like you were thinking like a friend, and he has taken that to heart. Good, good, good. He's doing better. Good.
+00:33:42 Nate
+So great,
+00:33:43 Speaker 2
+You are going to join us for dinner? Yeah, awesome. You get out of here at four thirty or forty five. Actually, I'll probably go at four thirty and drop this stuff at the hotel and head over there.
+00:33:52 Nate
+that sounds good. Cool. Anything else? no, I think that was that was it Good.
+00:33:58 Speaker 2
+Efficient appreciate it. Yeah, all right, literally compare notes on our.

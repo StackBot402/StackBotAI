@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>July 2026 vs June 2026 — Commission + Base Pay</title>
+<style>
+  :root {
+    --bg:#f4f7fb; --card:#fff; --line:#d7e0ec; --text:#0b1f3a; --muted:#5b6b7c;
+    --navy:#003a70; --navy-deep:#00264d; --navy-soft:#e8f0f8;
+    --green:#0f7a4a; --green-bg:#e8f6ef; --red:#b42318; --red-bg:#fdeceb;
+    --warn-bg:#fff7e8; --warn-border:#f0c36a; --warn-text:#7a4b00;
+    --base-bar:#9db4cc; --comm-bar:#003a70;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+  .wrap{max-width:1100px;margin:0 auto;padding:32px 24px 64px}
+  h1{font-size:1.85rem;margin:0 0 6px;font-weight:700;color:var(--navy)}
+  h2{font-size:1.25rem;margin:0 0 12px;font-weight:650;color:var(--navy-deep)}
+  h3{font-size:1.05rem;margin:0;font-weight:650;color:var(--navy-deep)}
+  .sub{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+  .callout{background:var(--warn-bg);border:1px solid var(--warn-border);border-radius:10px;padding:14px 16px;margin-bottom:22px;color:var(--warn-text);font-size:.95rem}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .stat .label{color:var(--muted);font-size:.78rem;margin-bottom:4px}
+  .stat .value{font-size:1.35rem;font-weight:700;color:var(--navy)}
+  .stat .value.up{color:var(--green)}.stat .value.down{color:var(--red)}
+  .section{margin-bottom:36px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 18px 14px;margin-bottom:14px}
+  .card-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+  .pill{font-size:.78rem;font-weight:650;padding:4px 10px;border-radius:999px;white-space:nowrap}
+  .pill.up{color:var(--green);background:var(--green-bg)}
+  .pill.down{color:var(--red);background:var(--red-bg)}
+  .pill.flat{color:var(--muted);background:var(--navy-soft)}
+  .role{color:var(--muted);font-size:.8rem}
+  table{width:100%;border-collapse:collapse;font-size:.86rem}
+  th,td{padding:8px;text-align:right;border-bottom:1px solid var(--line)}
+  th:first-child,td:first-child{text-align:left}
+  th{color:var(--muted);font-weight:600;font-size:.78rem}
+  td.total-pay{font-weight:700;color:var(--navy-deep)}
+  tr.up .delta-hl{color:var(--green);font-weight:650}
+  tr.down .delta-hl{color:var(--red);font-weight:650}
+  .muted{color:var(--muted)}.note{color:var(--muted);font-size:.85rem;font-style:italic;margin-top:10px}
+  .caption{color:var(--muted);font-size:.78rem;margin-top:8px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+  .kpi{background:var(--navy-soft);border-radius:8px;padding:10px 12px}
+  .kpi .label{color:var(--muted);font-size:.72rem}
+  .kpi .value{font-size:1.05rem;font-weight:700;color:var(--navy)}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.75rem;color:var(--muted);margin-bottom:6px}
+  .legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;vertical-align:middle}
+  .legend .l-comm::before{background:var(--comm-bar)}.legend .l-base::before{background:var(--base-bar)}
+  .compare-bars{display:grid;gap:10px;margin:4px 0 12px}
+  .compare-label{display:flex;justify-content:space-between;gap:8px;font-size:.78rem;color:var(--muted);margin-bottom:3px}
+  .stack-bar{height:18px;border-radius:6px;overflow:hidden;display:flex;background:#e6edf5}
+  .stack-bar .comm{background:var(--comm-bar)}.stack-bar .base{background:var(--base-bar)}
+  .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
+  .cat{background:var(--navy-soft);border-radius:8px;padding:8px 10px}
+  .cat .label{font-size:.72rem;color:var(--muted)}.cat .vals{font-size:.82rem;margin-top:2px}
+  .cat .delta{font-size:.78rem;font-weight:650}
+  .delta.up{color:var(--green)}.delta.down{color:var(--red)}.delta.flat{color:var(--muted)}
+  .movers-title,.proj-title{margin:16px 0 8px;font-size:.9rem;font-weight:650;color:var(--navy)}
+  .movers td.company{font-weight:600}
+  .proj-box{background:var(--navy-soft);border-radius:10px;padding:14px;margin:14px 0 8px;border:1px solid var(--line)}
+  .proj-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+  .proj-grid .label{font-size:.72rem;color:var(--muted)}.proj-grid .value{font-size:1.1rem;font-weight:700;color:var(--navy)}
+  .trend-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .trend-pill{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px;min-width:110px}
+  .trend-pill .m{font-size:.72rem;color:var(--muted)}.trend-pill .v{font-size:.95rem;font-weight:700;color:var(--navy-deep)}.trend-pill .w{font-size:.72rem;color:var(--muted)}
+  .exec p{margin:0 0 12px;font-size:.95rem}.exec ul{margin:0 0 14px;padding-left:1.2rem}.exec li{margin-bottom:8px}
+  .exec .highlight{background:var(--navy-soft);border-left:3px solid var(--navy);padding:12px 14px;margin:14px 0;border-radius:0 8px 8px 0}
+  .toolbar{display:flex;gap:10px;margin-bottom:20px}
+  button{background:var(--navy);color:#fff;border:none;border-radius:8px;padding:8px 14px;font-size:.85rem;cursor:pointer}
+  button:hover{background:var(--navy-deep)}
+  footer{margin-top:40px;color:var(--muted);font-size:.78rem;border-top:1px solid var(--line);padding-top:14px}
+  @media(max-width:900px){.stats,.kpi-row,.cat-grid,.proj-grid{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}}
+  @media print{.toolbar{display:none}.card,.stat,.proj-box{break-inside:avoid}body{background:#fff}
+    .wrap{max-width:none;padding:12px 16px}
+    h1{font-size:1.5rem}h2{font-size:1.1rem;margin-top:18px}
+    .callout{break-inside:avoid}
+    table{font-size:.78rem}
+    a{color:inherit;text-decoration:none}
+  }
+  @page{size:letter;margin:0.55in}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="toolbar"><button type="button" onclick="window.print()">Print / Save as PDF</button></div>
+  <h1>Commission + Base Pay</h1>
+  <p class="sub" id="subtitle"></p>
+  <div class="callout" id="team-callout"></div>
+  <div class="stats" id="team-stats"></div>
+
+  <div class="section">
+    <h2>Scoreboard</h2>
+    <div class="card" style="overflow-x:auto">
+      <table id="scoreboard"><thead></thead><tbody></tbody></table>
+      <p class="caption"><strong>Base</strong> = weekly base × payout Fridays.
+        <strong>Commission</strong> = Software + Marketplace + Advertising − clawbacks.
+        <strong>Total pay</strong> = Base + Commission.</p>
+    </div>
+  </div>
+
+  <div class="section grid2">
+    <div class="card">
+      <h3 style="color:var(--green);margin-bottom:10px">Up MoM (total pay)</h3>
+      <table id="gainers"><thead><tr><th>Rep</th><th>Δ total</th><th>Why</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="card">
+      <h3 style="color:var(--red);margin-bottom:10px">Down MoM (total pay)</h3>
+      <table id="losers"><thead><tr><th>Rep</th><th>Δ total</th><th>Why</th></tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+
+  <div class="section"><h2>Per-rep detail</h2><div id="rep-cards"></div></div>
+  <div class="section"><h2>Executive summary</h2><div class="card exec" id="exec-summary"></div></div>
+  <footer id="footer"></footer>
+</div>
+<script>
+const DATA = {"curr":{"label":"July 2026","fileStub":"July2026","payoutWeeks":4,"ym":"2026-07"},"prior":{"label":"June 2026","fileStub":"June2026","payoutWeeks":4,"ym":"2026-06"},"prior2":{"label":"May 2026","fileStub":"May2026","payoutWeeks":5,"ym":"2026-05"},"reps":[{"name":"Brittany Mosier","short":"Brittany","role":"AE","weeklyBase":1057.69,"curr":{"software":1581.784,"marketplace":3911.6160000000013,"advertising":1714.5,"sma":7207.9000000000015,"clawback":-205.55600000000004,"bonus":0,"payout":7002.344000000001},"prior":{"software":1622.597,"marketplace":1967.867,"advertising":2291.5,"sma":5881.964,"clawback":-129.737,"bonus":0,"payout":5752.227},"prior2":{"software":1628.367,"marketplace":2371.3930000000005,"advertising":1248,"sma":5247.76,"clawback":-57.893,"bonus":0,"payout":5189.867},"movers":[{"company":"Choate Auction Service","priorComm":-11.4,"currComm":617.78,"deltaComm":629.18,"priorGmv":0,"currGmv":5724.27,"priorAds":0,"currAds":0},{"company":"NJX Auctions","priorComm":92.5,"currComm":692.73,"deltaComm":600.23,"priorGmv":0,"currGmv":436.28,"priorAds":780,"currAds":5660},{"company":"Pallet Pull Liquidators","priorComm":64.5,"currComm":349.51,"deltaComm":285.01,"priorGmv":0,"currGmv":308.6,"priorAds":500,"currAds":2500},{"company":"Roadhouse Collectable Auctions","priorComm":44.01,"currComm":287.71,"deltaComm":243.69,"priorGmv":239.64,"currGmv":2507.06,"priorAds":0,"currAds":0},{"company":"Lakeside Realty & Auction","priorComm":111.92,"currComm":338.87,"deltaComm":226.94,"priorGmv":423.25,"currGmv":2520.17,"priorAds":460,"currAds":430}],"note":"Marketplace up $1,944; heavier clawbacks ($76 more)."},{"name":"Ian Wilshusen","short":"Ian","role":"AE","weeklyBase":921.15,"curr":{"software":1157.35,"marketplace":2399.6150000000002,"advertising":2538.5,"sma":6095.465,"clawback":-705.2820000000003,"bonus":0,"payout":5390.183},"prior":{"software":1234.5,"marketplace":3034.705999999999,"advertising":4200,"sma":8469.205999999998,"clawback":-353.835,"bonus":0,"payout":8115.370999999998},"prior2":{"software":1319.5,"marketplace":2457.046,"advertising":3588,"sma":7364.546,"clawback":-256.67199999999997,"bonus":0,"payout":7107.874000000001},"movers":[{"company":"Rhythm Auctions Ltd.","priorComm":500,"currComm":0,"deltaComm":-500,"priorGmv":11192.64,"currGmv":1786.96,"priorAds":5000,"currAds":0},{"company":"Washington Surplus Inc","priorComm":500,"currComm":0,"deltaComm":-500,"priorGmv":6450.6,"currGmv":9972.45,"priorAds":57465,"currAds":27525},{"company":"Spoon’s Treasures and Auction","priorComm":250.43,"currComm":-60.35,"deltaComm":-310.78,"priorGmv":1599,"currGmv":0,"priorAds":1760,"currAds":0},{"company":"Davis & Bell Auction Services LLC.","priorComm":500,"currComm":229,"deltaComm":-271,"priorGmv":964.5,"currGmv":2665,"priorAds":5000,"currAds":2290},{"company":"CLEARANCE DEALS INC.","priorComm":1009.48,"currComm":807.39,"deltaComm":-202.09,"priorGmv":2223.33,"currGmv":2267.55,"priorAds":6950,"currAds":4900}],"note":"Advertising down $1,662; heavier clawbacks ($351 more)."},{"name":"Jenny Tran","short":"Jenny","role":"AE","weeklyBase":1384.61,"curr":{"software":1281.95,"marketplace":1850.2320000000004,"advertising":2137.5,"sma":5269.682000000001,"clawback":-329.64099999999996,"bonus":0,"payout":4940.041000000001},"prior":{"software":1398.677,"marketplace":2751.979,"advertising":2085,"sma":6235.656,"clawback":-159.839,"bonus":0,"payout":6075.817},"prior2":{"software":1433,"marketplace":2418.168,"advertising":2991,"sma":6842.168,"clawback":-638.891,"bonus":0,"payout":6203.277},"movers":[{"company":"BIG BUBBA AUCTION HOUSE","priorComm":258.01,"currComm":-1.95,"deltaComm":-259.96,"priorGmv":2736.1,"currGmv":0,"priorAds":0,"currAds":0},{"company":"AllStar Auctions Inc.","priorComm":0,"currComm":259.5,"deltaComm":259.5,"priorGmv":25000,"currGmv":0,"priorAds":0,"currAds":2595},{"company":"Land of Land, Inc.","priorComm":200,"currComm":0,"deltaComm":-200,"priorGmv":0,"currGmv":0,"priorAds":9345,"currAds":7880},{"company":"C & A AUCTION","priorComm":0,"currComm":178,"deltaComm":178,"priorGmv":0,"currGmv":0,"priorAds":0,"currAds":1780},{"company":"J Moore Auctioneers LLC","priorComm":206.34,"currComm":42.87,"deltaComm":-163.47,"priorGmv":1632.4,"currGmv":193.9,"priorAds":0,"currAds":0}],"note":"Marketplace down $902; heavier clawbacks ($170 more)."},{"name":"Ramsey Nitzel","short":"Ramsey","role":"AE","weeklyBase":1000,"curr":{"software":1565.8829999999998,"marketplace":3930.0260000000003,"advertising":3854.5,"sma":9350.409,"clawback":-885.1859999999995,"bonus":0,"payout":8465.223},"prior":{"software":1654.548,"marketplace":4592.478999999999,"advertising":2949.5,"sma":9196.526999999998,"clawback":-76.331,"bonus":0,"payout":9120.195999999998},"prior2":{"software":1748.034,"marketplace":8809.865000000005,"advertising":3572,"sma":14129.899000000005,"clawback":-4513.191000000001,"bonus":0,"payout":9616.708000000004},"movers":[{"company":"Valley Auctions","priorComm":568,"currComm":-5.35,"deltaComm":-573.35,"priorGmv":2005.29,"currGmv":2660.1,"priorAds":5680,"currAds":0},{"company":"Affordable Creations","priorComm":0,"currComm":494.5,"deltaComm":494.5,"priorGmv":3477.54,"currGmv":4441.46,"priorAds":13380,"currAds":9885},{"company":"JF Marketing Ltd","priorComm":99,"currComm":499.82,"deltaComm":400.82,"priorGmv":0,"currGmv":2839.16,"priorAds":990,"currAds":5000},{"company":"Saro & Co. Collectibles LLC","priorComm":315.21,"currComm":0,"deltaComm":-315.21,"priorGmv":2699.08,"currGmv":0,"priorAds":0,"currAds":0},{"company":"Bid Auction Depot LLC","priorComm":0,"currComm":299,"deltaComm":299,"priorGmv":0,"currGmv":0,"priorAds":0,"currAds":2990}],"note":"Advertising up $905; heavier clawbacks ($809 more)."},{"name":"Ryan Schommer","short":"Ryan","role":"AE","weeklyBase":1209.61,"curr":{"software":1205.133,"marketplace":1672.4669999999999,"advertising":3750,"sma":6627.6,"clawback":-309.01800000000003,"bonus":0,"payout":6318.582},"prior":{"software":1122.5,"marketplace":2422.602,"advertising":3384,"sma":6929.102,"clawback":-137.77200000000002,"bonus":0,"payout":6791.33},"prior2":{"software":1091,"marketplace":3523.1440000000002,"advertising":3254.5,"sma":7868.644,"clawback":-116.04400000000001,"bonus":0,"payout":7752.6},"movers":[{"company":"DLBC AUCTION","priorComm":684.33,"currComm":9.5,"deltaComm":-674.83,"priorGmv":6048.34,"currGmv":0,"priorAds":500,"currAds":0},{"company":"Honesty Comics & Collectibles LLC","priorComm":622.99,"currComm":176.74,"deltaComm":-446.24,"priorGmv":936.73,"currGmv":1488.16,"priorAds":5000,"currAds":0},{"company":"Heartland Coin Bullion and Auctions","priorComm":204,"currComm":-149.53,"deltaComm":-353.53,"priorGmv":1280.26,"currGmv":1708.68,"priorAds":0,"currAds":0},{"company":"Ron Brewer Auctions","priorComm":349,"currComm":695.81,"deltaComm":346.81,"priorGmv":0,"currGmv":863.8,"priorAds":3345,"currAds":5500},{"company":"Laura's Import & Antique Auctions","priorComm":0,"currComm":259.32,"deltaComm":259.32,"priorGmv":0,"currGmv":1258.2,"priorAds":0,"currAds":990}],"note":"Marketplace down $750; heavier clawbacks ($171 more)."},{"name":"Evan Connell","short":"Evan","role":"AE","weeklyBase":1000,"curr":{"software":1218.75,"marketplace":1541.3129999999996,"advertising":1001.5,"sma":3761.5629999999996,"clawback":-197.06300000000005,"bonus":0,"payout":3564.4999999999995},"prior":{"software":1121.565,"marketplace":1601.1380000000001,"advertising":642.5,"sma":3365.2030000000004,"clawback":-32.465,"bonus":0,"payout":3332.7380000000003},"prior2":{"software":1047.116,"marketplace":1281.7559999999999,"advertising":1466.5,"sma":3795.372,"clawback":-26.552,"bonus":0,"payout":3768.8199999999997},"movers":[{"company":"Hickey Auctioneering LLC","priorComm":232.65,"currComm":51.01,"deltaComm":-181.64,"priorGmv":1771.49,"currGmv":155.12,"priorAds":0,"currAds":0},{"company":"Snake River Auctions","priorComm":303.6,"currComm":157.95,"deltaComm":-145.65,"priorGmv":598.76,"currGmv":0,"priorAds":2095,"currAds":1780},{"company":"Sphere Auctions LLC","priorComm":0,"currComm":126.5,"deltaComm":126.5,"priorGmv":1273.4,"currGmv":1907.35,"priorAds":1690,"currAds":1265},{"company":"The Glass Exchange","priorComm":129.99,"currComm":9.5,"deltaComm":-120.49,"priorGmv":1004.9,"currGmv":0,"priorAds":0,"currAds":0},{"company":"Clear View Realty & Auction","priorComm":9.5,"currComm":118,"deltaComm":108.5,"priorGmv":0,"currGmv":0,"priorAds":0,"currAds":985}],"note":"Advertising up $359; heavier clawbacks ($165 more)."},{"name":"Dalton Schmitt","short":"Dalton","role":"AE","weeklyBase":1000,"curr":{"software":1009.05,"marketplace":1696.431,"advertising":2832,"sma":5537.481,"clawback":-546.7120000000001,"bonus":0,"payout":4990.768999999999},"prior":{"software":880.016,"marketplace":2942.4680000000003,"advertising":2305,"sma":6127.484,"clawback":-1571.144,"bonus":0,"payout":4556.34},"prior2":{"software":713.083,"marketplace":1963.4710000000002,"advertising":2279,"sma":4955.554,"clawback":-68.53,"bonus":0,"payout":4887.024},"movers":[{"company":"International Art Auction Gallery","priorComm":1584.42,"currComm":2201.07,"deltaComm":616.65,"priorGmv":1017.98,"currGmv":1283,"priorAds":14565,"currAds":20450},{"company":"Ironbid","priorComm":244.95,"currComm":0,"deltaComm":-244.95,"priorGmv":16174.61,"currGmv":0,"priorAds":0,"currAds":0},{"company":"Bulldog Sales and Storage","priorComm":14.5,"currComm":206.56,"deltaComm":192.06,"priorGmv":0,"currGmv":770.12,"priorAds":0,"currAds":1000},{"company":"United Country-Mixon Realty and Auctions","priorComm":114.96,"currComm":-68.75,"deltaComm":-183.71,"priorGmv":990,"currGmv":100.76,"priorAds":0,"currAds":0},{"company":"BiddyUp INC.","priorComm":19.5,"currComm":152.88,"deltaComm":133.38,"priorGmv":0,"currGmv":933.84,"priorAds":0,"currAds":0}],"note":"Marketplace down $1,246; lighter clawbacks ($1,024 less)."},{"name":"Trevor Dey","short":"Trevor","role":"AE (min $1,200/wk total)","weeklyBase":825,"curr":{"software":795.167,"marketplace":1416.217,"advertising":806.5,"sma":3017.884,"clawback":-60.242,"bonus":0,"payout":2957.642},"prior":{"software":745.645,"marketplace":1487.4970000000003,"advertising":859.5,"sma":3092.6420000000003,"clawback":-130.03500000000003,"bonus":0,"payout":2962.6070000000004},"prior2":{"software":665.367,"marketplace":873.2979999999999,"advertising":513,"sma":2051.665,"clawback":-1.259,"bonus":0,"payout":2050.406},"movers":[{"company":"SideShop LLC","priorComm":150.24,"currComm":14.67,"deltaComm":-135.58,"priorGmv":3.9,"currGmv":23.4,"priorAds":1400,"currAds":0},{"company":"Kail Auctions, LLC","priorComm":100,"currComm":0,"deltaComm":-100,"priorGmv":0,"currGmv":640.75,"priorAds":1000,"currAds":0},{"company":"Light in the Attic Estates","priorComm":0,"currComm":99,"deltaComm":99,"priorGmv":2127.4,"currGmv":1420.6,"priorAds":650,"currAds":1510},{"company":"Browns Auction Service","priorComm":32.5,"currComm":103.6,"deltaComm":71.1,"priorGmv":0,"currGmv":43.96,"priorAds":180,"currAds":635},{"company":"Mr. Discounts","priorComm":71.31,"currComm":9.5,"deltaComm":-61.81,"priorGmv":84.88,"currGmv":0,"priorAds":0,"currAds":0}],"note":"lighter clawbacks ($70 less)."},{"name":"Mark Beacom","short":"Mark","role":"Enterprise ($70k base)","weeklyBase":1346.1538461538462,"curr":{"software":422.832,"marketplace":3880.9005,"advertising":576.5,"sma":4880.2325,"clawback":-47.64899999999999,"bonus":0,"payout":4832.5835},"prior":{"software":422.824,"marketplace":4265.431,"advertising":837.5,"sma":5525.754999999999,"clawback":-57.136200000000024,"bonus":0,"payout":5468.618799999999},"prior2":{"software":425.30899999999997,"marketplace":3976.1957000000007,"advertising":1876.5,"sma":6278.0047,"clawback":-41.38029999999999,"bonus":0,"payout":6236.624400000001},"movers":[{"company":"King Bidz","priorComm":827.64,"currComm":291.06,"deltaComm":-536.58,"priorGmv":3510.02,"currGmv":5518.86,"priorAds":6340,"currAds":0},{"company":"Crafted Auctions","priorComm":200,"currComm":0,"deltaComm":-200,"priorGmv":155.4,"currGmv":165.5,"priorAds":2000,"currAds":430},{"company":"Penner Auction Sales Ltd","priorComm":0,"currComm":200,"deltaComm":200,"priorGmv":0,"currGmv":20000,"priorAds":0,"currAds":0},{"company":"Iman Auction Company","priorComm":187.6,"currComm":28.05,"deltaComm":-159.55,"priorGmv":18784.22,"currGmv":2805.22,"priorAds":0,"currAds":0},{"company":"Equipment Marketers & Appraisers","priorComm":0,"currComm":159.5,"deltaComm":159.5,"priorGmv":1091.3,"currGmv":0,"priorAds":0,"currAds":1595}],"note":"Marketplace down $385."},{"name":"Ben Taylor","short":"Ben","role":"Ads Success ($70k base)","weeklyBase":1346.1538461538462,"curr":{"software":0,"marketplace":0,"advertising":3556,"sma":3556,"clawback":0,"bonus":0,"payout":3556},"prior":{"software":0,"marketplace":0,"advertising":2510.5,"sma":2510.5,"clawback":0,"bonus":0,"payout":2510.5},"prior2":{"software":0,"marketplace":0,"advertising":1731.5,"sma":1731.5,"clawback":0,"bonus":0,"payout":1731.5},"movers":[{"company":"Katy Coin LLC","priorComm":0,"currComm":600,"deltaComm":600,"priorGmv":0,"currGmv":1207.42,"priorAds":0,"currAds":6000},{"company":"A.J.C.A. LLC","priorComm":1500,"currComm":2000,"deltaComm":500,"priorGmv":5000,"currGmv":5000,"priorAds":37530,"currAds":43520},{"company":"United Country Carolina Properties","priorComm":150,"currComm":0,"deltaComm":-150,"priorGmv":230.08,"currGmv":509.61,"priorAds":1500,"currAds":0},{"company":"Aiken Vintage","priorComm":175,"currComm":50,"deltaComm":-125,"priorGmv":1272.7,"currGmv":779.56,"priorAds":1750,"currAds":6750},{"company":"Keystone Auctions LLC","priorComm":0,"currComm":125,"deltaComm":125,"priorGmv":0,"currGmv":263.6,"priorAds":0,"currAds":1250}],"note":"Advertising up $1,046."}]};
+
+function usd(n, d = 0) {
+  const sign = n < 0 ? "-" : "";
+  return sign + "$" + Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+}
+function signed(n, d = 0) {
+  const sign = n > 0 ? "+" : n < 0 ? "-" : "";
+  return sign + "$" + Math.abs(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+}
+function pct(a, b) {
+  if (!b) return a === 0 ? "0%" : "n/a";
+  const p = ((a - b) / Math.abs(b)) * 100;
+  return (p > 0 ? "+" : "") + p.toFixed(0) + "%";
+}
+function cls(n, invert) {
+  if (invert) { if (n < -50) return "down"; if (n > 50) return "up"; return "flat"; }
+  if (n > 50) return "up"; if (n < -50) return "down"; return "flat";
+}
+
+const { curr, prior, prior2, reps } = DATA;
+const hasPrior2 = !!prior2;
+
+const enriched = reps.map((r) => {
+  const priorBase = r.weeklyBase * prior.payoutWeeks;
+  const currBase = r.weeklyBase * curr.payoutWeeks;
+  const prior2Base = hasPrior2 ? r.weeklyBase * prior2.payoutWeeks : 0;
+  const priorTotal = r.prior.payout + priorBase;
+  const currTotal = r.curr.payout + currBase;
+  const prior2Total = hasPrior2 ? r.prior2.payout + prior2Base : 0;
+  const priorWeekly = r.prior.payout / prior.payoutWeeks + r.weeklyBase;
+  const currWeekly = r.curr.payout / curr.payoutWeeks + r.weeklyBase;
+  const prior2Weekly = hasPrior2 ? r.prior2.payout / prior2.payoutWeeks + r.weeklyBase : currWeekly;
+  const weeks = hasPrior2 ? [prior2Weekly, priorWeekly, currWeekly] : [priorWeekly, currWeekly];
+  const avgWeekly = weeks.reduce((a, b) => a + b, 0) / weeks.length;
+  const projectedAnnual = avgWeekly * 52;
+  const currAnnualized = currWeekly * 52;
+  const priorAnnualized = priorWeekly * 52;
+  return {
+    ...r, priorBase, currBase, prior2Base, priorTotal, currTotal, prior2Total,
+    priorWeekly, currWeekly, prior2Weekly, avgWeekly, projectedAnnual,
+    currAnnualized, priorAnnualized,
+    annualDeltaMoM: currAnnualized - priorAnnualized,
+    deltaTotal: currTotal - priorTotal,
+    deltaComm: r.curr.payout - r.prior.payout,
+  };
+}).sort((a, b) => b.currTotal - a.currTotal);
+
+const team = (key) => enriched.reduce((s, r) => s + r[key], 0);
+const teamPriorComm = enriched.reduce((s, r) => s + r.prior.payout, 0);
+const teamCurrComm = enriched.reduce((s, r) => s + r.curr.payout, 0);
+const teamPrior2Comm = hasPrior2 ? enriched.reduce((s, r) => s + r.prior2.payout, 0) : 0;
+const teamPriorBase = enriched.reduce((s, r) => s + r.priorBase, 0);
+const teamCurrBase = enriched.reduce((s, r) => s + r.currBase, 0);
+const teamPrior2Base = hasPrior2 ? enriched.reduce((s, r) => s + r.prior2Base, 0) : 0;
+const teamPriorTotal = teamPriorComm + teamPriorBase;
+const teamCurrTotal = teamCurrComm + teamCurrBase;
+const teamPrior2Total = teamPrior2Comm + teamPrior2Base;
+const teamDeltaTotal = teamCurrTotal - teamPriorTotal;
+const teamDeltaComm = teamCurrComm - teamPriorComm;
+
+document.getElementById("subtitle").textContent =
+  curr.label + " vs " + prior.label + (hasPrior2 ? " (trend includes " + prior2.label + ")" : "") +
+  " · " + enriched.length + " plan reps · Base = weekly base × payout Fridays";
+
+document.getElementById("team-callout").textContent =
+  curr.label + " team total pay was " + usd(teamCurrTotal, 0) + " vs " + usd(teamPriorTotal, 0) + " in " + prior.label +
+  " (" + signed(teamDeltaTotal) + " / " + pct(teamCurrTotal, teamPriorTotal) + "). Commission moved " +
+  signed(teamDeltaComm) + " (" + usd(teamPriorComm, 0) + " → " + usd(teamCurrComm, 0) + ")." +
+  (hasPrior2 ? " Vs " + prior2.label + ", commission is " + signed(teamCurrComm - teamPrior2Comm) + " (" + usd(teamPrior2Comm, 0) + ")." : "");
+
+document.getElementById("team-stats").innerHTML = [
+  { label: curr.label + " total pay", value: usd(teamCurrTotal), cls: "" },
+  { label: "Δ total pay vs " + prior.label.split(" ")[0], value: signed(teamDeltaTotal) + " (" + pct(teamCurrTotal, teamPriorTotal) + ")", cls: teamDeltaTotal >= 0 ? "up" : "down" },
+  { label: curr.label + " commission", value: usd(teamCurrComm), cls: "" },
+  { label: "Team cycle base", value: usd(teamCurrBase), cls: "" },
+].map((s) => '<div class="stat"><div class="label">' + s.label + '</div><div class="value ' + s.cls + '">' + s.value + '</div></div>').join("");
+
+document.querySelector("#scoreboard thead").innerHTML =
+  "<tr><th>Rep</th><th>Base (cycle)</th><th>" + prior.label.split(" ")[0] + " commission</th><th>" + curr.label.split(" ")[0] +
+  " commission</th><th>Δ commission</th><th>" + prior.label.split(" ")[0] + " total pay</th><th>" + curr.label.split(" ")[0] +
+  " total pay</th><th>Δ total pay</th><th>Δ %</th></tr>";
+
+document.querySelector("#scoreboard tbody").innerHTML = enriched.map((r) =>
+  '<tr class="' + cls(r.deltaTotal) + '"><td>' + r.name + '</td><td>' + usd(r.currBase) + '</td><td>' + usd(r.prior.payout) +
+  '</td><td><strong>' + usd(r.curr.payout) + '</strong></td><td class="delta-hl">' + signed(r.deltaComm) +
+  '</td><td class="total-pay">' + usd(r.priorTotal) + '</td><td class="total-pay">' + usd(r.currTotal) +
+  '</td><td class="delta-hl">' + signed(r.deltaTotal) + '</td><td class="delta-hl">' + pct(r.currTotal, r.priorTotal) + '</td></tr>'
+).join("") +
+  '<tr><td><strong>Team</strong></td><td><strong>' + usd(teamCurrBase) + '</strong></td><td><strong>' + usd(teamPriorComm) +
+  '</strong></td><td><strong>' + usd(teamCurrComm) + '</strong></td><td class="delta-hl"><strong>' + signed(teamDeltaComm) +
+  '</strong></td><td class="total-pay"><strong>' + usd(teamPriorTotal) + '</strong></td><td class="total-pay"><strong>' +
+  usd(teamCurrTotal) + '</strong></td><td class="delta-hl"><strong>' + signed(teamDeltaTotal) +
+  '</strong></td><td class="delta-hl"><strong>' + pct(teamCurrTotal, teamPriorTotal) + '</strong></td></tr>';
+
+const gainers = enriched.filter((r) => r.deltaTotal > 50).sort((a, b) => b.deltaTotal - a.deltaTotal);
+const losers = enriched.filter((r) => r.deltaTotal < -50).sort((a, b) => a.deltaTotal - b.deltaTotal);
+function moverRows(list) {
+  return list.map((r) => '<tr><td><strong>' + r.short + '</strong></td><td>' + signed(r.deltaTotal) +
+    '</td><td class="muted" style="text-align:left">' + r.note + '</td></tr>').join("");
+}
+document.querySelector("#gainers tbody").innerHTML = moverRows(gainers) || '<tr><td colspan="3" class="muted">None above +$50</td></tr>';
+document.querySelector("#losers tbody").innerHTML = moverRows(losers) || '<tr><td colspan="3" class="muted">None below −$50</td></tr>';
+
+const pShort = prior.label.split(" ")[0];
+const cShort = curr.label.split(" ")[0];
+const p2Short = hasPrior2 ? prior2.label.split(" ")[0] : "";
+
+document.getElementById("rep-cards").innerHTML = enriched.map((r) => {
+  const cats = [
+    { label: "Software", j: r.prior.software, y: r.curr.software },
+    { label: "Marketplace", j: r.prior.marketplace, y: r.curr.marketplace },
+    { label: "Advertising", j: r.prior.advertising, y: r.curr.advertising },
+    { label: "Clawback", j: r.prior.clawback, y: r.curr.clawback, invert: true },
+  ];
+  const maxT = Math.max(r.priorTotal, r.currTotal) || 1;
+  const trendPills = (hasPrior2 ? [
+    { m: p2Short + " total pay", v: r.prior2Total, w: usd(r.prior2Weekly, 0) + "/wk · " + prior2.payoutWeeks + " Fridays" },
+  ] : []).concat([
+    { m: pShort + " total pay", v: r.priorTotal, w: usd(r.priorWeekly, 0) + "/wk · " + prior.payoutWeeks + " Fridays" },
+    { m: cShort + " total pay", v: r.currTotal, w: usd(r.currWeekly, 0) + "/wk · " + curr.payoutWeeks + " Fridays" },
+  ]);
+
+  const moversHtml = r.movers.length ? (
+    '<div class="movers-title">Top account movers (by |Δ commission|)</div><div style="overflow-x:auto"><table class="movers"><thead><tr>' +
+    '<th>Account</th><th>' + pShort + ' GMV</th><th>' + cShort + ' GMV</th><th>' + pShort + ' Ads</th><th>' + cShort +
+    ' Ads</th><th>' + pShort + ' Comm</th><th>' + cShort + ' Comm</th><th>Δ Comm</th></tr></thead><tbody>' +
+    r.movers.map((m) => '<tr><td class="company">' + m.company + '</td><td>' + usd(m.priorGmv) + '</td><td>' + usd(m.currGmv) +
+      '</td><td>' + usd(m.priorAds) + '</td><td>' + usd(m.currAds) + '</td><td>' + usd(m.priorComm, 2) + '</td><td>' +
+      usd(m.currComm, 2) + '</td><td class="delta ' + cls(m.deltaComm) + '">' + signed(m.deltaComm, 2) + '</td></tr>').join("") +
+    '</tbody></table></div><p class="caption">GMV = Gross Merchandise Value fee billings. Ads = Fixed + Featured billings. Comm = net commission (billings − clawbacks).</p>'
+  ) : "";
+
+  return '<div class="card"><div class="card-head"><div><h3>' + r.name + '</h3><div class="role">' + r.role +
+    (hasPrior2 ? ' · ' + p2Short + ' commission ' + usd(r.prior2.payout) : '') +
+    '</div></div><span class="pill ' + cls(r.deltaTotal) + '">' + signed(r.deltaTotal) + ' total (' + pct(r.currTotal, r.priorTotal) +
+    ')</span></div><div class="kpi-row">' +
+    '<div class="kpi"><div class="label">' + cShort + ' total pay</div><div class="value ' + cls(r.deltaTotal) + '">' + usd(r.currTotal, 2) + '</div></div>' +
+    '<div class="kpi"><div class="label">' + cShort + ' commission</div><div class="value">' + usd(r.curr.payout, 2) + '</div></div>' +
+    '<div class="kpi"><div class="label">Cycle base</div><div class="value">' + usd(r.currBase, 2) + '</div></div>' +
+    '<div class="kpi"><div class="label">Projected annual</div><div class="value">' + usd(r.projectedAnnual) + '</div></div></div>' +
+    '<div class="proj-title">Pay trend &amp; projected annual</div><div class="proj-box"><div class="trend-pills">' +
+    trendPills.map((t) => '<div class="trend-pill"><div class="m">' + t.m + '</div><div class="v">' + usd(t.v) +
+      '</div><div class="w">' + t.w + '</div></div>').join("") +
+    '</div><div class="proj-grid"><div><div class="label">Projected annual (' + (hasPrior2 ? '3' : '2') + '-mo avg)</div><div class="value">' +
+    usd(r.projectedAnnual) + '</div></div><div><div class="label">' + cShort + ' run-rate annual</div><div class="value">' +
+    usd(r.currAnnualized) + '</div></div><div><div class="label">Δ total pay vs ' + pShort + '</div><div class="value delta ' +
+    cls(r.deltaTotal) + '">' + signed(r.deltaTotal) + '</div></div><div><div class="label">Δ annualized vs ' + pShort +
+    '</div><div class="value delta ' + cls(r.annualDeltaMoM) + '">' + signed(r.annualDeltaMoM) + '</div></div></div>' +
+    '<p class="caption" style="margin-top:10px;margin-bottom:0">Projected annual = avg weekly total (base + commission) × 52. Δ annualized = (current weekly × 52) − (prior weekly × 52).</p></div>' +
+    '<div class="legend"><span class="l-base">Base</span><span class="l-comm">Commission</span></div><div class="compare-bars" style="margin-bottom:14px">' +
+    '<div><div class="compare-label"><span>' + pShort + '</span><span>' + usd(r.priorTotal) + ' = ' + usd(r.priorBase) + ' base + ' + usd(r.prior.payout) +
+    ' commission</span></div><div class="stack-bar"><div class="base" style="width:' + ((r.priorBase / maxT) * 100) +
+    '%"></div><div class="comm" style="width:' + ((r.prior.payout / maxT) * 100) + '%"></div></div></div>' +
+    '<div><div class="compare-label"><span>' + cShort + '</span><span>' + usd(r.currTotal) + ' = ' + usd(r.currBase) + ' base + ' + usd(r.curr.payout) +
+    ' commission</span></div><div class="stack-bar"><div class="base" style="width:' + ((r.currBase / maxT) * 100) +
+    '%"></div><div class="comm" style="width:' + ((r.curr.payout / maxT) * 100) + '%"></div></div></div></div>' +
+    '<div class="cat-grid">' + cats.map((c) => {
+      const d = c.y - c.j;
+      return '<div class="cat"><div class="label">' + c.label + '</div><div class="vals">' + usd(c.j) + ' → ' + usd(c.y) +
+        '</div><div class="delta ' + cls(d, c.invert) + '">' + signed(d) + '</div></div>';
+    }).join("") + '</div>' +
+    '<table><thead><tr><th></th><th>Software</th><th>Marketplace</th><th>Advertising</th><th>Clawback</th><th>Commission</th><th>Base</th><th>Total pay</th></tr></thead><tbody>' +
+    '<tr><td>' + pShort + '</td><td>' + usd(r.prior.software, 2) + '</td><td>' + usd(r.prior.marketplace, 2) + '</td><td>' +
+    usd(r.prior.advertising, 2) + '</td><td>' + usd(r.prior.clawback, 2) + '</td><td>' + usd(r.prior.payout, 2) + '</td><td>' +
+    usd(r.priorBase, 2) + '</td><td>' + usd(r.priorTotal, 2) + '</td></tr>' +
+    '<tr><td><strong>' + cShort + '</strong></td><td><strong>' + usd(r.curr.software, 2) + '</strong></td><td><strong>' +
+    usd(r.curr.marketplace, 2) + '</strong></td><td><strong>' + usd(r.curr.advertising, 2) + '</strong></td><td><strong>' +
+    usd(r.curr.clawback, 2) + '</strong></td><td><strong>' + usd(r.curr.payout, 2) + '</strong></td><td><strong>' +
+    usd(r.currBase, 2) + '</strong></td><td><strong>' + usd(r.currTotal, 2) + '</strong></td></tr>' +
+    '<tr><td class="muted">Δ</td><td class="delta ' + cls(r.curr.software - r.prior.software) + '">' + signed(r.curr.software - r.prior.software) +
+    '</td><td class="delta ' + cls(r.curr.marketplace - r.prior.marketplace) + '">' + signed(r.curr.marketplace - r.prior.marketplace) +
+    '</td><td class="delta ' + cls(r.curr.advertising - r.prior.advertising) + '">' + signed(r.curr.advertising - r.prior.advertising) +
+    '</td><td class="delta ' + cls(r.curr.clawback - r.prior.clawback, true) + '">' + signed(r.curr.clawback - r.prior.clawback) +
+    '</td><td class="delta ' + cls(r.deltaComm) + '">' + signed(r.deltaComm) + '</td><td class="muted">' +
+    signed(r.currBase - r.priorBase) + '</td><td class="delta ' + cls(r.deltaTotal) + '"><strong>' + signed(r.deltaTotal) +
+    '</strong></td></tr></tbody></table>' + moversHtml + '<p class="note">' + r.note + '</p></div>';
+}).join("");
+
+const byComm = [...enriched].sort((a, b) => b.curr.payout - a.curr.payout);
+const vsPrior2 = hasPrior2
+  ? [...enriched].map((r) => ({ ...r, vsP2: r.curr.payout - r.prior2.payout })).sort((a, b) => b.vsP2 - a.vsP2)
+  : [];
+const best = hasPrior2 ? vsPrior2.filter((r) => r.vsP2 > 100).slice(0, 3) : [];
+const worst = hasPrior2 ? [...vsPrior2].filter((r) => r.vsP2 < -100).sort((a, b) => a.vsP2 - b.vsP2).slice(0, 3) : [];
+
+document.getElementById("exec-summary").innerHTML =
+  '<div class="highlight"><strong>Bottom line:</strong> ' + cShort + ' commission (' + usd(teamCurrComm) + ') is ' +
+  signed(teamDeltaComm) + ' vs ' + pShort +
+  (hasPrior2 ? ' and ' + signed(teamCurrComm - teamPrior2Comm) + ' vs ' + p2Short : '') +
+  '. Team total pay ' + (teamDeltaTotal >= 0 ? 'rose' : 'slipped') + ' ' + pct(teamCurrTotal, teamPriorTotal) +
+  ' MoM on a ' + curr.payoutWeeks + '-Friday base.</div>' +
+  '<p><strong>Commission trend</strong></p><table><thead><tr><th>Month</th><th>Payout Fridays</th><th>Team commission</th><th>Team cycle base</th><th>Team total pay</th><th>Δ commission vs prior</th></tr></thead><tbody>' +
+  (hasPrior2 ? '<tr><td>' + prior2.label + '</td><td>' + prior2.payoutWeeks + '</td><td>' + usd(teamPrior2Comm) + '</td><td>' +
+    usd(teamPrior2Base) + '</td><td>' + usd(teamPrior2Total) + '</td><td class="muted">—</td></tr>' : '') +
+  '<tr><td>' + prior.label + '</td><td>' + prior.payoutWeeks + '</td><td>' + usd(teamPriorComm) + '</td><td>' + usd(teamPriorBase) +
+  '</td><td>' + usd(teamPriorTotal) + '</td><td class="delta ' + cls(hasPrior2 ? teamPriorComm - teamPrior2Comm : 0) + '">' +
+  (hasPrior2 ? signed(teamPriorComm - teamPrior2Comm) + ' (' + pct(teamPriorComm, teamPrior2Comm) + ')' : '—') + '</td></tr>' +
+  '<tr><td><strong>' + curr.label + '</strong></td><td>' + curr.payoutWeeks + '</td><td><strong>' + usd(teamCurrComm) +
+  '</strong></td><td><strong>' + usd(teamCurrBase) + '</strong></td><td><strong>' + usd(teamCurrTotal) +
+  '</strong></td><td class="delta ' + cls(teamDeltaComm) + '"><strong>' + signed(teamDeltaComm) + ' (' +
+  pct(teamCurrComm, teamPriorComm) + ')</strong></td></tr></tbody></table>' +
+  '<p class="caption">When payout-Friday counts differ, commission is the cleanest MoM comparison; total pay includes base × Fridays.</p>' +
+  '<p><strong>' + cShort + ' ranking (by commission)</strong></p><table><thead><tr><th>#</th><th>Rep</th>' +
+  (hasPrior2 ? '<th>' + p2Short + '</th>' : '') + '<th>' + pShort + '</th><th>' + cShort + '</th>' +
+  (hasPrior2 ? '<th>' + cShort + ' vs ' + p2Short + '</th>' : '') +
+  '<th>Projected annual</th></tr></thead><tbody>' +
+  byComm.map((r, i) => '<tr><td>' + (i + 1) + '</td><td>' + r.name + '</td>' +
+    (hasPrior2 ? '<td>' + usd(r.prior2.payout) + '</td>' : '') +
+    '<td>' + usd(r.prior.payout) + '</td><td><strong>' + usd(r.curr.payout) + '</strong></td>' +
+    (hasPrior2 ? '<td class="delta ' + cls(r.curr.payout - r.prior2.payout) + '">' + signed(r.curr.payout - r.prior2.payout) + '</td>' : '') +
+    '<td>' + usd(r.projectedAnnual) + '</td></tr>').join("") +
+  '</tbody></table>' +
+  (hasPrior2 ? ('<p><strong>Quarter highlights vs ' + p2Short + '</strong></p><ul>' +
+    '<li><strong>Up:</strong> ' + (best.map((r) => r.short + ' ' + signed(r.vsP2)).join('; ') || 'none above +$100') + '</li>' +
+    '<li><strong>Down:</strong> ' + (worst.map((r) => r.short + ' ' + signed(r.vsP2)).join('; ') || 'none below −$100') + '</li>' +
+    '<li><strong>MoM swing leaders:</strong> ' +
+      (gainers[0] ? gainers[0].short + ' ' + signed(gainers[0].deltaTotal) : '—') + ' / ' +
+      (losers[0] ? losers[0].short + ' ' + signed(losers[0].deltaTotal) : '—') + '</li></ul>') : '') +
+  '<p><strong>Watch into next payout</strong></p><ul>' +
+  '<li>Confirm clawbacks / bad-debt write-offs do not double-count accounts already taken.</li>' +
+  '<li>Check whether largest |Δ commission| accounts are timing noise or a lasting trend.</li>' +
+  '<li>Re-run this HTML automatically via <code>node src/build_report.js</code> after each month closes.</li></ul>';
+
+document.getElementById("footer").textContent =
+  "Source: Commission_Report_" + (hasPrior2 ? prior2.fileStub + " / " : "") + prior.fileStub + " / " + curr.fileStub +
+  " · Weekly base from config.js · Generated with monthly-commission-report · HiBid / 402 Ventures · Confidential";
+</script>
+</body>
+</html>

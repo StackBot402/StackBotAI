@@ -1,0 +1,17 @@
+{
+  "name": "release-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly Release Intelligence workflow — Jira releases classified by Claude and published to Confluence.",
+  "main": "run.js",
+  "scripts": {
+    "start": "node run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  }
+}

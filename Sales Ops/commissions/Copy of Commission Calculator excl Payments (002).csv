@@ -1,0 +1,23 @@
+Date of Analysis,3/31/2025,,,
+,,,,
+,Total Commissions,,,
+Sales Rep,Software,Marketplace,Advertising,Total
+Brittany Mosier, $- , $- , $107.31 , $107.31 
+Ian Wilshusen, $929.77 ," $1,823.14 "," $1,708.42 "," $4,461.33 "
+Jenny Tran," $1,655.78 "," $1,440.39 "," $4,748.60 "," $7,844.77 "
+Ramsey Nitzel, $- , $- , $221.97 , $221.97 
+Ryan Schommer," $1,499.73 "," $1,618.69 "," $2,899.30 "," $6,017.71 "
+,,,,
+Total," $4,085.28 "," $4,882.22 "," $9,685.59 "," $18,653.09 "
+,,,,
+,,,,
+,,,,
+,,,,
+Step 1: Run the source reports in Chargebee and export them,,,,
+Step 2: Update the Date of Analysis to be the last day of the month calculating commissions on,,,,
+Step 3: Delete blue font in both source datasets and drop the new dataset in as values,,,,
+"Step 4: Delete the blue customer ID and company name in So+Mkt Payout tab, remove duplicates of customer ID and company ID on 12 Mo Soft + Mkt source data (Alt+A+M), and drop into So+Mkt Payout tab",,,,
+Step 5: Check to make sure summary of total commissions makes sense,,,,
+,,,,
+,,,,
+"Note: as new rep names get added, will need to update Chargebee report filters and then update the 'Map' tab columns F-G; also as new product names get added, will need to update 'Map' tab columns A-D. Everything flows through after that.",,,,
