@@ -273,14 +273,53 @@ def _format_history(history: list[dict[str, Any]]) -> str:
     return "; ".join(parts)
 
 
+def ticket_display_id(ticket: dict[str, Any]) -> str:
+    """Intercom ticket / conversation ID used in CSV and Slack."""
+    return str(
+        ticket.get("display_id") or ticket.get("conversation_id") or ticket.get("ticket_id") or ""
+    ).strip()
+
+
+def iter_open_tickets(tickets: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    return sorted(tickets, key=lambda x: x.get("created_at") or 0)
+
+
 def _format_open_tickets(tickets: list[dict[str, Any]], as_of: date) -> str:
     parts = []
-    for t in sorted(tickets, key=lambda x: x.get("created_at") or 0):
-        tid = t.get("display_id") or t.get("conversation_id") or t.get("ticket_id")
+    for t in iter_open_tickets(tickets):
+        tid = ticket_display_id(t)
+        if not tid:
+            continue
         impact = (t.get("impact_level") or "?").strip() or "?"
         age = ticket_age_days(t.get("created_at") or 0, as_of)
         parts.append(f"{tid} ({impact}, {age}d)")
     return "; ".join(parts)
+
+
+def format_open_tickets_slack(tickets: list[dict[str, Any]], as_of: date) -> str:
+    """Same IDs as the CSV column, wrapped in Slack code spans for copy-paste."""
+    parts = []
+    for t in iter_open_tickets(tickets):
+        tid = ticket_display_id(t)
+        if not tid:
+            continue
+        impact = (t.get("impact_level") or "?").strip() or "?"
+        age = ticket_age_days(t.get("created_at") or 0, as_of)
+        parts.append(f"`{tid}` ({impact}, {age}d)")
+    return "; ".join(parts)
+
+
+def collect_open_ticket_ids(rows: list[SellerRow]) -> list[str]:
+    """Unique open ticket IDs across flagged sellers, oldest first per seller then row order."""
+    ids: list[str] = []
+    seen: set[str] = set()
+    for row in rows:
+        for t in iter_open_tickets(row.open_tickets):
+            tid = ticket_display_id(t)
+            if tid and tid not in seen:
+                seen.add(tid)
+                ids.append(tid)
+    return ids
 
 
 def approval_required(trigger_key: str, vip_tier: str) -> str:
