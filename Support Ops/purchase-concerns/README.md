@@ -11,7 +11,7 @@ This folder is self-contained. Run everything from `support-ops/purchase-concern
 3. Dedups complaints (same bidder + same lot = one), computes rates vs. the live platform baseline, and applies Standard / High-impact / Fraud Override / small-seller triggers plus log-based escalations.
 4. Looks up the **HubSpot company owner** (not warehouse `soldby_rep`).
 5. Writes `data/output/enforcement_report_YYYY-MM-DD.csv` and `.html`.
-6. Emails the HTML (CSV attached) and posts a Slack summary + CSV. Slack summaries use conversation IDs only — no bidder names.
+6. Emails the HTML (CSV attached) and posts a Slack summary + CSV. Slack summaries include each flagged seller's open ticket IDs (and a copy-paste ID list) — no bidder names.
 7. **Reads** `data/enforcement_log.sqlite` for prior history and time-based ladder moves. Humans **write** the log after sending, via the CLI below.
 
 `--dry-run` is the default until you confirm the output looks right.

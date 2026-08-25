@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import smtplib
+from datetime import date
 from email.mime.application import MIMEApplication
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
@@ -14,7 +15,12 @@ from pathlib import Path
 import requests
 
 from .config import OUTPUT_DIR, DataSourceError, Settings
-from .logic import SellerRow, trigger_counts
+from .logic import (
+    SellerRow,
+    collect_open_ticket_ids,
+    format_open_tickets_slack,
+    trigger_counts,
+)
 
 log = logging.getLogger(__name__)
 
@@ -194,6 +200,66 @@ def _slack_api(settings: Settings, method: str, payload: dict) -> dict:
     return data
 
 
+SLACK_SECTION_LIMIT = 2900
+
+
+def _as_of_date(as_of: str) -> date:
+    try:
+        return date.fromisoformat(str(as_of)[:10])
+    except ValueError:
+        return date.today()
+
+
+def _chunk_mrkdwn(lines: list[str], *, heading: str = "") -> list[str]:
+    """Split lines into Slack section-sized mrkdwn strings."""
+    prefix = f"{heading}\n" if heading else ""
+    budget = SLACK_SECTION_LIMIT - len(prefix)
+    chunks: list[str] = []
+    current: list[str] = []
+    size = 0
+    for line in lines:
+        extra = len(line) + (1 if current else 0)
+        if current and size + extra > budget:
+            chunks.append(prefix + "\n".join(current))
+            current = [line]
+            size = len(line)
+        else:
+            current.append(line)
+            size += extra
+    if current:
+        chunks.append(prefix + "\n".join(current))
+    elif heading:
+        chunks.append(heading.rstrip())
+    return chunks
+
+
+def _open_ticket_id_blocks(rows: list[SellerRow], as_of: date) -> list[dict]:
+    """Per-seller open ticket IDs plus a copy-paste list of unique IDs."""
+    seller_lines: list[str] = []
+    for r in rows:
+        formatted = format_open_tickets_slack(r.open_tickets, as_of)
+        if not formatted:
+            continue
+        seller_lines.append(f"• *{r.seller_name}* (`{r.chargebee_id}`): {formatted}")
+    ids = collect_open_ticket_ids(rows)
+    blocks: list[dict] = []
+    if seller_lines:
+        for text in _chunk_mrkdwn(seller_lines, heading="*Open ticket IDs*"):
+            blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": text}})
+    if ids:
+        copy_line = " ".join(f"`{tid}`" for tid in ids)
+        for text in _chunk_mrkdwn([copy_line], heading="*Copy IDs*"):
+            blocks.append({"type": "section", "text": {"type": "mrkdwn", "text": text}})
+    if not blocks:
+        blocks.append(
+            {
+                "type": "section",
+                "text": {"type": "mrkdwn", "text": "*Open ticket IDs*\n_None open among flagged sellers._"},
+            }
+        )
+    return blocks
+
+
 def build_slack_blocks(
     *,
     as_of: str,
@@ -202,6 +268,7 @@ def build_slack_blocks(
 ) -> tuple[str, list[dict]]:
     n = len(rows)
     counts = trigger_counts(rows)
+    as_of_date = _as_of_date(as_of)
     fallback = _subject(as_of, n)
     blocks: list[dict] = [
         {
@@ -215,7 +282,7 @@ def build_slack_blocks(
                 "text": (
                     f"*{n} sellers flagged* · {n_vip} VIP. "
                     "Full detail is in the CSV (email + file below). "
-                    "Conversation IDs only in this summary — no bidder names."
+                    "Open ticket IDs are listed below for reference — no bidder names."
                 ),
             },
         },
@@ -249,14 +316,18 @@ def build_slack_blocks(
     for i, r in enumerate(top, 1):
         vip = " · VIP" if r.vip_tier in ("VIP 1", "VIP 2") else ""
         trig = r.primary_trigger.explanation if r.primary_trigger else ""
+        tickets = format_open_tickets_slack(r.open_tickets, as_of_date) or "_none_"
         # Seller name is operationally required; still no bidder PII.
-        top_lines.append(f"{i}. *{r.seller_name}*{vip} (`{r.chargebee_id}`)\n{trig}")
+        top_lines.append(
+            f"{i}. *{r.seller_name}*{vip} (`{r.chargebee_id}`)\n{trig}\nOpen tickets: {tickets}"
+        )
     blocks.append(
         {
             "type": "section",
             "text": {"type": "mrkdwn", "text": "*Top 5 by severity*\n" + "\n".join(top_lines)},
         }
     )
+    blocks.extend(_open_ticket_id_blocks(rows, as_of_date))
     blocks.append(
         {
             "type": "context",
