@@ -70,6 +70,33 @@ const CHANNEL_MAP = {
   email: 'email',
 };
 
+export function conversationWasAnswered(conv) {
+  const stats = conv?.statistics || {};
+  if (stats.first_admin_reply_at) return true;
+  if (stats.time_to_admin_reply != null && Number(stats.time_to_admin_reply) >= 0) return true;
+  return false;
+}
+
+/** Phone conversations from Intercom MCP (no Calls API). Treat as inbound. */
+export function summarizePhoneConversations(conversations, { startUnix, endExclusiveUnix } = {}) {
+  const phone = (conversations || []).filter((c) => {
+    const type = String(c?.source?.type || '').toLowerCase();
+    if (type !== 'phone_call' && type !== 'phone_switch') return false;
+    if (startUnix == null) return true;
+    return inWindow(toUnix(c?.created_at), startUnix, endExclusiveUnix);
+  });
+  const answered = phone.filter(conversationWasAnswered);
+  return {
+    total: phone.length,
+    inbound: phone.length,
+    answered: answered.length,
+    missed: phone.length - answered.length,
+    outbound: 0,
+    answerRate: phone.length ? answered.length / phone.length : null,
+    source: 'conversations',
+  };
+}
+
 export function summarizeChannels(conversations, { startUnix, endExclusiveUnix } = {}) {
   const counts = { phone: 0, chat: 0, email: 0, other: 0 };
   for (const conv of conversations || []) {

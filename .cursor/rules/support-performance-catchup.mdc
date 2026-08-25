@@ -27,19 +27,27 @@ node due.mjs
 
 ## When due
 
-1. `node pull.mjs` from `Support Ops/support-performance`. Uses `INTERCOM_ACCESS_TOKEN` from this folder's `.env` or `Support Ops/purchase-concerns/.env`. Writes `data/output/` and stamps `Executive Agent/pipeline-tracker/data/elt-overrides.json`.
-2. Confirm `supportAnswerPct` and `customerSentiment` are non-null in `elt-overrides.json`.
-3. If the weekly sales pack is also being built this run, refresh **after** this pull so PPT / HTML / email include the tiles.
-4. Only after a successful pull, stamp:
+**Prefer the Intercom MCP** already connected in Cursor (same as HubSpot / warehouse on Sunday). Do not wait for `INTERCOM_ACCESS_TOKEN` in a gitignored `.env` — that file does not exist in cloud-agent checkouts.
+
+1. Window = last completed Sun–Sat in America/Chicago (`node -e` in `Support Ops/support-performance`: `import { lastCompleteWeek } from './lib/week.mjs'; console.log(JSON.stringify(lastCompleteWeek()))`).
+2. Intercom MCP `search_conversations` (paginate):
+   - Phone: `source.type` `phone_call` / `phone_switch` with `created_at` in the window. Answered = `statistics.first_admin_reply_at` or `statistics.time_to_admin_reply` present.
+   - All new conversations in the window (channel mix).
+   - Ratings: `conversation_rating.replied_at` in the window.
+3. Write files: `node apply.mjs --stdin` with JSON `{ conversations, rated }` (or a full report). That fills `data/output/` and `Executive Agent/pipeline-tracker/data/elt-overrides.json`.
+4. REST fallback only if a token is actually present: `node pull.mjs`.
+5. Confirm `supportAnswerPct` and `customerSentiment` are non-null. If the weekly sales pack is also being built, refresh **after** this pull.
+6. Only after a successful pull, stamp:
 
 ```
 node due.mjs stamp
 ```
 
-Do not stamp if Intercom failed or the tiles are still null because of a pull error. Do not invent answer rate or CSAT. Do not skip this because sales email already went out — run the pull and rebuild the pack if tiles were blank.
+Do not stamp if Intercom MCP is unauthenticated or the tiles are still null. Do not invent answer rate or CSAT. Do not skip this because sales email already went out.
 
 ## Do not
 
 - Do not wait for the support-performance folder to be open; this rule is always on.
 - Do not treat the Monday enforcement report as this job.
 - Do not email/Slack a standalone support pack; these numbers ride with the weekly sales send.
+- Do not tell the user to run this on “another machine.” Cloud agents clone git; gitignored `.env` is absent. Use Intercom MCP. If MCP status is `needsAuth`, say that Intercom is not authenticated **for this cloud agent** (desktop login does not copy) and stop.

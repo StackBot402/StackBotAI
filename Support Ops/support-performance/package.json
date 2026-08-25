@@ -5,6 +5,7 @@
   "description": "Sunday Intercom support answer rate + CSAT for the weekly ELT pack",
   "scripts": {
     "pull": "node pull.mjs",
+    "apply": "node apply.mjs",
     "due": "node due.mjs",
     "test": "node --test lib/metrics.test.mjs"
   }

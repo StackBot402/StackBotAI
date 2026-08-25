@@ -15,14 +15,16 @@ Also writes inbound/missed/outbound counts, CSAT (% rated 4–5), and new conver
 
 ## Run
 
+**Agent chat (preferred):** Intercom MCP → `node apply.mjs --stdin` with the conversation JSON. No `.env` required.
+
+**REST fallback** (token in `.env`):
+
 ```bash
 cd "Support Ops/support-performance"
 node due.mjs            # exit 10 if this Sunday period is unstamped
 node pull.mjs           # writes data/output/ + pipeline-tracker data/elt-overrides.json
 node due.mjs stamp      # only after a successful pull
 ```
-
-Token: `INTERCOM_ACCESS_TOKEN` in `.env` here, or the same key in `Support Ops/purchase-concerns/.env`.
 
 `--as-of YYYY-MM-DD` reproduces a past week. `--dry-run` prints JSON without writing files.
 

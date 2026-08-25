@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
-import { formatPct, isAnswered, summarizeCalls, summarizeRatings, tileValues } from './metrics.mjs';
+import { formatPct, isAnswered, summarizeCalls, summarizePhoneConversations, summarizeRatings, tileValues } from './metrics.mjs';
 import { chicagoMidnightUnix, lastCompleteWeek } from './week.mjs';
 
 describe('lastCompleteWeek', () => {
@@ -77,6 +77,23 @@ describe('summarizeRatings', () => {
     assert.equal(ratings.count, 4);
     assert.equal(ratings.avg, 3.75);
     assert.equal(ratings.csat, 0.75);
+  });
+});
+
+describe('summarizePhoneConversations', () => {
+  it('uses admin reply as answered for MCP phone threads', () => {
+    const s = summarizePhoneConversations(
+      [
+        { source: { type: 'phone_call' }, created_at: 1100, statistics: { first_admin_reply_at: 1102 } },
+        { source: { type: 'phone_call' }, created_at: 1200, statistics: {} },
+        { source: { type: 'email' }, created_at: 1300, statistics: { first_admin_reply_at: 1301 } },
+      ],
+      { startUnix: 1000, endExclusiveUnix: 2000 },
+    );
+    assert.equal(s.inbound, 2);
+    assert.equal(s.answered, 1);
+    assert.equal(s.answerRate, 0.5);
+    assert.equal(s.source, 'conversations');
   });
 });
 
