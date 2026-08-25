@@ -31,7 +31,7 @@ node due.mjs
 
 1. Window = last completed Sun–Sat in America/Chicago (`node -e` in `Support Ops/support-performance`: `import { lastCompleteWeek } from './lib/week.mjs'; console.log(JSON.stringify(lastCompleteWeek()))`).
 2. Intercom MCP `search_conversations` (paginate):
-   - Phone: `source.type` `phone_call` / `phone_switch` with `created_at` in the window. Answered = `statistics.first_admin_reply_at` or `statistics.time_to_admin_reply` present.
+   - Phone: `source.type` `phone_call` / `phone_switch` with `created_at` in the window. Prefer `custom_attributes["Last inbound call state"]` (`Answered` / `Answered callback` vs abandoned, voicemail, no answer). Treat `Last outbound call state` / `admin_initiated` as outbound. If no call-state attribute, fall back to `statistics.first_admin_reply_at` or `statistics.time_to_admin_reply`.
    - All new conversations in the window (channel mix).
    - Ratings: `conversation_rating.replied_at` in the window.
 3. Write files: `node apply.mjs --stdin` with JSON `{ conversations, rated }` (or a full report). That fills `data/output/` and `Executive Agent/pipeline-tracker/data/elt-overrides.json`.

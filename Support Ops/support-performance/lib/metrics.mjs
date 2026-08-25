@@ -71,13 +71,52 @@ const CHANNEL_MAP = {
 };
 
 export function conversationWasAnswered(conv) {
+  const inboundState = inboundCallState(conv);
+  if (inboundState) return isAnsweredCallState(inboundState);
   const stats = conv?.statistics || {};
   if (stats.first_admin_reply_at) return true;
   if (stats.time_to_admin_reply != null && Number(stats.time_to_admin_reply) >= 0) return true;
   return false;
 }
 
-/** Phone conversations from Intercom MCP (no Calls API). Treat as inbound. */
+function customAttr(conv, name) {
+  const ca = conv?.custom_attributes || {};
+  if (ca[name] != null && ca[name] !== '') return ca[name];
+  const needle = String(name).toLowerCase();
+  for (const [k, v] of Object.entries(ca)) {
+    if (String(k).toLowerCase() === needle && v != null && v !== '') return v;
+  }
+  return null;
+}
+
+export function inboundCallState(conv) {
+  const raw = customAttr(conv, 'Last inbound call state');
+  return raw == null ? null : String(raw).trim();
+}
+
+export function outboundCallState(conv) {
+  const raw = customAttr(conv, 'Last outbound call state');
+  return raw == null ? null : String(raw).trim();
+}
+
+const ANSWERED_CALL_STATES = new Set(['answered', 'answered callback']);
+
+export function isAnsweredCallState(state) {
+  const key = String(state || '')
+    .toLowerCase()
+    .replace(/[_-]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return ANSWERED_CALL_STATES.has(key);
+}
+
+export function isInboundPhone(conv) {
+  if (inboundCallState(conv)) return true;
+  if (outboundCallState(conv)) return false;
+  return String(conv?.source?.delivered_as || '').toLowerCase() !== 'admin_initiated';
+}
+
+/** Phone conversations from Intercom MCP (no Calls API). */
 export function summarizePhoneConversations(conversations, { startUnix, endExclusiveUnix } = {}) {
   const phone = (conversations || []).filter((c) => {
     const type = String(c?.source?.type || '').toLowerCase();
@@ -85,14 +124,15 @@ export function summarizePhoneConversations(conversations, { startUnix, endExclu
     if (startUnix == null) return true;
     return inWindow(toUnix(c?.created_at), startUnix, endExclusiveUnix);
   });
-  const answered = phone.filter(conversationWasAnswered);
+  const inbound = phone.filter(isInboundPhone);
+  const answered = inbound.filter(conversationWasAnswered);
   return {
     total: phone.length,
-    inbound: phone.length,
+    inbound: inbound.length,
     answered: answered.length,
-    missed: phone.length - answered.length,
-    outbound: 0,
-    answerRate: phone.length ? answered.length / phone.length : null,
+    missed: inbound.length - answered.length,
+    outbound: phone.length - inbound.length,
+    answerRate: inbound.length ? answered.length / inbound.length : null,
     source: 'conversations',
   };
 }

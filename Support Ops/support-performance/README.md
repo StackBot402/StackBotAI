@@ -8,8 +8,8 @@ This is part of the **Sunday 07:00 America/Chicago** pack, not a Monday job. Run
 
 | Tile | Source | Definition |
 |---|---|---|
-| Support Answer % | Intercom Calls API (`GET /calls`) | Inbound calls in the last completed Sun–Sat week with `answered_at` (or `talk_time > 0`) ÷ inbound calls. Voicemail / abandoned / missed count as missed. |
-| Customer Sentiment | Intercom conversation ratings | Average `conversation_rating.score` for ratings **replied** in that same week. Shown as `4.2 / 5`. |
+| Support Answer % | Intercom Calls API, or MCP phone conversations | Inbound calls in the last completed Sun–Sat week that were answered ÷ inbound calls. REST uses `answered_at` / `talk_time`. MCP uses `Last inbound call state` (`Answered` / `Answered callback`); abandoned, voicemail, and no-answer count as missed. Outbound (`Last outbound call state` / `admin_initiated`) is excluded from the rate. |
+| Customer Sentiment | Intercom conversation ratings | Average `conversation_rating.score` (or `.rating`) for ratings **replied** in that same week. Shown as `4.2 / 5`. |
 
 Also writes inbound/missed/outbound counts, CSAT (% rated 4–5), and new conversation mix (phone / chat / email).
 

@@ -95,6 +95,34 @@ describe('summarizePhoneConversations', () => {
     assert.equal(s.answerRate, 0.5);
     assert.equal(s.source, 'conversations');
   });
+
+  it('uses Last inbound call state and excludes outbound', () => {
+    const s = summarizePhoneConversations(
+      [
+        {
+          source: { type: 'phone_call', delivered_as: 'customer_initiated' },
+          created_at: 1100,
+          custom_attributes: { 'Last inbound call state': 'Answered' },
+        },
+        {
+          source: { type: 'phone_call', delivered_as: 'customer_initiated' },
+          created_at: 1200,
+          custom_attributes: { 'Last inbound call state': 'Abandoned routing' },
+        },
+        {
+          source: { type: 'phone_call', delivered_as: 'admin_initiated' },
+          created_at: 1300,
+          custom_attributes: { 'Last outbound call state': 'Answered' },
+        },
+      ],
+      { startUnix: 1000, endExclusiveUnix: 2000 },
+    );
+    assert.equal(s.inbound, 2);
+    assert.equal(s.answered, 1);
+    assert.equal(s.missed, 1);
+    assert.equal(s.outbound, 1);
+    assert.equal(s.answerRate, 0.5);
+  });
 });
 
 describe('tileValues', () => {
