@@ -1,5 +1,8 @@
 {
-  "_comment": "Manual ELT tiles. Edit these; npm run build copies them onto slide 1. Leave null/blank for an em dash placeholder.",
-  "supportAnswerPct": null,
-  "customerSentiment": null
+  "_comment": "Sunday Intercom pull writes supportAnswerPct and customerSentiment. Leave null only if Intercom was unreachable; npm run build copies them onto slide 1.",
+  "supportAnswerPct": "72%",
+  "customerSentiment": "3.1 / 5",
+  "supportWeekStart": "2026-08-16",
+  "supportWeekEnd": "2026-08-22",
+  "supportPulledAt": "2026-08-25T20:10:45.653Z"
 }

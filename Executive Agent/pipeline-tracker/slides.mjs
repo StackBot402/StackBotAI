@@ -464,7 +464,7 @@ function buildSummarySlide(pptx, snap, week) {
     fill: { color: NAVY }, line: { type: 'none' },
   });
   slide.addText(
-    'Manual ELT inputs. Click either value and type, or set them in data/elt-overrides.json to keep them across rebuilds.',
+    'Support tiles come from the Sunday Intercom pull (Support Ops/support-performance). Override in data/elt-overrides.json if Intercom is down.',
     {
       x: calloutX + 0.16, y: manualY + 0.06, w: calloutW - 0.30, h: 0.68,
       fontFace: FONT, fontSize: 10.5, color: MUTED, valign: 'middle',

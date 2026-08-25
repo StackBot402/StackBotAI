@@ -424,6 +424,28 @@ function summaryKpis(snap) {
   return `<div class="kpis">${cards}</div>`;
 }
 
+function loadEltOverrides() {
+  const p = path.join(ROOT, 'data', 'elt-overrides.json');
+  if (!fs.existsSync(p)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, '')) || {};
+  } catch {
+    return {};
+  }
+}
+
+function supportKpis() {
+  const o = loadEltOverrides();
+  const answer = o.supportAnswerPct && String(o.supportAnswerPct).trim();
+  const sentiment = o.customerSentiment && String(o.customerSentiment).trim();
+  if (!answer && !sentiment) return '';
+  const card = (label, value) => `<div class="kpi">
+      <div class="kpi-label">${esc(label)}</div>
+      <div class="kpi-value">${esc(value || '—')}</div>
+    </div>`;
+  return `<div class="kpis">${card('Support Answer %', answer)}${card('Customer Sentiment', sentiment)}</div>`;
+}
+
 function summaryTable(snap) {
   const rows = snap.summary?.rows || [];
   const head = `<tr>
@@ -494,6 +516,7 @@ function renderPanels(snap) {
     ${ref}
     <section data-tab="summary" class="panel active">
       ${summaryKpis(snap)}
+      ${supportKpis()}
       ${snap.summary?.gmvNote ? `<div class="callout">${esc(snap.summary.gmvNote)}</div>` : ''}
       <div class="card">
         <h2>QTD vs ${q.short} plan</h2>
