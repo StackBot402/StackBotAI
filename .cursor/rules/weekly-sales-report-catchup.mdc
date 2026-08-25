@@ -16,10 +16,17 @@ Cursor idle (app open, no agent chat) does **not** fire at 7:00. Catch-up runs a
 
 ## Every new agent chat — cheap check first
 
-Before other work (same moment as the enforcement-report due check), run:
+Before other work (same moment as the enforcement-report and support-performance due checks), run:
 
 ```
 cd "Executive Agent/pipeline-tracker"
+node due.mjs
+```
+
+Also:
+
+```
+cd "Support Ops/support-performance"
 node due.mjs
 ```
 
@@ -28,10 +35,11 @@ node due.mjs
 
 ## When due
 
-1. Follow `Executive Agent/pipeline-tracker/AGENTS.md` **Weekly refresh**: pull HubSpot + warehouse ads into `data/raw/`, then `npm run refresh` (snapshot, HTML, Excel, PPT, archive into `weekly-sales-reports/`).
-2. Confirm the archive folder exists for the Sunday after last completed week (e.g. W7 ending Sat 8/15 → `20260816_Weekly Sales Report_33`).
-3. **Email the weekly HTML as an attachment**, with Excel and PowerPoint as OneDrive **hyperlinks** (not long URLs in the body). Run `node send-pack.mjs --dir weekly-sales-reports/<folder>` (`send_mode: "attach"` in `data/schedule.json`). SMTP uses gitignored `.env` (`SMTP_HOST=smtp.gmail.com`, `SMTP_USER=stackbot.alerts@gmail.com`, `SMTP_PASSWORD` = Gmail app password). Subject = the folder name. Body: W{n} dates, then one metric per line (QTD / plan, status, implied, **% of Q3 forecast**), then “Open Excel or PowerPoint.” Do not paste base64. Slack DM `U0BBUGMDZ1D` with the same bullets (Slack uses `<url|Excel>` links). Do not skip Slack because email succeeded, or vice versa. `--attach-all` attaches xlsx/pptx too; default is HTML only.
-4. Only after a successful archive **and** both sends (or a clear send error you reported), stamp:
+1. **Support performance first.** From `Support Ops/support-performance` run `node pull.mjs` so Intercom inbound answer rate and CSAT land in `data/elt-overrides.json` before the PPT/HTML build. See `support-performance-catchup.mdc`. Do not refresh with blank Support Answer % / Customer Sentiment tiles if Intercom is reachable.
+2. Follow `Executive Agent/pipeline-tracker/AGENTS.md` **Weekly refresh**: pull HubSpot + warehouse ads into `data/raw/`, then `npm run refresh` (snapshot, HTML, Excel, PPT, archive into `weekly-sales-reports/`).
+3. Confirm the archive folder exists for the Sunday after last completed week (e.g. W7 ending Sat 8/15 → `20260816_Weekly Sales Report_33`).
+4. **Email the weekly HTML as an attachment**, with Excel and PowerPoint as OneDrive **hyperlinks** (not long URLs in the body). Run `node send-pack.mjs --dir weekly-sales-reports/<folder>` (`send_mode: "attach"` in `data/schedule.json`). SMTP uses gitignored `.env` (`SMTP_HOST=smtp.gmail.com`, `SMTP_USER=stackbot.alerts@gmail.com`, `SMTP_PASSWORD` = Gmail app password). Subject = the folder name. Body: W{n} dates, then one metric per line (QTD / plan, status, implied, **% of Q3 forecast**), then Support Answer % and Customer Sentiment if pulled, then “Open Excel or PowerPoint.” Do not paste base64. Slack DM `U0BBUGMDZ1D` with the same bullets (Slack uses `<url|Excel>` links). Do not skip Slack because email succeeded, or vice versa. `--attach-all` attaches xlsx/pptx too; default is HTML only.
+5. Only after a successful archive **and** both sends (or a clear send error you reported), stamp:
 
 ```
 node due.mjs stamp

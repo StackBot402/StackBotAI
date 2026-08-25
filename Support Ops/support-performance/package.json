@@ -1,0 +1,11 @@
+{
+  "name": "support-performance",
+  "private": true,
+  "type": "module",
+  "description": "Sunday Intercom support answer rate + CSAT for the weekly ELT pack",
+  "scripts": {
+    "pull": "node pull.mjs",
+    "due": "node due.mjs",
+    "test": "node --test lib/metrics.test.mjs"
+  }
+}

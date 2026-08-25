@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "weekday": "Sunday",
+  "time": "07:00",
+  "timezone": "America/Chicago",
+  "catch_up": true
+}

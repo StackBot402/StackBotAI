@@ -1,5 +1,5 @@
 {
-  "_comment": "Manual ELT tiles. Edit these; npm run build copies them onto slide 1. Leave null/blank for an em dash placeholder.",
+  "_comment": "Sunday Intercom pull writes supportAnswerPct and customerSentiment. Leave null only if Intercom was unreachable; npm run build copies them onto slide 1.",
   "supportAnswerPct": null,
   "customerSentiment": null
 }

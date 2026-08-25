@@ -14,7 +14,7 @@ This folder is a **new** tracker. Do **not** call `Executive Agent/weekly-pipeli
 | `2026Q3_ELT_Weekly.pptx` | 2-slide ELT pack from the last completed week, styled like the HTML Summary tab: slide 1 KPI tiles + QTD vs Q3 plan table, slide 2 Highlights |
 | `weekly-sales-reports/YYYYMMDD_Weekly Sales Report_{n}/` | Dated copy of the three files (html / xlsx / pptx). `YYYYMMDD` is the **Sunday after** the completed Sat; `{n}` is that Sunday’s ISO week of year. W7 (ends 8/15) → `20260816_Weekly Sales Report_33`. |
 | `data/summary-overrides.json` | Q3 Summary targets ($k): GMV 10000 ($10m), Featured 1196, Fixed 580. |
-| `data/elt-overrides.json` | The two manual slide-1 tiles (`supportAnswerPct`, `customerSentiment`). Edit here to persist across rebuilds; `null` renders an em dash. |
+| `data/elt-overrides.json` | Slide-1 Support Answer % and Customer Sentiment. Sunday catch-up writes these from Intercom (`Support Ops/support-performance`). `null` renders an em dash. |
 | `data/schedule.json` | Sunday 07:00 America/Chicago catch-up. Email `nate@hibid.com`, Slack DM Nate. |
 | `data/historical-quarters/` | Frozen prior-quarter workbooks (`YYYYQn_Pipeline.xlsx`) plus `snapshots.json` for the HTML Year/Quarter filter. Reference only — do not refresh from HubSpot. Re-parse with `node parse-historical.mjs`. |
 
@@ -45,6 +45,10 @@ IDs live in `data/hubspot-mapping.json`.
 ## Weekly refresh (agent + HubSpot MCP)
 
 Say **“refresh the pipeline tracker.”** No HubSpot private-app token.
+
+### 0. Pull support performance (same Sunday)
+
+From `Support Ops/support-performance` run `node pull.mjs` **before** `npm run refresh`. That fills `data/elt-overrides.json` (`supportAnswerPct`, `customerSentiment`) from Intercom inbound calls + conversation ratings for the last completed Sun–Sat week. See `.cursor/rules/support-performance-catchup.mdc`.
 
 ### 1. Pull HubSpot into `data/raw/`
 
@@ -157,7 +161,7 @@ Open the JSON `reconciliation` object (or the HTML footer).
 
 ### 4. When this is the Sunday due run, send it
 
-Email `nate@hibid.com` with the **weekly HTML attached** and Excel / PowerPoint as OneDrive hyperlinks. Slack DM `U0BBUGMDZ1D` with the same bullets. Run `node send-pack.mjs --dir weekly-sales-reports/<folder>` — default `send_mode` is `attach` in `data/schedule.json` (SMTP via gitignored `.env`). Body: one metric per line with implied **% of Q3**. Do not paste base64. Then `node due.mjs stamp`. See `.cursor/rules/weekly-sales-report-catchup.mdc`.
+Email `nate@hibid.com` with the **weekly HTML attached** and Excel / PowerPoint as OneDrive hyperlinks. Slack DM `U0BBUGMDZ1D` with the same bullets. Run `node send-pack.mjs --dir weekly-sales-reports/<folder>` — default `send_mode` is `attach` in `data/schedule.json` (SMTP via gitignored `.env`). Body: one metric per line with implied **% of Q3**, plus Support Answer % and Customer Sentiment from `elt-overrides.json`. Do not paste base64. Then `node due.mjs stamp`. Stamp support-performance too (`cd "Support Ops/support-performance" && node due.mjs stamp`). See `.cursor/rules/weekly-sales-report-catchup.mdc` and `.cursor/rules/support-performance-catchup.mdc`.
 
 ### 5. Do not
 

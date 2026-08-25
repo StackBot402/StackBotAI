@@ -375,7 +375,7 @@ function loadSnapshot() {
 function metricLines(snap) {
   const ids = ['customers', 'software', 'gmv', 'payments', 'ads'];
   const rows = (snap.summary?.rows || []).filter((r) => ids.includes(r.id));
-  return rows.map((r) => {
+  const lines = rows.map((r) => {
     const label = METRIC_LABELS[r.id] || r.label;
     const qtd = fmtMetricVal(r, 'qtd');
     const target = fmtMetricVal(r, 'target');
@@ -384,6 +384,20 @@ function metricLines(snap) {
     const status = r.status || '';
     return `• ${label} ${qtd} / ${target}  ${status}  — implied ${implied} (${forecast} of Q3)`;
   });
+  const support = loadEltOverrides();
+  if (support.supportAnswerPct) lines.push(`• Support Answer % ${support.supportAnswerPct}`);
+  if (support.customerSentiment) lines.push(`• Customer Sentiment ${support.customerSentiment}`);
+  return lines;
+}
+
+function loadEltOverrides() {
+  const p = path.join(ROOT, 'data', 'elt-overrides.json');
+  if (!fs.existsSync(p)) return {};
+  try {
+    return JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, '')) || {};
+  } catch {
+    return {};
+  }
 }
 
 function weekLine(snap) {

@@ -1,0 +1,45 @@
+---
+description: Catch-up runner for Sunday 7am Intercom support performance (answer rate + CSAT)
+alwaysApply: true
+---
+
+# Weekly Support Performance — Catch-up
+
+Cursor idle does **not** fire at 7:00. Catch-up runs at **session start** (hook) and at the **start of an agent chat** after Sunday 07:00 America/Chicago has passed.
+
+This job is part of the **same Sunday pack** as the weekly sales report. Pull support metrics **before** `npm run refresh` so Support Answer % and Customer Sentiment are not em dashes.
+
+## Schedule
+
+- Config: `Support Ops/support-performance/data/schedule.json`
+- **Sunday 07:00 America/Chicago**, `catch_up: true`
+- Last successful period: `Support Ops/support-performance/data/output/last_run.json` (gitignored)
+
+## Every new agent chat — cheap check first
+
+```
+cd "Support Ops/support-performance"
+node due.mjs
+```
+
+- Exit `0` / `"due": false` → do not mention support performance; continue.
+- Exit `10` / `"due": true` → Sunday 07:00 passed and this period was not stamped. **Catch up before (or alongside) the user's request**, together with the weekly sales pack when that is also due.
+
+## When due
+
+1. `node pull.mjs` from `Support Ops/support-performance`. Uses `INTERCOM_ACCESS_TOKEN` from this folder's `.env` or `Support Ops/purchase-concerns/.env`. Writes `data/output/` and stamps `Executive Agent/pipeline-tracker/data/elt-overrides.json`.
+2. Confirm `supportAnswerPct` and `customerSentiment` are non-null in `elt-overrides.json`.
+3. If the weekly sales pack is also being built this run, refresh **after** this pull so PPT / HTML / email include the tiles.
+4. Only after a successful pull, stamp:
+
+```
+node due.mjs stamp
+```
+
+Do not stamp if Intercom failed or the tiles are still null because of a pull error. Do not invent answer rate or CSAT. Do not skip this because sales email already went out — run the pull and rebuild the pack if tiles were blank.
+
+## Do not
+
+- Do not wait for the support-performance folder to be open; this rule is always on.
+- Do not treat the Monday enforcement report as this job.
+- Do not email/Slack a standalone support pack; these numbers ride with the weekly sales send.
